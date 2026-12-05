@@ -1,0 +1,312 @@
+[
+  {
+    "name": "20261203-164627_lowjit15b-dry-run.zip",
+    "sha256": "9ca4e4901f77b9dc3e776dd9ca3a76ac6f944682acf0a141ef1ed764dc853b8b",
+    "entries": [
+      {
+        "name": "MANIFEST.txt",
+        "bytes": 421,
+        "sha256": "cbc80a77819aef59b52de9fb7dbb7b097cc85fe7a7be9cbd99a27c1d163ffb24"
+      },
+      {
+        "name": "session.log",
+        "bytes": 2488,
+        "sha256": "6628851729e5d1f4dd783f45d724288e7c1e1471c28cba8cc59ba12dd86387d2"
+      },
+      {
+        "name": "20261203-164627_laptop_console.log",
+        "bytes": 5036,
+        "sha256": "dd04c40faaa37868f852eadab1ab3ed02f9214bd3b19c2e9b93c9b5017565e7a"
+      }
+    ]
+  },
+  {
+    "name": "20261203-164935_lowjit15b-dry-run.zip",
+    "sha256": "5ad83368b3cfbf9cf9d9513713375c5737623ef7273fc16b0eedb622b4fcb34f",
+    "entries": [
+      {
+        "name": "MANIFEST.txt",
+        "bytes": 421,
+        "sha256": "9dc31dfea089ecbdc08236463929b4eb34e547418de1ac9f6d198091961fd934"
+      },
+      {
+        "name": "session.log",
+        "bytes": 2512,
+        "sha256": "42561558c89a3eb06baa0caf16803cda1680c4d06d34ae1506569417854db381"
+      },
+      {
+        "name": "20261203-164935_laptop_console.log",
+        "bytes": 5084,
+        "sha256": "6eaf21bd531a9e0642810e8602329211892cab7e677abb5251bf7de5e4b96a94"
+      }
+    ]
+  },
+  {
+    "name": "20261203-164952_lowjit15b.zip",
+    "sha256": "2084d314bd887015b5150fa40a9127c1f80e6beab722ff53b68a27fffd7455ab",
+    "entries": [
+      {
+        "name": "MANIFEST.txt",
+        "bytes": 780,
+        "sha256": "c16717570ed384d1663abf4e18cd1f42cab1498d605f50197529944b72eb981e"
+      },
+      {
+        "name": "session.log",
+        "bytes": 4427,
+        "sha256": "de9be6781cc8b82ed67ce78b32c6f8720d223be587e1f97b34c78c86c177f91c"
+      },
+      {
+        "name": "publisher.log",
+        "bytes": 64088,
+        "sha256": "4fbb37bf253fb51445aa264adfa3f99a0b800bcfbaeb7a83ed1145738b9824e8"
+      },
+      {
+        "name": "debug_policy.csv",
+        "bytes": 6848725,
+        "sha256": "67523caab4f75130585008a1a36462be61d0d8ff8021fe25e8307b2df6cb050c"
+      },
+      {
+        "name": "debug_lowcmd.csv",
+        "bytes": 17330295,
+        "sha256": "a52d3cfb3e365bee50cd0b97eb08ab62a2ef8a334ce0f2c5a756d1662fb9cdbc"
+      },
+      {
+        "name": "low_capture_fast.log",
+        "bytes": 36312196,
+        "sha256": "7c74790d0270aba2cd4afc0fb5d5f29b03a4b1d3b94e90df7d44f2c22bde9951"
+      },
+      {
+        "name": "low_protection.log",
+        "bytes": 3588096,
+        "sha256": "83d99759932469e3a7db744a4123bd59e38e7197a7bcdf1442327f2091d2ad6a"
+      },
+      {
+        "name": "20261203-164952_laptop_console.log",
+        "bytes": 138378,
+        "sha256": "f6050cbc74d39d803b391aea2cbb4de92be2b629dffcfcf5f73a4a1e5aad07ad"
+      }
+    ]
+  },
+  {
+    "name": "20261203-165622_lowjit15b-dry-run.zip",
+    "sha256": "70706ca0c5b5b6c42467e7242be16370303c29ccfc46cccf1ab29797c78087c9",
+    "entries": [
+      {
+        "name": "MANIFEST.txt",
+        "bytes": 421,
+        "sha256": "2f287301d184cb60a68c1f219f874b3961abaefcce52b6305b9d1d3dc0f3f2c4"
+      },
+      {
+        "name": "session.log",
+        "bytes": 2903,
+        "sha256": "3ea0e10235b4b1bae9d4947535578eb6cf1e0946fff89c263c60e4e63369a376"
+      },
+      {
+        "name": "20261203-165622_laptop_console.log",
+        "bytes": 5874,
+        "sha256": "b33820dd93f8a1c4799c4490f16b9e487502bec599cc495ac459681a5a9c6c69"
+      }
+    ]
+  },
+  {
+    "name": "20261203-165949_lowjit15b.zip",
+    "sha256": "81c046cbd0d037ae57d74243e6d7383dfe61a0197234f50c493044ce738ffb6b",
+    "entries": [
+      {
+        "name": "MANIFEST.txt",
+        "bytes": 780,
+        "sha256": "2c285dfc27bac959c56f98dc71e1544e2a493bd84ec514aab17dd959f14020b2"
+      },
+      {
+        "name": "session.log",
+        "bytes": 4227,
+        "sha256": "a79087a924d0a411f3aff6e71c0f3cf88eda0af3e874a76ef3ab49e677dda60c"
+      },
+      {
+        "name": "publisher.log",
+        "bytes": 64465,
+        "sha256": "91d7dfd77e2c35a54b2322126a76b78d274b9d72e1ad825a04cb4f54196918b2"
+      },
+      {
+        "name": "debug_policy.csv",
+        "bytes": 6930891,
+        "sha256": "3a7cdfdcd73cf6819c9a10c6876078b3ce6401281eeb2e5dbc2407e1ac17714c"
+      },
+      {
+        "name": "debug_lowcmd.csv",
+        "bytes": 16854460,
+        "sha256": "7664eee6268146aeb74c339bcdc7d9905fd3694a84197daea0832fe3932d921a"
+      },
+      {
+        "name": "low_capture_fast.log",
+        "bytes": 34836224,
+        "sha256": "d4b6f47fcca230e9d96b2c4c5cf7daab4d0c65705d08eab93d53ada3d2d9ff25"
+      },
+      {
+        "name": "low_protection.log",
+        "bytes": 3440640,
+        "sha256": "d806e88d638f744df4666adf5197e63a350b19727fed73d76661b172688af2ff"
+      },
+      {
+        "name": "20261203-165949_laptop_console.log",
+        "bytes": 138736,
+        "sha256": "721067af285956d83094b823ade3831e009a90f1930ca105ea6fa80beab79efd"
+      }
+    ]
+  },
+  {
+    "name": "20261203-180231_lowjit15b-dry-run.zip",
+    "sha256": "473cda466c859b71a1a9465f07e78fe9b1228167d67dbc5590f587d20f5739b3",
+    "entries": [
+      {
+        "name": "MANIFEST.txt",
+        "bytes": 421,
+        "sha256": "e822f4a486df2d4764ddad96a30a733fa019f97679171ae96422a9d4491ae512"
+      },
+      {
+        "name": "session.log",
+        "bytes": 2579,
+        "sha256": "43563a5c264ffa11fc6167f9d24f3dec263bfb0cd5605a08aff8c5e6a05deafc"
+      },
+      {
+        "name": "20261203-180231_laptop_console.log",
+        "bytes": 5218,
+        "sha256": "7e45d8ef6b439a0e2e4b194a7b69b9dfcf1c14c029939846f145d5e1b81f407c"
+      }
+    ]
+  },
+  {
+    "name": "20261203-180622_lowjit15b.zip",
+    "sha256": "8a6e7d216414cba008b9635cc80d8b4dc735ec0389afd336b96907794ab968be",
+    "entries": [
+      {
+        "name": "MANIFEST.txt",
+        "bytes": 780,
+        "sha256": "bf7d9cbd12adb5ad304037c06d973cc75dab7499d5d5720c1180a8dd711a9851"
+      },
+      {
+        "name": "session.log",
+        "bytes": 4518,
+        "sha256": "b43ce0186462e468b548fdbd47599d3c51f42d3ffcd16db19fcb2a98f3c07110"
+      },
+      {
+        "name": "publisher.log",
+        "bytes": 65306,
+        "sha256": "25aa82953d370cad23ad9bdac9ea2d260061ce7157a2ea75a5b4f2422faee20a"
+      },
+      {
+        "name": "debug_policy.csv",
+        "bytes": 6956273,
+        "sha256": "f354d199f84a5aec1a01f78e36e9cdf2b44b2f6c066e0436311b3ec08af563bf"
+      },
+      {
+        "name": "debug_lowcmd.csv",
+        "bytes": 17349779,
+        "sha256": "35be59fcbf9d3cefac8e741e00f2d627ce0818b0d5aaf7f6b752dfce5e843ed7"
+      },
+      {
+        "name": "low_capture_fast.log",
+        "bytes": 35113426,
+        "sha256": "45e3601870f7e3ed2ddcee3c7576679c2fe2e87f49cf6ec8d75b2abc30b84814"
+      },
+      {
+        "name": "low_protection.log",
+        "bytes": 3473408,
+        "sha256": "65172471aa1abe77d22d4f9fefede06e72e448c715acae9095173d6dd3ad7684"
+      },
+      {
+        "name": "20261203-180622_laptop_console.log",
+        "bytes": 141012,
+        "sha256": "e89f809078a74bfdbe99d57608a48e3e129fe9d1515f464ec28e11f8d225e818"
+      }
+    ]
+  },
+  {
+    "name": "20261203-182421_lowjit15b-dry-run.zip",
+    "sha256": "39392108ce17f53921105ca2603bca795e19f76de346075a671938b5fc8c63ca",
+    "entries": [
+      {
+        "name": "MANIFEST.txt",
+        "bytes": 421,
+        "sha256": "0e823fd931d232070da262562b22a19f9cc221aa9d3d050817d0f3375d0e38fd"
+      },
+      {
+        "name": "session.log",
+        "bytes": 2967,
+        "sha256": "e6723bf92e189b71763bf65a0daec2e74a869a7dde42305f68c6e5cfe6955045"
+      },
+      {
+        "name": "20261203-182421_laptop_console.log",
+        "bytes": 6002,
+        "sha256": "18301e13ad6b5ef636c87cfd0f4bfda3bf093b0b5c02a3179bfb1d7118ab14b4"
+      }
+    ]
+  },
+  {
+    "name": "20261203-182449_lowjit15b-dry-run.zip",
+    "sha256": "89c2a75c47dda108ea7e868da5b0bba0434f2c3dfec7917c3fe8fe34e4ccc65a",
+    "entries": [
+      {
+        "name": "MANIFEST.txt",
+        "bytes": 421,
+        "sha256": "c42102c5b60d3d553268123837ea2d6a6aa125bbd18dfd8245e3289186898e57"
+      },
+      {
+        "name": "session.log",
+        "bytes": 2932,
+        "sha256": "1447ae4531a933668dc10feaa2b86753848002b0ce967e288ea376c282104a16"
+      },
+      {
+        "name": "20261203-182449_laptop_console.log",
+        "bytes": 5932,
+        "sha256": "e08cc7e9623b5c6e55e89782880568d9e163ba7879397c5cd8a1114684706e20"
+      }
+    ]
+  },
+  {
+    "name": "20261203-183041_lowjit15b.zip",
+    "sha256": "d5b814bc033c21550c2dd2c83c124b130d114458809832058a3f02f6b2ca7e84",
+    "entries": [
+      {
+        "name": "MANIFEST.txt",
+        "bytes": 780,
+        "sha256": "0b9bd5f739662e94073b64f1f965a9081f4c7f65d8bd883919d19e56a93171cb"
+      },
+      {
+        "name": "session.log",
+        "bytes": 4222,
+        "sha256": "286c1ff95ee29a9aca42f6e5bd97400de9865b1593b644c1f04abd800dea6ae4"
+      },
+      {
+        "name": "publisher.log",
+        "bytes": 65104,
+        "sha256": "233b9aeb7f60e73af8ec197bd8e6cd793b91d68b831368b1168b45eb211f6f6c"
+      },
+      {
+        "name": "debug_policy.csv",
+        "bytes": 6831849,
+        "sha256": "1a97b260d2126ae9ed6b25f2ada7327cf58fdb25142ebf3ee238eacf37b1ed59"
+      },
+      {
+        "name": "debug_lowcmd.csv",
+        "bytes": 16746499,
+        "sha256": "c575453fd05dd6a9a3d96802af611d755fb4c76dbb1cdc450afd263b92f59014"
+      },
+      {
+        "name": "low_capture_fast.log",
+        "bytes": 34460572,
+        "sha256": "a37675a8dc225a37ceeb5dca5d12d6e38f0ab2371d831682a7b33920010a250a"
+      },
+      {
+        "name": "low_protection.log",
+        "bytes": 3407872,
+        "sha256": "7ce3db7c176636d6fec3cbc9b564fec333cac31d74bac5fc5045c6a3064c277f"
+      },
+      {
+        "name": "20261203-183041_laptop_console.log",
+        "bytes": 139998,
+        "sha256": "7733136e622d1b851c688cebc797f34bf86666cbff39f66e831ce820bcd99afc"
+      }
+    ]
+  }
+]

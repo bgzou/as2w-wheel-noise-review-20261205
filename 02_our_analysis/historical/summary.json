@@ -1,0 +1,788 @@
+{
+  "source": "部署测试\\04_调试记录\\logs\\081212_T5_rx_step_fullrate",
+  "time_origin": "CSV t_ms / 1000, without subtracting first lowstate t_ms",
+  "new_files": {
+    "events.log": {
+      "bytes": 19327,
+      "sha256": "fdfa3fb09b9c12954d206b80995da73fb83c02d776641d30909f48e4ad5b15d7"
+    },
+    "lowcmd.csv": {
+      "bytes": 37539601,
+      "sha256": "df2d2341358920154b40cd7937f8decdfa1c06ac8a8e69cfcc79257fe4d0968b"
+    },
+    "lowstate.csv": {
+      "bytes": 74858507,
+      "sha256": "e99faad35d69ed2a8f155e0bd69fa9fc8aace2b707cdb06d8254f7f120548a08"
+    },
+    "policy.csv": {
+      "bytes": 2493008,
+      "sha256": "dc8dfde697df9479269adf1336f99311b361b8ba9a08eae867040549bc91eb41"
+    }
+  },
+  "rates": {
+    "state": {
+      "rows": 179438,
+      "first_ms": 29,
+      "last_ms": 170498,
+      "mean_hz": 1052.607805524758,
+      "dt_ms_quantiles": [
+        0.0,
+        1.0,
+        1.0,
+        2.0,
+        10.0
+      ],
+      "dt_zero_count": 15469,
+      "gap_ge6ms": 19
+    },
+    "command": {
+      "rows": 84861,
+      "first_ms": 674,
+      "last_ms": 170393,
+      "mean_hz": 500.0029460461115,
+      "dt_ms_quantiles": [
+        0.0,
+        2.0,
+        2.0,
+        3.0,
+        13.0
+      ],
+      "dt_zero_count": 156,
+      "gap_ge6ms": 40
+    },
+    "policy": {
+      "rows": 8485,
+      "first_ms": 692,
+      "last_ms": 170372,
+      "mean_hz": 50.0,
+      "dt_ms_quantiles": [
+        14.0,
+        20.0,
+        20.0,
+        20.0,
+        26.0
+      ],
+      "dt_zero_count": 0,
+      "gap_ge6ms": 8484
+    }
+  },
+  "same_tick": {
+    "count": 8983,
+    "with_different_measurements": 8983,
+    "interpretation": "Tick is millisecond quantized; retain these distinct samples."
+  },
+  "fault_values": {
+    "motorstate_or": {
+      "0x0": 179438
+    },
+    "warning_or": {
+      "0x0": 179438
+    }
+  },
+  "policy_wheel_q_unique_counts": {
+    "12": 1,
+    "13": 1,
+    "14": 1,
+    "15": 1
+  },
+  "phases": [
+    {
+      "key": "Passive/Idle/0",
+      "start_s": 0.692,
+      "end_s": 38.292,
+      "frames": 1880,
+      "wheel_dq_peak": 0.0614,
+      "wheel_tau_peak": 0.1,
+      "leg_dq_peak": 0.046,
+      "leg_tau_peak": 0.2438,
+      "wheel_kd_values": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0,
+        2.1,
+        2.2,
+        2.3,
+        2.4,
+        2.5,
+        2.6,
+        2.7,
+        2.8,
+        2.9,
+        3.0
+      ]
+    },
+    {
+      "key": "PrePosition/Idle/1",
+      "start_s": 38.293,
+      "end_s": 41.832,
+      "frames": 177,
+      "wheel_dq_peak": 0.5277,
+      "wheel_tau_peak": 0.2875,
+      "leg_dq_peak": 0.3467,
+      "leg_tau_peak": 2.1875,
+      "wheel_kd_values": [
+        0.5
+      ]
+    },
+    {
+      "key": "stand_up/Transition/1",
+      "start_s": 41.833,
+      "end_s": 41.853,
+      "frames": 1,
+      "wheel_dq_peak": 0.0245,
+      "wheel_tau_peak": 0.025,
+      "leg_dq_peak": 0.0767,
+      "leg_tau_peak": 1.0625,
+      "wheel_kd_values": [
+        0.5
+      ]
+    },
+    {
+      "key": "stand_up/Active/1",
+      "start_s": 41.852,
+      "end_s": 44.432,
+      "frames": 129,
+      "wheel_dq_peak": 1.6935,
+      "wheel_tau_peak": 0.8562,
+      "leg_dq_peak": 4.516,
+      "leg_tau_peak": 41.4375,
+      "wheel_kd_values": [
+        0.5
+      ]
+    },
+    {
+      "key": "stand/Arming/1",
+      "start_s": 44.432,
+      "end_s": 44.452,
+      "frames": 1,
+      "wheel_dq_peak": 0.3804,
+      "wheel_tau_peak": 0.1719,
+      "leg_dq_peak": 0.6115,
+      "leg_tau_peak": 7.3,
+      "wheel_kd_values": [
+        0.5
+      ]
+    },
+    {
+      "key": "stand/Transition/1",
+      "start_s": 44.452,
+      "end_s": 44.472,
+      "frames": 1,
+      "wheel_dq_peak": 0.7854,
+      "wheel_tau_peak": 0.3594,
+      "leg_dq_peak": 0.2853,
+      "leg_tau_peak": 7.4,
+      "wheel_kd_values": [
+        0.5
+      ]
+    },
+    {
+      "key": "stand/Active/1",
+      "start_s": 44.472,
+      "end_s": 51.052,
+      "frames": 329,
+      "wheel_dq_peak": 0.8836,
+      "wheel_tau_peak": 0.4187,
+      "leg_dq_peak": 0.2598,
+      "leg_tau_peak": 7.45,
+      "wheel_kd_values": [
+        0.5
+      ]
+    },
+    {
+      "key": "step/Transition/1",
+      "start_s": 51.052,
+      "end_s": 51.072,
+      "frames": 1,
+      "wheel_dq_peak": 0.0245,
+      "wheel_tau_peak": 0.0375,
+      "leg_dq_peak": 0.0245,
+      "leg_tau_peak": 7.35,
+      "wheel_kd_values": [
+        0.5
+      ]
+    },
+    {
+      "key": "step/Active/1",
+      "start_s": 51.072,
+      "end_s": 158.852,
+      "frames": 5389,
+      "wheel_dq_peak": 12.2105,
+      "wheel_tau_peak": 13.8594,
+      "leg_dq_peak": 5.2851,
+      "leg_tau_peak": 34.7438,
+      "wheel_kd_values": [
+        0.5,
+        2.0
+      ]
+    },
+    {
+      "key": "return_stand/Transition/1",
+      "start_s": 158.852,
+      "end_s": 161.372,
+      "frames": 126,
+      "wheel_dq_peak": 0.135,
+      "wheel_tau_peak": 0.2844,
+      "leg_dq_peak": 0.1882,
+      "leg_tau_peak": 9.1687,
+      "wheel_kd_values": [
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2.0
+      ]
+    },
+    {
+      "key": "return_stand/Active/1",
+      "start_s": 161.372,
+      "end_s": 161.392,
+      "frames": 1,
+      "wheel_dq_peak": 0.0245,
+      "wheel_tau_peak": 0.0375,
+      "leg_dq_peak": 0.0552,
+      "leg_tau_peak": 4.6125,
+      "wheel_kd_values": [
+        0.5
+      ]
+    },
+    {
+      "key": "stand/Arming/1",
+      "start_s": 161.392,
+      "end_s": 161.412,
+      "frames": 1,
+      "wheel_dq_peak": 0.0368,
+      "wheel_tau_peak": 0.025,
+      "leg_dq_peak": 0.043,
+      "leg_tau_peak": 4.6312,
+      "wheel_kd_values": [
+        0.5
+      ]
+    },
+    {
+      "key": "stand/Transition/1",
+      "start_s": 161.412,
+      "end_s": 161.432,
+      "frames": 1,
+      "wheel_dq_peak": 0.0245,
+      "wheel_tau_peak": 0.025,
+      "leg_dq_peak": 0.0399,
+      "leg_tau_peak": 4.7812,
+      "wheel_kd_values": [
+        0.5
+      ]
+    },
+    {
+      "key": "stand/Active/1",
+      "start_s": 161.432,
+      "end_s": 162.372,
+      "frames": 47,
+      "wheel_dq_peak": 0.0614,
+      "wheel_tau_peak": 0.0375,
+      "leg_dq_peak": 0.0859,
+      "leg_tau_peak": 5.3063,
+      "wheel_kd_values": [
+        0.5
+      ]
+    },
+    {
+      "key": "squat/Transition/1",
+      "start_s": 162.372,
+      "end_s": 162.392,
+      "frames": 1,
+      "wheel_dq_peak": 0.0245,
+      "wheel_tau_peak": 0.0375,
+      "leg_dq_peak": 0.0153,
+      "leg_tau_peak": 5.25,
+      "wheel_kd_values": [
+        0.5
+      ]
+    },
+    {
+      "key": "squat/Active/1",
+      "start_s": 162.392,
+      "end_s": 169.372,
+      "frames": 349,
+      "wheel_dq_peak": 1.3622,
+      "wheel_tau_peak": 2.7281,
+      "leg_dq_peak": 2.0157,
+      "leg_tau_peak": 11.1938,
+      "wheel_kd_values": [
+        2.0
+      ]
+    },
+    {
+      "key": "Passive/Idle/0",
+      "start_s": 169.372,
+      "end_s": 170.392,
+      "frames": 51,
+      "wheel_dq_peak": 0.1104,
+      "wheel_tau_peak": 0.2719,
+      "leg_dq_peak": 0.0399,
+      "leg_tau_peak": 0.2438,
+      "wheel_kd_values": [
+        3.0
+      ]
+    }
+  ],
+  "oscillation_window_rule": "0.25s continuous windows, 100..500Hz energy >40% and band dq RMS >0.3 rad/s; analytic classifier only",
+  "oscillation_by_wheel": {
+    "12": {
+      "windows": 81,
+      "start_s": [
+        57.75,
+        58.75,
+        60.5,
+        61.25,
+        63.75,
+        64.0,
+        64.5,
+        64.75,
+        65.0,
+        68.5,
+        69.0,
+        70.5,
+        70.75,
+        71.0,
+        72.75,
+        73.0,
+        73.25,
+        73.5,
+        73.75,
+        74.0,
+        74.25,
+        75.0,
+        75.25,
+        75.5,
+        75.75,
+        76.0,
+        80.0,
+        80.25,
+        80.5,
+        80.75,
+        81.0,
+        89.75,
+        90.0,
+        90.25,
+        90.5,
+        90.75,
+        92.75,
+        93.0,
+        93.25,
+        93.5,
+        93.75,
+        96.5,
+        96.75,
+        97.0,
+        97.25,
+        99.75,
+        102.25,
+        102.5,
+        102.75,
+        104.5,
+        106.0,
+        106.25,
+        106.5,
+        106.75,
+        107.0,
+        110.0,
+        120.25,
+        122.0,
+        122.75,
+        124.0,
+        124.25,
+        125.25,
+        125.5,
+        125.75,
+        126.0,
+        126.25,
+        131.5,
+        134.75,
+        142.0,
+        142.25,
+        142.5,
+        142.75,
+        143.0,
+        143.25,
+        145.5,
+        146.5,
+        146.75,
+        147.0,
+        147.5,
+        147.75,
+        148.0
+      ],
+      "peak_hz_median": 417.76033361952653,
+      "peak_hz_range": [
+        340.0674943118482,
+        464.0921098844046
+      ]
+    },
+    "13": {
+      "windows": 0,
+      "start_s": [],
+      "peak_hz_median": null,
+      "peak_hz_range": []
+    },
+    "14": {
+      "windows": 0,
+      "start_s": [],
+      "peak_hz_median": null,
+      "peak_hz_range": []
+    },
+    "15": {
+      "windows": 1,
+      "start_s": [
+        142.0
+      ],
+      "peak_hz_median": 421.7772599043297,
+      "peak_hz_range": [
+        421.7772599043297,
+        421.7772599043297
+      ]
+    }
+  },
+  "examples": [
+    {
+      "start_s": 93,
+      "end_s": 93.25,
+      "fs": 1056.4516129032259,
+      "sticks_abs_max": {
+        "ly": 0.0,
+        "lx": 0.0,
+        "rx": 0.397
+      },
+      "q12": {
+        "min": 2.1692,
+        "max": 2.5338,
+        "peak_hz": 417.76033361952653,
+        "high_fraction": 0.0029543662768959245,
+        "high_rms": 0.00371768223594819
+      },
+      "dq12": {
+        "min": -9.1425,
+        "max": 3.5466,
+        "peak_hz": 417.76033361952653,
+        "high_fraction": 0.9613864271444283,
+        "high_rms": 3.9963600590827726
+      },
+      "tau12": {
+        "min": -10.3156,
+        "max": 9.2094,
+        "peak_hz": 413.74340733472343,
+        "high_fraction": 0.9329462304975912,
+        "high_rms": 5.461956766421076
+      },
+      "actual_wheel_command": {
+        "dq12": [
+          -2.7365,
+          -0.9905
+        ],
+        "kp12": [
+          0.0,
+          0.0
+        ],
+        "kd12": [
+          2.0,
+          2.0
+        ],
+        "tau12": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "start_s": 143,
+      "end_s": 143.25,
+      "fs": 1052.2088353413656,
+      "sticks_abs_max": {
+        "ly": 0.0,
+        "lx": 0.0,
+        "rx": 0.736
+      },
+      "q12": {
+        "min": 8.9742,
+        "max": 9.0244,
+        "peak_hz": 420.0833753264007,
+        "high_fraction": 0.11213036532109653,
+        "high_rms": 0.0036400846442108522
+      },
+      "dq12": {
+        "min": -8.8235,
+        "max": 7.7681,
+        "peak_hz": 420.0833753264007,
+        "high_fraction": 0.9708639346968387,
+        "high_rms": 3.9378162933261134
+      },
+      "tau12": {
+        "min": -11.4719,
+        "max": 8.85,
+        "peak_hz": 420.0833753264007,
+        "high_fraction": 0.8992064153360273,
+        "high_rms": 4.825460230806153
+      },
+      "actual_wheel_command": {
+        "dq12": [
+          -0.8233,
+          1.0431
+        ],
+        "kp12": [
+          0.0,
+          0.0
+        ],
+        "kd12": [
+          2.0,
+          2.0
+        ],
+        "tau12": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "start_s": 145.5,
+      "end_s": 145.75,
+      "fs": 1056.4516129032259,
+      "sticks_abs_max": {
+        "ly": 0.909,
+        "lx": 0.0,
+        "rx": 0.0
+      },
+      "q12": {
+        "min": 9.1573,
+        "max": 9.9794,
+        "peak_hz": 405.70955476511716,
+        "high_fraction": 0.000790437905708466,
+        "high_rms": 0.002614321004360747
+      },
+      "dq12": {
+        "min": -2.6753,
+        "max": 12.2105,
+        "peak_hz": 405.70955476511716,
+        "high_fraction": 0.7004246619974411,
+        "high_rms": 2.6489442174504108
+      },
+      "tau12": {
+        "min": -12.4656,
+        "max": 9.8938,
+        "peak_hz": 405.70955476511716,
+        "high_fraction": 0.8810393064619153,
+        "high_rms": 3.9519132523640876
+      },
+      "actual_wheel_command": {
+        "dq12": [
+          0.0565,
+          7.2299
+        ],
+        "kp12": [
+          0.0,
+          0.0
+        ],
+        "kd12": [
+          2.0,
+          2.0
+        ],
+        "tau12": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "start_s": 148,
+      "end_s": 148.25,
+      "fs": 1052.2088353413656,
+      "sticks_abs_max": {
+        "ly": 0.0,
+        "lx": 0.0,
+        "rx": 0.0
+      },
+      "q12": {
+        "min": 9.6673,
+        "max": 9.7807,
+        "peak_hz": 384.07622886985206,
+        "high_fraction": 0.009598595007118465,
+        "high_rms": 0.0019438361822362146
+      },
+      "dq12": {
+        "min": -9.1548,
+        "max": 7.7926,
+        "peak_hz": 384.07622886985206,
+        "high_fraction": 0.8674764745799437,
+        "high_rms": 2.011737152970853
+      },
+      "tau12": {
+        "min": -8.3531,
+        "max": 13.8594,
+        "peak_hz": 384.07622886985206,
+        "high_fraction": 0.8735012826437214,
+        "high_rms": 3.0801330659439823
+      },
+      "actual_wheel_command": {
+        "dq12": [
+          0.2426,
+          2.2078
+        ],
+        "kp12": [
+          0.0,
+          0.0
+        ],
+        "kd12": [
+          2.0,
+          2.0
+        ],
+        "tau12": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  ],
+  "sticks": {
+    "ly": {
+      "episodes": 20,
+      "occupied_seconds": 4.84,
+      "max_episode_seconds": 0.36,
+      "abs_peak": 1.0
+    },
+    "lx": {
+      "episodes": 5,
+      "occupied_seconds": 1.1,
+      "max_episode_seconds": 0.32,
+      "abs_peak": 0.769
+    },
+    "rx": {
+      "episodes": 44,
+      "occupied_seconds": 26.52,
+      "max_episode_seconds": 3.42,
+      "abs_peak": 1.0
+    }
+  },
+  "models": {
+    "部署参考\\cldog\\src\\inference\\robots\\as2w\\models\\flatstep\\policy.onnx": "77ed94b680d45e0e732862be2614faf49b89e689cfbe0bc56c5eb0a1be32cf3a",
+    "部署参考\\cpp_deploy-as2w\\models\\flatstep\\policy.onnx": "77ed94b680d45e0e732862be2614faf49b89e689cfbe0bc56c5eb0a1be32cf3a",
+    "1127_success_archive:models/flatstep/policy.onnx": "77ed94b680d45e0e732862be2614faf49b89e689cfbe0bc56c5eb0a1be32cf3a"
+  },
+  "old_v9_session": {
+    "source": "部署参考\\1128_策略3落地慢速\\启动脚本工程\\logs\\field_sessions\\20261128-104119_v66glideland-flatstep-factory",
+    "policy_frames": 2389,
+    "tick_intervals": [
+      [
+        525814,
+        544974
+      ],
+      [
+        566054,
+        581274
+      ],
+      [
+        600014,
+        603973
+      ],
+      [
+        624693,
+        634053
+      ]
+    ],
+    "monitor_samples": 23854,
+    "monitoring_nominal_hz": 500,
+    "wheel_dq_peaks": {
+      "dq12": 12.1859,
+      "dq13": 9.86656,
+      "dq14": 10.8851,
+      "dq15": 10.517
+    },
+    "wheel_tau_peaks": {
+      "tau12": 7.49375,
+      "tau13": 8.6375,
+      "tau14": 7.55937,
+      "tau15": 5.18125
+    },
+    "command_peaks": {
+      "cmdFL": 14.2153988,
+      "cmdFR": 10.2926168,
+      "cmdRL": 11.0047102,
+      "cmdRR": 9.27059364
+    },
+    "command_axes_peaks": {
+      "vx": 0.800000012,
+      "vy": 0.449999988,
+      "wz": 0.800000012
+    },
+    "command_step_peaks": {
+      "cmdFL": 4.153499129999999,
+      "cmdFR": 4.53760338,
+      "cmdRL": 2.56623602,
+      "cmdRR": 3.16870689
+    }
+  },
+  "new_step_wheels": {
+    "12": {
+      "dq_peak": 12.2105,
+      "tau_peak": 13.8594,
+      "command_peak": 8.7313,
+      "command_step_peak": 4.6516
+    },
+    "13": {
+      "dq_peak": 9.1793,
+      "tau_peak": 7.575,
+      "command_peak": 9.5744,
+      "command_step_peak": 6.000100000000001
+    },
+    "14": {
+      "dq_peak": 9.6579,
+      "tau_peak": 6.9219,
+      "command_peak": 8.8097,
+      "command_step_peak": 3.2202
+    },
+    "15": {
+      "dq_peak": 7.1545,
+      "tau_peak": 6.0719,
+      "command_peak": 8.1452,
+      "command_step_peak": 3.2737999999999996
+    }
+  },
+  "timing_association": {
+    "False": {
+      "windows": 349,
+      "windows_with_gap_ge6ms": 23,
+      "max_gap_ms": 8.0
+    },
+    "True": {
+      "windows": 81,
+      "windows_with_gap_ge6ms": 2,
+      "max_gap_ms": 8.0
+    }
+  }
+}

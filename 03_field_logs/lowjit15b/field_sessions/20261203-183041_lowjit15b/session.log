@@ -1,0 +1,40 @@
+[field-session] mode=lowjit15b monitor=180s dry_run=0 dir=/root/field_sessions/20261203-183041_lowjit15b limits=<yaml>
+[field-session] step1 binary: build-lowjit15b/deploy/robots/as2w/lowjit15b/as2w_lowjit15b_publish
+5623ce1701db66baa706facad58f7642ee063d7b519fabf1895bda60e5c67fa0  deploy/robots/as2w/common/as2w_publish.cpp
+8d10ab4259aec21bce57b8988fd2f5c9fb189a0452b9d5242fe6a49a33a83895  tools/run_lowjit15b_trial.sh
+f7d431e1ae921c23ef8b83bd2e5c6e37500e05f364f51c36dec6db20dba4cfdd  tools/run_lowjit15b_field_session.sh
+80a4865923bf23c5ae5e9e1587ffe00e7227caf7920efcf55d292df9c8143f78  config/r152_measured.map
+c1977317b9d1f92abcd49e0137af1d51d88abeb7b422ad1faf8751518bb20bbe  models/factorystand/stand_trajectory_official.csv
+cbd6d539287f898d877d44c7062ebe47abd1fa07c1d05899c9e113df475806de  models/lowjit15b/deploy.yaml
+7686c4121c058ceb2ed8299917d360c65322d70c960a73f5bb513f6da4a4c6c1  models/lowjit15b/policy.onnx
+df9b9184fc32446b46d402b259070b82f457008b7c9df868e7da0ace44abdff3  build-lowjit15b/deploy/robots/as2w/lowjit15b/as2w_lowjit15b_publish
+[field-session] step1 audit: AUDIT PASS: synthetic HG frames and wake timing; command slew and field safety guards; offline fault injection (warn/hard/motorstate/remote-timeout/slew); firmware acceptance unknown
+HIP FRAME: map hip sign=1 stored_pose_constants=negated
+FACTORY-STAND AUDIT PASS: rise 200/4, factory pose, wheel kd=.5, end kp/kd 200/4 (held, no 55/2 blend; B direct takeover), DDS target frame-invariant
+AS2W_LOWJIT15B AUDIT PASS: obs 57 | act 16 | legs 55/2 at 0.125/0.25 + wheels 0/1.0 at 5.0 (kd10 test variant) | envelope 1.5/0.5/1.8 | jerk-limited shaper A=1.2 J=3.0 decel 1.81 (vx only; vy/wz direct) | model_version as2w-f35s44-lowjit-scurve-kd10-20261203
+[field-session] step2 probe: low packets=1034 tick=4671399 mode_pr=0 mode_machine=2 imu_wxyz=0.991244,-0.00394117,0.00529579,-0.131877, gyro=0.0191748,0.00319579,0, m0=-0.609044,-0.00306796 m1=0.970489,0 m2=-2.71064,0 m3=0.618847,-0.00306796 m4=0.93408,-0.00920388 m5=-2.69538,0.00409062 m6=-0.563744,0.00306796 m7=0.958049,0.00920388 m8=-2.71998,-0.00409062 m9=0.580953,-0.00306796 m10=0.938796,0 m11=-2.72578,0 m12=3.44252,0 m13=3.77446,0 m14=14.0803,0 m15=3.3987,0 m16=0,0 m17=0,0 m18=0,0 m19=0,0 m20=0,0 m21=0,0 m22=0,0 m23=0,0 m24=0,0 m25=0,0 m26=0,0 m27=0,0 m28=0,0 m29=0,0 m30=0,0 m31=0,0 m32=0,0 m33=0,0 m34=0,0
+[field-session] step3 motion-mode: MotionSwitcher CheckMode rc=0 form=1 name=
+[field-session] step3 already released (name empty) -> continue
+[field-session] step4 sample: LOW_SAMPLE,2003,2077,1,4673720,0,2,0.991229,-0.00379069,0.00546399,-0.131985,0.00745685,0.00745685,0.00319579,-0.609038,
+[field-session] step4 packets=2077 16-axis modes={0}
+[field-session] step4 prone calf gate=yes
+[field-session] step5 starting 180s monitoring (low-capture/low-protection capped at 180s)
+[field-session] step6 launching: bash tools/run_lowjit15b_trial.sh --debug 
+[field-session]     >>> Passive ready expected in ~3-5s; then hand the remote to the operator.
+[field-session]     >>> A = factory 200/4 rise on the measured ai_stand_up tape (HELD, no 55/2 blend).
+[field-session]     >>> B = gate-checked same-frame takeover: legs 55/2, wheels 0/1.0, no handoff blend.
+[field-session]     >>> LY = vx, LX = vy, RX = wz. Y = squat, A in walk = brake -> FixedStand, X = emergency. 180 s cap.
+[field-session] publisher exited rc=0
+[field-session] debug diagnostics archived: debug_policy.csv (3017 lines)
+[field-session] debug diagnostics archived: debug_lowcmd.csv (37711 lines)
+[field-session] monitoring done; artifacts:
+total 60200
+drwxr-xr-x.   2 root root     3440 Dec  3 18:32 .
+drwxr-xr-x. 494 root root    57344 Dec  3 18:30 ..
+-rw-r--r--.   1 root root 16746499 Dec  3 18:32 debug_lowcmd.csv
+-rw-r--r--.   1 root root  6831849 Dec  3 18:32 debug_policy.csv
+-rw-r--r--.   1 root root 34460572 Dec  3 18:32 low_capture_fast.log
+-rw-r--r--.   1 root root  3407872 Dec  3 18:32 low_protection.log
+-rw-r--r--.   1 root root    65104 Dec  3 18:32 publisher.log
+-rw-r--r--.   1 root root     3562 Dec  3 18:32 session.log
+[field-session] session complete (mode=lowjit15b rc=0). Copy /root/field_sessions/20261203-183041_lowjit15b back to the workstation logs dir and append INDEX.

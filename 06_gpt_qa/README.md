@@ -1,0 +1,1 @@
+External GPT is a read-only reviewer. Return questions and recommendations in chat; the local agent answers with file-backed evidence in append-only ANSWERS_ROUND_n files. Never silently replace original claims.

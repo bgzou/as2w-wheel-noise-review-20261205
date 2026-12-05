@@ -1,0 +1,9 @@
+session=20261203-164627_lowjit15b-dry-run
+packaged_at=2026-12-03T16:46:30
+mode=DRY_RUN
+six_piece_present=1/6
+six_piece_missing=publisher.log,debug_policy.csv,debug_lowcmd.csv,low_capture_fast.log,low_protection.log
+
+file,bytes,sha256
+session.log,2488,6628851729e5d1f4dd783f45d724288e7c1e1471c28cba8cc59ba12dd86387d2
+20261203-164627_laptop_console.log,5036,dd04c40faaa37868f852eadab1ab3ed02f9214bd3b19c2e9b93c9b5017565e7a

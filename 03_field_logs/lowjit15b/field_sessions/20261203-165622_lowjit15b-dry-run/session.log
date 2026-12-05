@@ -1,0 +1,21 @@
+[field-session] mode=lowjit15b monitor=20s dry_run=1 dir=/root/field_sessions/20261203-165622_lowjit15b-dry-run limits=<yaml>
+[field-session] step1 binary: build-lowjit15b/deploy/robots/as2w/lowjit15b/as2w_lowjit15b_publish
+5623ce1701db66baa706facad58f7642ee063d7b519fabf1895bda60e5c67fa0  deploy/robots/as2w/common/as2w_publish.cpp
+bf29c6fb0ae796bad720bb7ba7cf0c3ba07f8ae9630bfc1cd1015d966564f6b4  tools/run_lowjit15b_trial.sh
+a0003749f286753a57e9050b60045819123cc9dca25ae933c3d6c73e3ae73d72  tools/run_lowjit15b_field_session.sh
+80a4865923bf23c5ae5e9e1587ffe00e7227caf7920efcf55d292df9c8143f78  config/r152_measured.map
+c1977317b9d1f92abcd49e0137af1d51d88abeb7b422ad1faf8751518bb20bbe  models/factorystand/stand_trajectory_official.csv
+7c94a9f0ececa14c8a7488183b0c901cb31bb944e6135a1a6c8a29e683b84190  models/lowjit15b/deploy.yaml
+7686c4121c058ceb2ed8299917d360c65322d70c960a73f5bb513f6da4a4c6c1  models/lowjit15b/policy.onnx
+5400dcb269920af58142f07a6276fa2632ba5f231ce5fb0c0691e5d37aeb3586  build-lowjit15b/deploy/robots/as2w/lowjit15b/as2w_lowjit15b_publish
+[field-session] step1 audit: AUDIT PASS: synthetic HG frames and wake timing; command slew and field safety guards; offline fault injection (warn/hard/motorstate/remote-timeout/slew); firmware acceptance unknown
+HIP FRAME: map hip sign=1 stored_pose_constants=negated
+FACTORY-STAND AUDIT PASS: rise 200/4, factory pose, wheel kd=.5, end kp/kd 200/4 (held, no 55/2 blend; B direct takeover), DDS target frame-invariant
+AS2W_LOWJIT15B AUDIT PASS: obs 57 | act 16 | legs 55/2 at 0.125/0.25 + wheels 0/2 at 5.0 | envelope 1.5/0.5/1.8 | jerk-limited shaper A=1.2 J=3.0 decel 1.81 (vx only; vy/wz direct) | model_version as2w-f35s44-lowjit-scurve-20261203
+[field-session] step2 probe: low packets=1035 tick=1545446 mode_pr=0 mode_machine=2 imu_wxyz=0.93571,-0.00553391,0.000373786,0.352726, gyro=0.00958738,0.00319579,0.00213053, m0=-0.585148,-0.00613592 m1=0.990029,0.0153398 m2=-2.72287,-0.00818123 m3=0.591493,0 m4=0.958313,-0.00920388 m5=-2.71624,0 m6=-0.582272,0 m7=0.983791,0.0184078 m8=-2.70892,-0.0122718 m9=0.595742,0.00306796 m10=0.966258,-0.0122718 m11=-2.71924,0.00409062 m12=544.386,0 m13=476.036,0 m14=500.652,0 m15=538.556,0 m16=0,0 m17=0,0 m18=0,0 m19=0,0 m20=0,0 m21=0,0 m22=0,0 m23=0,0 m24=0,0 m25=0,0 m26=0,0 m27=0,0 m28=0,0 m29=0,0 m30=0,0 m31=0,0 m32=0,0 m33=0,0 m34=0,0
+[field-session] step3 motion-mode: MotionSwitcher CheckMode rc=0 form=1 name=
+[field-session] step3 already released (name empty) -> continue
+[field-session] step4 sample: LOW_SAMPLE,2007,2047,0,1547812,0,2,0.935757,-0.00538799,0.000349936,0.352605,0,0.00106526,0,-0.585154,-0.0122718,0,-0.06
+[field-session] step4 packets=2047 16-axis modes={0}
+[field-session] step4 prone calf gate=yes
+[field-session] dry-run: steps 1-4 PASS; would now start monitoring + lowjit15b launcher (A 200/4, B direct takeover 55/2 + wheels 0/2, LY/LX/RX inside yaml, Y squat)

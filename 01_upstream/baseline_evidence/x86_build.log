@@ -1,0 +1,187 @@
+
+$ cmake -S /root/as2w_deploy_build/work/1.交付方编译测试_20261203/cpp_deploy-as2w -B /root/as2w_deploy_build/work/1.交付方编译测试_20261203/输出/_work/lowjit15b/build-lowjit15b -DAS2W_LOWJIT15B=ON -DBUILD_TESTING=ON -DONNXRUNTIME_ROOT=/root/deps/onnxruntime-linux-x64-1.22.0 -DCMAKE_PREFIX_PATH=/root/deps/sdk2 -DCMAKE_BUILD_TYPE=Release
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Configuring done (0.4s)
+-- Generating done (0.0s)
+-- Build files have been written to: /root/as2w_deploy_build/work/1.交付方编译测试_20261203/输出/_work/lowjit15b/build-lowjit15b
+
+$ cmake --build /root/as2w_deploy_build/work/1.交付方编译测试_20261203/输出/_work/lowjit15b/build-lowjit15b --parallel 128
+[  9%] Building CXX object CMakeFiles/as2w_policy.dir/src/policy.cpp.o
+[ 27%] Building CXX object deploy/robots/as2w/lowjit15b/CMakeFiles/as2w_lowjit15b_publish.dir/lowjit15b_controller.cpp.o
+[ 27%] Building CXX object deploy/robots/as2w/lowjit15b/CMakeFiles/as2w_lowjit15b_publish.dir/__/common/as2w_publish.cpp.o
+[ 36%] Linking CXX static library libas2w_policy.a
+[ 36%] Built target as2w_policy
+[ 63%] Building CXX object CMakeFiles/as2w_bench.dir/src/benchmark.cpp.o
+[ 63%] Building CXX object CMakeFiles/as2w_controller_test.dir/src/controller_test.cpp.o
+[ 63%] Building CXX object CMakeFiles/as2w_deploy.dir/src/main.cpp.o
+[ 72%] Linking CXX executable as2w_controller_test
+/root/as2w_deploy_build/work/1.交付方编译测试_20261203/cpp_deploy-as2w/deploy/robots/as2w/common/as2w_publish.cpp: In lambda function:
+/root/as2w_deploy_build/work/1.交付方编译测试_20261203/cpp_deploy-as2w/deploy/robots/as2w/common/as2w_publish.cpp:8359:41: error: ‘g_lowjit_shaper’ was not declared in this scope
+ 8359 |                     lowjit_shaper_reset(g_lowjit_shaper);
+      |                                         ^~~~~~~~~~~~~~~
+/root/as2w_deploy_build/work/1.交付方编译测试_20261203/cpp_deploy-as2w/deploy/robots/as2w/common/as2w_publish.cpp:8359:21: error: ‘lowjit_shaper_reset’ was not declared in this scope
+ 8359 |                     lowjit_shaper_reset(g_lowjit_shaper);
+      |                     ^~~~~~~~~~~~~~~~~~~
+/root/as2w_deploy_build/work/1.交付方编译测试_20261203/cpp_deploy-as2w/deploy/robots/as2w/common/as2w_publish.cpp:8363:51: error: ‘g_lowjit_shaper’ was not declared in this scope
+ 8363 |                     slewed_command = lowjit_shape(g_lowjit_shaper, desired_cmd, config.dt);
+      |                                                   ^~~~~~~~~~~~~~~
+[ 72%] Built target as2w_controller_test
+/root/as2w_deploy_build/work/1.交付方编译测试_20261203/cpp_deploy-as2w/deploy/robots/as2w/common/as2w_publish.cpp:8363:38: error: ‘lowjit_shape’ was not declared in this scope
+ 8363 |                     slewed_command = lowjit_shape(g_lowjit_shaper, desired_cmd, config.dt);
+      |                                      ^~~~~~~~~~~~
+[ 81%] Linking CXX executable as2w_deploy
+[ 90%] Linking CXX executable as2w_bench
+[ 90%] Built target as2w_deploy
+[ 90%] Built target as2w_bench
+gmake[2]: *** [deploy/robots/as2w/lowjit15b/CMakeFiles/as2w_lowjit15b_publish.dir/build.make:76: deploy/robots/as2w/lowjit15b/CMakeFiles/as2w_lowjit15b_publish.dir/__/common/as2w_publish.cpp.o] Error 1
+gmake[2]: *** Waiting for unfinished jobs....
+gmake[1]: *** [CMakeFiles/Makefile2:966: deploy/robots/as2w/lowjit15b/CMakeFiles/as2w_lowjit15b_publish.dir/all] Error 2
+gmake: *** [Makefile:101: all] Error 2
+
+$ cmake -S /root/as2w_deploy_build/work/1.交付方编译测试_20261203/cpp_deploy-as2w -B /root/as2w_deploy_build/work/1.交付方编译测试_20261203/输出/_work/lowjit15b/build-lowjit15b -DAS2W_LOWJIT15B=ON -DBUILD_TESTING=ON -DONNXRUNTIME_ROOT=/root/deps/onnxruntime-linux-x64-1.22.0 -DCMAKE_PREFIX_PATH=/root/deps/sdk2 -DCMAKE_BUILD_TYPE=Release
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Configuring done (0.4s)
+-- Generating done (0.0s)
+-- Build files have been written to: /root/as2w_deploy_build/work/1.交付方编译测试_20261203/输出/_work/lowjit15b/build-lowjit15b
+
+$ cmake --build /root/as2w_deploy_build/work/1.交付方编译测试_20261203/输出/_work/lowjit15b/build-lowjit15b --parallel 128
+[ 27%] Building CXX object deploy/robots/as2w/lowjit15b/CMakeFiles/as2w_lowjit15b_publish.dir/__/common/as2w_publish.cpp.o
+[ 27%] Building CXX object CMakeFiles/as2w_policy.dir/src/policy.cpp.o
+[ 27%] Building CXX object deploy/robots/as2w/lowjit15b/CMakeFiles/as2w_lowjit15b_publish.dir/lowjit15b_controller.cpp.o
+[ 36%] Linking CXX static library libas2w_policy.a
+[ 36%] Built target as2w_policy
+[ 45%] Building CXX object CMakeFiles/as2w_controller_test.dir/src/controller_test.cpp.o
+[ 54%] Building CXX object CMakeFiles/as2w_bench.dir/src/benchmark.cpp.o
+[ 63%] Building CXX object CMakeFiles/as2w_deploy.dir/src/main.cpp.o
+[ 72%] Linking CXX executable as2w_controller_test
+[ 72%] Built target as2w_controller_test
+[ 81%] Linking CXX executable as2w_deploy
+[ 90%] Linking CXX executable as2w_bench
+[ 90%] Built target as2w_deploy
+[ 90%] Built target as2w_bench
+[100%] Linking CXX executable as2w_lowjit15b_publish
+/usr/bin/ld: CMakeFiles/as2w_lowjit15b_publish.dir/__/common/as2w_publish.cpp.o: in function `main::{lambda()#6}::operator()() const':
+as2w_publish.cpp:(.text+0x74ee): undefined reference to `as2w_flatstep_deploy::Controller::step(as2w_flatstep_deploy::SensorState const&, std::array<float, 3ul> const&, float)'
+/usr/bin/ld: as2w_publish.cpp:(.text+0x825d): undefined reference to `as2w_flatstep_deploy::Controller::arm()'
+/usr/bin/ld: as2w_publish.cpp:(.text+0x93a2): undefined reference to `as2w_flatstep_deploy::Controller::step(as2w_flatstep_deploy::SensorState const&, std::array<float, 3ul> const&, float)'
+/usr/bin/ld: as2w_publish.cpp:(.text+0x9b57): undefined reference to `as2w_flatstep_deploy::Controller::step(as2w_flatstep_deploy::SensorState const&, std::array<float, 3ul> const&, float)'
+/usr/bin/ld: as2w_publish.cpp:(.text+0xa478): undefined reference to `as2w_flatstep_deploy::Controller::stop()'
+/usr/bin/ld: CMakeFiles/as2w_lowjit15b_publish.dir/__/common/as2w_publish.cpp.o: in function `main':
+as2w_publish.cpp:(.text.startup+0x853): undefined reference to `as2w_flatstep_deploy::load_config(std::filesystem::__cxx11::path const&)'
+/usr/bin/ld: as2w_publish.cpp:(.text.startup+0x8e4): undefined reference to `as2w_flatstep_deploy::Controller::Controller(as2w_flatstep_deploy::Config)'
+collect2: error: ld returned 1 exit status
+gmake[2]: *** [deploy/robots/as2w/lowjit15b/CMakeFiles/as2w_lowjit15b_publish.dir/build.make:117: deploy/robots/as2w/lowjit15b/as2w_lowjit15b_publish] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:966: deploy/robots/as2w/lowjit15b/CMakeFiles/as2w_lowjit15b_publish.dir/all] Error 2
+gmake: *** [Makefile:101: all] Error 2
+
+$ cmake -S /root/as2w_deploy_build/work/1.交付方编译测试_20261203/cpp_deploy-as2w -B /root/as2w_deploy_build/work/1.交付方编译测试_20261203/输出/_work/lowjit15b/build-lowjit15b -DAS2W_LOWJIT15B=ON -DBUILD_TESTING=ON -DONNXRUNTIME_ROOT=/root/deps/onnxruntime-linux-x64-1.22.0 -DCMAKE_PREFIX_PATH=/root/deps/sdk2 -DCMAKE_BUILD_TYPE=Release
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Configuring done (0.4s)
+-- Generating done (0.0s)
+-- Build files have been written to: /root/as2w_deploy_build/work/1.交付方编译测试_20261203/输出/_work/lowjit15b/build-lowjit15b
+
+$ cmake --build /root/as2w_deploy_build/work/1.交付方编译测试_20261203/输出/_work/lowjit15b/build-lowjit15b --parallel 128
+[  9%] Building CXX object CMakeFiles/as2w_policy.dir/src/policy.cpp.o
+[ 18%] Building CXX object deploy/robots/as2w/lowjit15b/CMakeFiles/as2w_lowjit15b_publish.dir/__/common/as2w_publish.cpp.o
+[ 27%] Building CXX object deploy/robots/as2w/lowjit15b/CMakeFiles/as2w_lowjit15b_publish.dir/lowjit15b_controller.cpp.o
+[ 36%] Linking CXX static library libas2w_policy.a
+[ 36%] Built target as2w_policy
+[ 45%] Building CXX object CMakeFiles/as2w_deploy.dir/src/main.cpp.o
+[ 63%] Building CXX object CMakeFiles/as2w_bench.dir/src/benchmark.cpp.o
+[ 63%] Building CXX object CMakeFiles/as2w_controller_test.dir/src/controller_test.cpp.o
+[ 72%] Linking CXX executable as2w_controller_test
+[ 72%] Built target as2w_controller_test
+[ 81%] Linking CXX executable as2w_deploy
+[ 90%] Linking CXX executable as2w_bench
+[ 90%] Built target as2w_deploy
+[ 90%] Built target as2w_bench
+[100%] Linking CXX executable as2w_lowjit15b_publish
+[100%] Built target as2w_lowjit15b_publish
+
+$ cmake -S /root/as2w_deploy_build/work/1.交付方编译测试_20261203/cpp_deploy-as2w -B /root/as2w_deploy_build/work/1.交付方编译测试_20261203/输出/_work/lowjit15b/build-lowjit15b -DAS2W_LOWJIT15B=ON -DBUILD_TESTING=ON -DONNXRUNTIME_ROOT=/root/deps/onnxruntime-linux-x64-1.22.0 -DCMAKE_PREFIX_PATH=/root/deps/sdk2 -DCMAKE_BUILD_TYPE=Release
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Configuring done (0.4s)
+-- Generating done (0.0s)
+-- Build files have been written to: /root/as2w_deploy_build/work/1.交付方编译测试_20261203/输出/_work/lowjit15b/build-lowjit15b
+
+$ cmake --build /root/as2w_deploy_build/work/1.交付方编译测试_20261203/输出/_work/lowjit15b/build-lowjit15b --parallel 128
+[  9%] Building CXX object CMakeFiles/as2w_policy.dir/src/policy.cpp.o
+[ 18%] Building CXX object deploy/robots/as2w/lowjit15b/CMakeFiles/as2w_lowjit15b_publish.dir/__/common/as2w_publish.cpp.o
+[ 27%] Building CXX object deploy/robots/as2w/lowjit15b/CMakeFiles/as2w_lowjit15b_publish.dir/lowjit15b_controller.cpp.o
+[ 36%] Linking CXX static library libas2w_policy.a
+[ 36%] Built target as2w_policy
+[ 54%] Building CXX object CMakeFiles/as2w_bench.dir/src/benchmark.cpp.o
+[ 54%] Building CXX object CMakeFiles/as2w_deploy.dir/src/main.cpp.o
+[ 63%] Building CXX object CMakeFiles/as2w_controller_test.dir/src/controller_test.cpp.o
+[ 72%] Linking CXX executable as2w_controller_test
+[ 72%] Built target as2w_controller_test
+[ 81%] Linking CXX executable as2w_deploy
+[ 90%] Linking CXX executable as2w_bench
+[ 90%] Built target as2w_deploy
+[ 90%] Built target as2w_bench
+[100%] Linking CXX executable as2w_lowjit15b_publish
+[100%] Built target as2w_lowjit15b_publish
+
+$ cmake -S /root/as2w_deploy_build/work/1.交付方编译测试_20261203/cpp_deploy-as2w -B /root/as2w_deploy_build/work/1.交付方编译测试_20261203/输出/_work/lowjit15b/build-lowjit15b -DAS2W_LOWJIT15B=ON -DBUILD_TESTING=ON -DONNXRUNTIME_ROOT=/root/deps/onnxruntime-linux-x64-1.22.0 -DCMAKE_PREFIX_PATH=/root/deps/sdk2 -DCMAKE_BUILD_TYPE=Release
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Configuring done (0.4s)
+-- Generating done (0.0s)
+-- Build files have been written to: /root/as2w_deploy_build/work/1.交付方编译测试_20261203/输出/_work/lowjit15b/build-lowjit15b
+
+$ cmake --build /root/as2w_deploy_build/work/1.交付方编译测试_20261203/输出/_work/lowjit15b/build-lowjit15b --parallel 128
+[  9%] Building CXX object CMakeFiles/as2w_policy.dir/src/policy.cpp.o
+[ 18%] Building CXX object deploy/robots/as2w/lowjit15b/CMakeFiles/as2w_lowjit15b_publish.dir/__/common/as2w_publish.cpp.o
+[ 27%] Building CXX object deploy/robots/as2w/lowjit15b/CMakeFiles/as2w_lowjit15b_publish.dir/lowjit15b_controller.cpp.o
+[ 36%] Linking CXX static library libas2w_policy.a
+[ 36%] Built target as2w_policy
+[ 54%] Building CXX object CMakeFiles/as2w_bench.dir/src/benchmark.cpp.o
+[ 54%] Building CXX object CMakeFiles/as2w_deploy.dir/src/main.cpp.o
+[ 63%] Building CXX object CMakeFiles/as2w_controller_test.dir/src/controller_test.cpp.o
+[ 72%] Linking CXX executable as2w_controller_test
+[ 72%] Built target as2w_controller_test
+[ 81%] Linking CXX executable as2w_deploy
+[ 90%] Linking CXX executable as2w_bench
+[ 90%] Built target as2w_deploy
+[ 90%] Built target as2w_bench
+[100%] Linking CXX executable as2w_lowjit15b_publish
+[100%] Built target as2w_lowjit15b_publish

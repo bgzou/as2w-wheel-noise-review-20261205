@@ -1,0 +1,910 @@
+[
+  {
+    "source_id": "03_field_logs/lowjit15b/20261203-164627_laptop_console.log",
+    "kind": "raw_log_sanitized",
+    "source_bytes": 5036,
+    "source_sha256": "dd04c40faaa37868f852eadab1ab3ed02f9214bd3b19c2e9b93c9b5017565e7a",
+    "public_sha256": "9b29aaecf852195aefacc0c800c59c50bf4a04eb819d4ab5693afbacd834bef5",
+    "public_bytes": 5040,
+    "parts": [
+      "03_field_logs/lowjit15b/20261203-164627_laptop_console.log"
+    ]
+  },
+  {
+    "source_id": "03_field_logs/lowjit15b/20261203-164935_laptop_console.log",
+    "kind": "raw_log_sanitized",
+    "source_bytes": 5084,
+    "source_sha256": "6eaf21bd531a9e0642810e8602329211892cab7e677abb5251bf7de5e4b96a94",
+    "public_sha256": "cba146c6cd67c7e32a29941b98b81dd6fa2a2e9fb0375a314a0c9efca8af890e",
+    "public_bytes": 5088,
+    "parts": [
+      "03_field_logs/lowjit15b/20261203-164935_laptop_console.log"
+    ]
+  },
+  {
+    "source_id": "03_field_logs/lowjit15b/20261203-164952_laptop_console.log",
+    "kind": "raw_log_sanitized",
+    "source_bytes": 138378,
+    "source_sha256": "f6050cbc74d39d803b391aea2cbb4de92be2b629dffcfcf5f73a4a1e5aad07ad",
+    "public_sha256": "d67771261aebd3c43cb43155829130b0e2bf77d4aa5040a71e114d758982f94c",
+    "public_bytes": 138406,
+    "parts": [
+      "03_field_logs/lowjit15b/20261203-164952_laptop_console.log"
+    ]
+  },
+  {
+    "source_id": "03_field_logs/lowjit15b/20261203-165622_laptop_console.log",
+    "kind": "raw_log_sanitized",
+    "source_bytes": 5874,
+    "source_sha256": "b33820dd93f8a1c4799c4490f16b9e487502bec599cc495ac459681a5a9c6c69",
+    "public_sha256": "6735d7330b69d8478c679489e928408492e2dab0c49cc0826e380f3f0d3f73f5",
+    "public_bytes": 5878,
+    "parts": [
+      "03_field_logs/lowjit15b/20261203-165622_laptop_console.log"
+    ]
+  },
+  {
+    "source_id": "03_field_logs/lowjit15b/20261203-165949_laptop_console.log",
+    "kind": "raw_log_sanitized",
+    "source_bytes": 138736,
+    "source_sha256": "721067af285956d83094b823ade3831e009a90f1930ca105ea6fa80beab79efd",
+    "public_sha256": "7efade3ac685a3329c5636d6963d666233ec2fb7e88f47c60ce06bd05c34b8ef",
+    "public_bytes": 138764,
+    "parts": [
+      "03_field_logs/lowjit15b/20261203-165949_laptop_console.log"
+    ]
+  },
+  {
+    "source_id": "03_field_logs/lowjit15b/20261203-180231_laptop_console.log",
+    "kind": "raw_log_sanitized",
+    "source_bytes": 5218,
+    "source_sha256": "7e45d8ef6b439a0e2e4b194a7b69b9dfcf1c14c029939846f145d5e1b81f407c",
+    "public_sha256": "9923c07e716178d9b1e907769aa63ec9599d0489e0de52c2d5113412bc015191",
+    "public_bytes": 5222,
+    "parts": [
+      "03_field_logs/lowjit15b/20261203-180231_laptop_console.log"
+    ]
+  },
+  {
+    "source_id": "03_field_logs/lowjit15b/20261203-180622_laptop_console.log",
+    "kind": "raw_log_sanitized",
+    "source_bytes": 141012,
+    "source_sha256": "e89f809078a74bfdbe99d57608a48e3e129fe9d1515f464ec28e11f8d225e818",
+    "public_sha256": "95f3f5c6b4f81babe674d27470b134ada0987bfbf3c75fe1d79e034656968e17",
+    "public_bytes": 141040,
+    "parts": [
+      "03_field_logs/lowjit15b/20261203-180622_laptop_console.log"
+    ]
+  },
+  {
+    "source_id": "03_field_logs/lowjit15b/20261203-182421_laptop_console.log",
+    "kind": "raw_log_sanitized",
+    "source_bytes": 6002,
+    "source_sha256": "18301e13ad6b5ef636c87cfd0f4bfda3bf093b0b5c02a3179bfb1d7118ab14b4",
+    "public_sha256": "a1f677e5579c1aa374091f2519008b4fc2026f82ced49db33e1bcade68c51bd1",
+    "public_bytes": 6006,
+    "parts": [
+      "03_field_logs/lowjit15b/20261203-182421_laptop_console.log"
+    ]
+  },
+  {
+    "source_id": "03_field_logs/lowjit15b/20261203-182449_laptop_console.log",
+    "kind": "raw_log_sanitized",
+    "source_bytes": 5932,
+    "source_sha256": "e08cc7e9623b5c6e55e89782880568d9e163ba7879397c5cd8a1114684706e20",
+    "public_sha256": "975451f30b60cdc20970194f76b9f72ecb7936ab888977474ea0bc5b8066341d",
+    "public_bytes": 5936,
+    "parts": [
+      "03_field_logs/lowjit15b/20261203-182449_laptop_console.log"
+    ]
+  },
+  {
+    "source_id": "03_field_logs/lowjit15b/20261203-183041_laptop_console.log",
+    "kind": "raw_log_sanitized",
+    "source_bytes": 139998,
+    "source_sha256": "7733136e622d1b851c688cebc797f34bf86666cbff39f66e831ce820bcd99afc",
+    "public_sha256": "7fe76170809729c1f5be49349eb96282bde9ee0d958d434c36b1b23834cd278a",
+    "public_bytes": 140026,
+    "parts": [
+      "03_field_logs/lowjit15b/20261203-183041_laptop_console.log"
+    ]
+  },
+  {
+    "source_id": "03_field_logs/lowjit15b/field_sessions/20261203-164627_lowjit15b-dry-run/session.log",
+    "kind": "raw_log_sanitized",
+    "source_bytes": 2488,
+    "source_sha256": "6628851729e5d1f4dd783f45d724288e7c1e1471c28cba8cc59ba12dd86387d2",
+    "public_sha256": "6628851729e5d1f4dd783f45d724288e7c1e1471c28cba8cc59ba12dd86387d2",
+    "public_bytes": 2488,
+    "parts": [
+      "03_field_logs/lowjit15b/field_sessions/20261203-164627_lowjit15b-dry-run/session.log"
+    ]
+  },
+  {
+    "source_id": "03_field_logs/lowjit15b/field_sessions/20261203-164935_lowjit15b-dry-run/session.log",
+    "kind": "raw_log_sanitized",
+    "source_bytes": 2512,
+    "source_sha256": "42561558c89a3eb06baa0caf16803cda1680c4d06d34ae1506569417854db381",
+    "public_sha256": "42561558c89a3eb06baa0caf16803cda1680c4d06d34ae1506569417854db381",
+    "public_bytes": 2512,
+    "parts": [
+      "03_field_logs/lowjit15b/field_sessions/20261203-164935_lowjit15b-dry-run/session.log"
+    ]
+  },
+  {
+    "source_id": "03_field_logs/lowjit15b/field_sessions/20261203-164952_lowjit15b/debug_lowcmd.csv",
+    "kind": "raw_log_sanitized",
+    "source_bytes": 17330295,
+    "source_sha256": "a52d3cfb3e365bee50cd0b97eb08ab62a2ef8a334ce0f2c5a756d1662fb9cdbc",
+    "public_sha256": "a52d3cfb3e365bee50cd0b97eb08ab62a2ef8a334ce0f2c5a756d1662fb9cdbc",
+    "public_bytes": 17330295,
+    "parts": [
+      "03_field_logs/lowjit15b/field_sessions/20261203-164952_lowjit15b/debug_lowcmd.csv.parts/part_001.txt.gz",
+      "03_field_logs/lowjit15b/field_sessions/20261203-164952_lowjit15b/debug_lowcmd.csv.parts/part_002.txt.gz",
+      "03_field_logs/lowjit15b/field_sessions/20261203-164952_lowjit15b/debug_lowcmd.csv.parts/part_003.txt.gz",
+      "03_field_logs/lowjit15b/field_sessions/20261203-164952_lowjit15b/debug_lowcmd.csv.parts/part_004.txt.gz",
+      "03_field_logs/lowjit15b/field_sessions/20261203-164952_lowjit15b/debug_lowcmd.csv.parts/part_005.txt.gz"
+    ],
+    "compression": "gzip per part; decompress each then concatenate"
+  },
+  {
+    "source_id": "03_field_logs/lowjit15b/field_sessions/20261203-164952_lowjit15b/debug_policy.csv",
+    "kind": "raw_log_sanitized",
+    "source_bytes": 6848725,
+    "source_sha256": "67523caab4f75130585008a1a36462be61d0d8ff8021fe25e8307b2df6cb050c",
+    "public_sha256": "67523caab4f75130585008a1a36462be61d0d8ff8021fe25e8307b2df6cb050c",
+    "public_bytes": 6848725,
+    "parts": [
+      "03_field_logs/lowjit15b/field_sessions/20261203-164952_lowjit15b/debug_policy.csv.parts/part_001.txt.gz",
+      "03_field_logs/lowjit15b/field_sessions/20261203-164952_lowjit15b/debug_policy.csv.parts/part_002.txt.gz"
+    ],
+    "compression": "gzip per part; decompress each then concatenate"
+  },
+  {
+    "source_id": "03_field_logs/lowjit15b/field_sessions/20261203-164952_lowjit15b/low_capture_fast.log",
+    "kind": "raw_log_sanitized",
+    "source_bytes": 36312196,
+    "source_sha256": "7c74790d0270aba2cd4afc0fb5d5f29b03a4b1d3b94e90df7d44f2c22bde9951",
+    "public_sha256": "7c74790d0270aba2cd4afc0fb5d5f29b03a4b1d3b94e90df7d44f2c22bde9951",
+    "public_bytes": 36312196,
+    "parts": [
+      "03_field_logs/lowjit15b/field_sessions/20261203-164952_lowjit15b/low_capture_fast.log.parts/part_001.txt.gz",
+      "03_field_logs/lowjit15b/field_sessions/20261203-164952_lowjit15b/low_capture_fast.log.parts/part_002.txt.gz",
+      "03_field_logs/lowjit15b/field_sessions/20261203-164952_lowjit15b/low_capture_fast.log.parts/part_003.txt.gz",
+      "03_field_logs/lowjit15b/field_sessions/20261203-164952_lowjit15b/low_capture_fast.log.parts/part_004.txt.gz",
+      "03_field_logs/lowjit15b/field_sessions/20261203-164952_lowjit15b/low_capture_fast.log.parts/part_005.txt.gz",
+      "03_field_logs/lowjit15b/field_sessions/20261203-164952_lowjit15b/low_capture_fast.log.parts/part_006.txt.gz",
+      "03_field_logs/lowjit15b/field_sessions/20261203-164952_lowjit15b/low_capture_fast.log.parts/part_007.txt.gz",
+      "03_field_logs/lowjit15b/field_sessions/20261203-164952_lowjit15b/low_capture_fast.log.parts/part_008.txt.gz",
+      "03_field_logs/lowjit15b/field_sessions/20261203-164952_lowjit15b/low_capture_fast.log.parts/part_009.txt.gz",
+      "03_field_logs/lowjit15b/field_sessions/20261203-164952_lowjit15b/low_capture_fast.log.parts/part_010.txt.gz"
+    ],
+    "compression": "gzip per part; decompress each then concatenate"
+  },
+  {
+    "source_id": "03_field_logs/lowjit15b/field_sessions/20261203-164952_lowjit15b/low_protection.log",
+    "kind": "raw_log_sanitized",
+    "source_bytes": 3588096,
+    "source_sha256": "83d99759932469e3a7db744a4123bd59e38e7197a7bcdf1442327f2091d2ad6a",
+    "public_sha256": "83d99759932469e3a7db744a4123bd59e38e7197a7bcdf1442327f2091d2ad6a",
+    "public_bytes": 3588096,
+    "parts": [
+      "03_field_logs/lowjit15b/field_sessions/20261203-164952_lowjit15b/low_protection.log"
+    ]
+  },
+  {
+    "source_id": "03_field_logs/lowjit15b/field_sessions/20261203-164952_lowjit15b/publisher.log",
+    "kind": "raw_log_sanitized",
+    "source_bytes": 64088,
+    "source_sha256": "4fbb37bf253fb51445aa264adfa3f99a0b800bcfbaeb7a83ed1145738b9824e8",
+    "public_sha256": "4fbb37bf253fb51445aa264adfa3f99a0b800bcfbaeb7a83ed1145738b9824e8",
+    "public_bytes": 64088,
+    "parts": [
+      "03_field_logs/lowjit15b/field_sessions/20261203-164952_lowjit15b/publisher.log"
+    ]
+  },
+  {
+    "source_id": "03_field_logs/lowjit15b/field_sessions/20261203-164952_lowjit15b/session.log",
+    "kind": "raw_log_sanitized",
+    "source_bytes": 4427,
+    "source_sha256": "de9be6781cc8b82ed67ce78b32c6f8720d223be587e1f97b34c78c86c177f91c",
+    "public_sha256": "de9be6781cc8b82ed67ce78b32c6f8720d223be587e1f97b34c78c86c177f91c",
+    "public_bytes": 4427,
+    "parts": [
+      "03_field_logs/lowjit15b/field_sessions/20261203-164952_lowjit15b/session.log"
+    ]
+  },
+  {
+    "source_id": "03_field_logs/lowjit15b/field_sessions/20261203-165622_lowjit15b-dry-run/session.log",
+    "kind": "raw_log_sanitized",
+    "source_bytes": 2903,
+    "source_sha256": "3ea0e10235b4b1bae9d4947535578eb6cf1e0946fff89c263c60e4e63369a376",
+    "public_sha256": "3ea0e10235b4b1bae9d4947535578eb6cf1e0946fff89c263c60e4e63369a376",
+    "public_bytes": 2903,
+    "parts": [
+      "03_field_logs/lowjit15b/field_sessions/20261203-165622_lowjit15b-dry-run/session.log"
+    ]
+  },
+  {
+    "source_id": "03_field_logs/lowjit15b/field_sessions/20261203-165949_lowjit15b/debug_lowcmd.csv",
+    "kind": "raw_log_sanitized",
+    "source_bytes": 16854460,
+    "source_sha256": "7664eee6268146aeb74c339bcdc7d9905fd3694a84197daea0832fe3932d921a",
+    "public_sha256": "7664eee6268146aeb74c339bcdc7d9905fd3694a84197daea0832fe3932d921a",
+    "public_bytes": 16854460,
+    "parts": [
+      "03_field_logs/lowjit15b/field_sessions/20261203-165949_lowjit15b/debug_lowcmd.csv.parts/part_001.txt.gz",
+      "03_field_logs/lowjit15b/field_sessions/20261203-165949_lowjit15b/debug_lowcmd.csv.parts/part_002.txt.gz",
+      "03_field_logs/lowjit15b/field_sessions/20261203-165949_lowjit15b/debug_lowcmd.csv.parts/part_003.txt.gz",
+      "03_field_logs/lowjit15b/field_sessions/20261203-165949_lowjit15b/debug_lowcmd.csv.parts/part_004.txt.gz",
+      "03_field_logs/lowjit15b/field_sessions/20261203-165949_lowjit15b/debug_lowcmd.csv.parts/part_005.txt.gz"
+    ],
+    "compression": "gzip per part; decompress each then concatenate"
+  },
+  {
+    "source_id": "03_field_logs/lowjit15b/field_sessions/20261203-165949_lowjit15b/debug_policy.csv",
+    "kind": "raw_log_sanitized",
+    "source_bytes": 6930891,
+    "source_sha256": "3a7cdfdcd73cf6819c9a10c6876078b3ce6401281eeb2e5dbc2407e1ac17714c",
+    "public_sha256": "3a7cdfdcd73cf6819c9a10c6876078b3ce6401281eeb2e5dbc2407e1ac17714c",
+    "public_bytes": 6930891,
+    "parts": [
+      "03_field_logs/lowjit15b/field_sessions/20261203-165949_lowjit15b/debug_policy.csv.parts/part_001.txt.gz",
+      "03_field_logs/lowjit15b/field_sessions/20261203-165949_lowjit15b/debug_policy.csv.parts/part_002.txt.gz"
+    ],
+    "compression": "gzip per part; decompress each then concatenate"
+  },
+  {
+    "source_id": "03_field_logs/lowjit15b/field_sessions/20261203-165949_lowjit15b/low_capture_fast.log",
+    "kind": "raw_log_sanitized",
+    "source_bytes": 34836224,
+    "source_sha256": "d4b6f47fcca230e9d96b2c4c5cf7daab4d0c65705d08eab93d53ada3d2d9ff25",
+    "public_sha256": "d4b6f47fcca230e9d96b2c4c5cf7daab4d0c65705d08eab93d53ada3d2d9ff25",
+    "public_bytes": 34836224,
+    "parts": [
+      "03_field_logs/lowjit15b/field_sessions/20261203-165949_lowjit15b/low_capture_fast.log.parts/part_001.txt.gz",
+      "03_field_logs/lowjit15b/field_sessions/20261203-165949_lowjit15b/low_capture_fast.log.parts/part_002.txt.gz",
+      "03_field_logs/lowjit15b/field_sessions/20261203-165949_lowjit15b/low_capture_fast.log.parts/part_003.txt.gz",
+      "03_field_logs/lowjit15b/field_sessions/20261203-165949_lowjit15b/low_capture_fast.log.parts/part_004.txt.gz",
+      "03_field_logs/lowjit15b/field_sessions/20261203-165949_lowjit15b/low_capture_fast.log.parts/part_005.txt.gz",
+      "03_field_logs/lowjit15b/field_sessions/20261203-165949_lowjit15b/low_capture_fast.log.parts/part_006.txt.gz",
+      "03_field_logs/lowjit15b/field_sessions/20261203-165949_lowjit15b/low_capture_fast.log.parts/part_007.txt.gz",
+      "03_field_logs/lowjit15b/field_sessions/20261203-165949_lowjit15b/low_capture_fast.log.parts/part_008.txt.gz",
+      "03_field_logs/lowjit15b/field_sessions/20261203-165949_lowjit15b/low_capture_fast.log.parts/part_009.txt.gz"
+    ],
+    "compression": "gzip per part; decompress each then concatenate"
+  },
+  {
+    "source_id": "03_field_logs/lowjit15b/field_sessions/20261203-165949_lowjit15b/low_protection.log",
+    "kind": "raw_log_sanitized",
+    "source_bytes": 3440640,
+    "source_sha256": "d806e88d638f744df4666adf5197e63a350b19727fed73d76661b172688af2ff",
+    "public_sha256": "d806e88d638f744df4666adf5197e63a350b19727fed73d76661b172688af2ff",
+    "public_bytes": 3440640,
+    "parts": [
+      "03_field_logs/lowjit15b/field_sessions/20261203-165949_lowjit15b/low_protection.log"
+    ]
+  },
+  {
+    "source_id": "03_field_logs/lowjit15b/field_sessions/20261203-165949_lowjit15b/publisher.log",
+    "kind": "raw_log_sanitized",
+    "source_bytes": 64465,
+    "source_sha256": "91d7dfd77e2c35a54b2322126a76b78d274b9d72e1ad825a04cb4f54196918b2",
+    "public_sha256": "91d7dfd77e2c35a54b2322126a76b78d274b9d72e1ad825a04cb4f54196918b2",
+    "public_bytes": 64465,
+    "parts": [
+      "03_field_logs/lowjit15b/field_sessions/20261203-165949_lowjit15b/publisher.log"
+    ]
+  },
+  {
+    "source_id": "03_field_logs/lowjit15b/field_sessions/20261203-165949_lowjit15b/session.log",
+    "kind": "raw_log_sanitized",
+    "source_bytes": 4227,
+    "source_sha256": "a79087a924d0a411f3aff6e71c0f3cf88eda0af3e874a76ef3ab49e677dda60c",
+    "public_sha256": "a79087a924d0a411f3aff6e71c0f3cf88eda0af3e874a76ef3ab49e677dda60c",
+    "public_bytes": 4227,
+    "parts": [
+      "03_field_logs/lowjit15b/field_sessions/20261203-165949_lowjit15b/session.log"
+    ]
+  },
+  {
+    "source_id": "03_field_logs/lowjit15b/field_sessions/20261203-180231_lowjit15b-dry-run/session.log",
+    "kind": "raw_log_sanitized",
+    "source_bytes": 2579,
+    "source_sha256": "43563a5c264ffa11fc6167f9d24f3dec263bfb0cd5605a08aff8c5e6a05deafc",
+    "public_sha256": "43563a5c264ffa11fc6167f9d24f3dec263bfb0cd5605a08aff8c5e6a05deafc",
+    "public_bytes": 2579,
+    "parts": [
+      "03_field_logs/lowjit15b/field_sessions/20261203-180231_lowjit15b-dry-run/session.log"
+    ]
+  },
+  {
+    "source_id": "03_field_logs/lowjit15b/field_sessions/20261203-180622_lowjit15b/debug_lowcmd.csv",
+    "kind": "raw_log_sanitized",
+    "source_bytes": 17349779,
+    "source_sha256": "35be59fcbf9d3cefac8e741e00f2d627ce0818b0d5aaf7f6b752dfce5e843ed7",
+    "public_sha256": "35be59fcbf9d3cefac8e741e00f2d627ce0818b0d5aaf7f6b752dfce5e843ed7",
+    "public_bytes": 17349779,
+    "parts": [
+      "03_field_logs/lowjit15b/field_sessions/20261203-180622_lowjit15b/debug_lowcmd.csv.parts/part_001.txt.gz",
+      "03_field_logs/lowjit15b/field_sessions/20261203-180622_lowjit15b/debug_lowcmd.csv.parts/part_002.txt.gz",
+      "03_field_logs/lowjit15b/field_sessions/20261203-180622_lowjit15b/debug_lowcmd.csv.parts/part_003.txt.gz",
+      "03_field_logs/lowjit15b/field_sessions/20261203-180622_lowjit15b/debug_lowcmd.csv.parts/part_004.txt.gz",
+      "03_field_logs/lowjit15b/field_sessions/20261203-180622_lowjit15b/debug_lowcmd.csv.parts/part_005.txt.gz"
+    ],
+    "compression": "gzip per part; decompress each then concatenate"
+  },
+  {
+    "source_id": "03_field_logs/lowjit15b/field_sessions/20261203-180622_lowjit15b/debug_policy.csv",
+    "kind": "raw_log_sanitized",
+    "source_bytes": 6956273,
+    "source_sha256": "f354d199f84a5aec1a01f78e36e9cdf2b44b2f6c066e0436311b3ec08af563bf",
+    "public_sha256": "f354d199f84a5aec1a01f78e36e9cdf2b44b2f6c066e0436311b3ec08af563bf",
+    "public_bytes": 6956273,
+    "parts": [
+      "03_field_logs/lowjit15b/field_sessions/20261203-180622_lowjit15b/debug_policy.csv.parts/part_001.txt.gz",
+      "03_field_logs/lowjit15b/field_sessions/20261203-180622_lowjit15b/debug_policy.csv.parts/part_002.txt.gz"
+    ],
+    "compression": "gzip per part; decompress each then concatenate"
+  },
+  {
+    "source_id": "03_field_logs/lowjit15b/field_sessions/20261203-180622_lowjit15b/low_capture_fast.log",
+    "kind": "raw_log_sanitized",
+    "source_bytes": 35113426,
+    "source_sha256": "45e3601870f7e3ed2ddcee3c7576679c2fe2e87f49cf6ec8d75b2abc30b84814",
+    "public_sha256": "45e3601870f7e3ed2ddcee3c7576679c2fe2e87f49cf6ec8d75b2abc30b84814",
+    "public_bytes": 35113426,
+    "parts": [
+      "03_field_logs/lowjit15b/field_sessions/20261203-180622_lowjit15b/low_capture_fast.log.parts/part_001.txt.gz",
+      "03_field_logs/lowjit15b/field_sessions/20261203-180622_lowjit15b/low_capture_fast.log.parts/part_002.txt.gz",
+      "03_field_logs/lowjit15b/field_sessions/20261203-180622_lowjit15b/low_capture_fast.log.parts/part_003.txt.gz",
+      "03_field_logs/lowjit15b/field_sessions/20261203-180622_lowjit15b/low_capture_fast.log.parts/part_004.txt.gz",
+      "03_field_logs/lowjit15b/field_sessions/20261203-180622_lowjit15b/low_capture_fast.log.parts/part_005.txt.gz",
+      "03_field_logs/lowjit15b/field_sessions/20261203-180622_lowjit15b/low_capture_fast.log.parts/part_006.txt.gz",
+      "03_field_logs/lowjit15b/field_sessions/20261203-180622_lowjit15b/low_capture_fast.log.parts/part_007.txt.gz",
+      "03_field_logs/lowjit15b/field_sessions/20261203-180622_lowjit15b/low_capture_fast.log.parts/part_008.txt.gz",
+      "03_field_logs/lowjit15b/field_sessions/20261203-180622_lowjit15b/low_capture_fast.log.parts/part_009.txt.gz"
+    ],
+    "compression": "gzip per part; decompress each then concatenate"
+  },
+  {
+    "source_id": "03_field_logs/lowjit15b/field_sessions/20261203-180622_lowjit15b/low_protection.log",
+    "kind": "raw_log_sanitized",
+    "source_bytes": 3473408,
+    "source_sha256": "65172471aa1abe77d22d4f9fefede06e72e448c715acae9095173d6dd3ad7684",
+    "public_sha256": "65172471aa1abe77d22d4f9fefede06e72e448c715acae9095173d6dd3ad7684",
+    "public_bytes": 3473408,
+    "parts": [
+      "03_field_logs/lowjit15b/field_sessions/20261203-180622_lowjit15b/low_protection.log"
+    ]
+  },
+  {
+    "source_id": "03_field_logs/lowjit15b/field_sessions/20261203-180622_lowjit15b/publisher.log",
+    "kind": "raw_log_sanitized",
+    "source_bytes": 65306,
+    "source_sha256": "25aa82953d370cad23ad9bdac9ea2d260061ce7157a2ea75a5b4f2422faee20a",
+    "public_sha256": "25aa82953d370cad23ad9bdac9ea2d260061ce7157a2ea75a5b4f2422faee20a",
+    "public_bytes": 65306,
+    "parts": [
+      "03_field_logs/lowjit15b/field_sessions/20261203-180622_lowjit15b/publisher.log"
+    ]
+  },
+  {
+    "source_id": "03_field_logs/lowjit15b/field_sessions/20261203-180622_lowjit15b/session.log",
+    "kind": "raw_log_sanitized",
+    "source_bytes": 4518,
+    "source_sha256": "b43ce0186462e468b548fdbd47599d3c51f42d3ffcd16db19fcb2a98f3c07110",
+    "public_sha256": "b43ce0186462e468b548fdbd47599d3c51f42d3ffcd16db19fcb2a98f3c07110",
+    "public_bytes": 4518,
+    "parts": [
+      "03_field_logs/lowjit15b/field_sessions/20261203-180622_lowjit15b/session.log"
+    ]
+  },
+  {
+    "source_id": "03_field_logs/lowjit15b/field_sessions/20261203-182421_lowjit15b-dry-run/session.log",
+    "kind": "raw_log_sanitized",
+    "source_bytes": 2967,
+    "source_sha256": "e6723bf92e189b71763bf65a0daec2e74a869a7dde42305f68c6e5cfe6955045",
+    "public_sha256": "e6723bf92e189b71763bf65a0daec2e74a869a7dde42305f68c6e5cfe6955045",
+    "public_bytes": 2967,
+    "parts": [
+      "03_field_logs/lowjit15b/field_sessions/20261203-182421_lowjit15b-dry-run/session.log"
+    ]
+  },
+  {
+    "source_id": "03_field_logs/lowjit15b/field_sessions/20261203-182449_lowjit15b-dry-run/session.log",
+    "kind": "raw_log_sanitized",
+    "source_bytes": 2932,
+    "source_sha256": "1447ae4531a933668dc10feaa2b86753848002b0ce967e288ea376c282104a16",
+    "public_sha256": "1447ae4531a933668dc10feaa2b86753848002b0ce967e288ea376c282104a16",
+    "public_bytes": 2932,
+    "parts": [
+      "03_field_logs/lowjit15b/field_sessions/20261203-182449_lowjit15b-dry-run/session.log"
+    ]
+  },
+  {
+    "source_id": "03_field_logs/lowjit15b/field_sessions/20261203-183041_lowjit15b/debug_lowcmd.csv",
+    "kind": "raw_log_sanitized",
+    "source_bytes": 16746499,
+    "source_sha256": "c575453fd05dd6a9a3d96802af611d755fb4c76dbb1cdc450afd263b92f59014",
+    "public_sha256": "c575453fd05dd6a9a3d96802af611d755fb4c76dbb1cdc450afd263b92f59014",
+    "public_bytes": 16746499,
+    "parts": [
+      "03_field_logs/lowjit15b/field_sessions/20261203-183041_lowjit15b/debug_lowcmd.csv.parts/part_001.txt.gz",
+      "03_field_logs/lowjit15b/field_sessions/20261203-183041_lowjit15b/debug_lowcmd.csv.parts/part_002.txt.gz",
+      "03_field_logs/lowjit15b/field_sessions/20261203-183041_lowjit15b/debug_lowcmd.csv.parts/part_003.txt.gz",
+      "03_field_logs/lowjit15b/field_sessions/20261203-183041_lowjit15b/debug_lowcmd.csv.parts/part_004.txt.gz",
+      "03_field_logs/lowjit15b/field_sessions/20261203-183041_lowjit15b/debug_lowcmd.csv.parts/part_005.txt.gz"
+    ],
+    "compression": "gzip per part; decompress each then concatenate"
+  },
+  {
+    "source_id": "03_field_logs/lowjit15b/field_sessions/20261203-183041_lowjit15b/debug_policy.csv",
+    "kind": "raw_log_sanitized",
+    "source_bytes": 6831849,
+    "source_sha256": "1a97b260d2126ae9ed6b25f2ada7327cf58fdb25142ebf3ee238eacf37b1ed59",
+    "public_sha256": "1a97b260d2126ae9ed6b25f2ada7327cf58fdb25142ebf3ee238eacf37b1ed59",
+    "public_bytes": 6831849,
+    "parts": [
+      "03_field_logs/lowjit15b/field_sessions/20261203-183041_lowjit15b/debug_policy.csv.parts/part_001.txt.gz",
+      "03_field_logs/lowjit15b/field_sessions/20261203-183041_lowjit15b/debug_policy.csv.parts/part_002.txt.gz"
+    ],
+    "compression": "gzip per part; decompress each then concatenate"
+  },
+  {
+    "source_id": "03_field_logs/lowjit15b/field_sessions/20261203-183041_lowjit15b/low_capture_fast.log",
+    "kind": "raw_log_sanitized",
+    "source_bytes": 34460572,
+    "source_sha256": "a37675a8dc225a37ceeb5dca5d12d6e38f0ab2371d831682a7b33920010a250a",
+    "public_sha256": "a37675a8dc225a37ceeb5dca5d12d6e38f0ab2371d831682a7b33920010a250a",
+    "public_bytes": 34460572,
+    "parts": [
+      "03_field_logs/lowjit15b/field_sessions/20261203-183041_lowjit15b/low_capture_fast.log.parts/part_001.txt.gz",
+      "03_field_logs/lowjit15b/field_sessions/20261203-183041_lowjit15b/low_capture_fast.log.parts/part_002.txt.gz",
+      "03_field_logs/lowjit15b/field_sessions/20261203-183041_lowjit15b/low_capture_fast.log.parts/part_003.txt.gz",
+      "03_field_logs/lowjit15b/field_sessions/20261203-183041_lowjit15b/low_capture_fast.log.parts/part_004.txt.gz",
+      "03_field_logs/lowjit15b/field_sessions/20261203-183041_lowjit15b/low_capture_fast.log.parts/part_005.txt.gz",
+      "03_field_logs/lowjit15b/field_sessions/20261203-183041_lowjit15b/low_capture_fast.log.parts/part_006.txt.gz",
+      "03_field_logs/lowjit15b/field_sessions/20261203-183041_lowjit15b/low_capture_fast.log.parts/part_007.txt.gz",
+      "03_field_logs/lowjit15b/field_sessions/20261203-183041_lowjit15b/low_capture_fast.log.parts/part_008.txt.gz",
+      "03_field_logs/lowjit15b/field_sessions/20261203-183041_lowjit15b/low_capture_fast.log.parts/part_009.txt.gz"
+    ],
+    "compression": "gzip per part; decompress each then concatenate"
+  },
+  {
+    "source_id": "03_field_logs/lowjit15b/field_sessions/20261203-183041_lowjit15b/low_protection.log",
+    "kind": "raw_log_sanitized",
+    "source_bytes": 3407872,
+    "source_sha256": "7ce3db7c176636d6fec3cbc9b564fec333cac31d74bac5fc5045c6a3064c277f",
+    "public_sha256": "7ce3db7c176636d6fec3cbc9b564fec333cac31d74bac5fc5045c6a3064c277f",
+    "public_bytes": 3407872,
+    "parts": [
+      "03_field_logs/lowjit15b/field_sessions/20261203-183041_lowjit15b/low_protection.log"
+    ]
+  },
+  {
+    "source_id": "03_field_logs/lowjit15b/field_sessions/20261203-183041_lowjit15b/publisher.log",
+    "kind": "raw_log_sanitized",
+    "source_bytes": 65104,
+    "source_sha256": "233b9aeb7f60e73af8ec197bd8e6cd793b91d68b831368b1168b45eb211f6f6c",
+    "public_sha256": "233b9aeb7f60e73af8ec197bd8e6cd793b91d68b831368b1168b45eb211f6f6c",
+    "public_bytes": 65104,
+    "parts": [
+      "03_field_logs/lowjit15b/field_sessions/20261203-183041_lowjit15b/publisher.log"
+    ]
+  },
+  {
+    "source_id": "03_field_logs/lowjit15b/field_sessions/20261203-183041_lowjit15b/session.log",
+    "kind": "raw_log_sanitized",
+    "source_bytes": 4222,
+    "source_sha256": "286c1ff95ee29a9aca42f6e5bd97400de9865b1593b644c1f04abd800dea6ae4",
+    "public_sha256": "286c1ff95ee29a9aca42f6e5bd97400de9865b1593b644c1f04abd800dea6ae4",
+    "public_bytes": 4222,
+    "parts": [
+      "03_field_logs/lowjit15b/field_sessions/20261203-183041_lowjit15b/session.log"
+    ]
+  },
+  {
+    "source_id": "01_upstream/colleague_report_v2.md",
+    "kind": "colleague_claims_not_independently_verified",
+    "source_bytes": 44853,
+    "source_sha256": "3f59dd593b420da9f68d3207f42a53521e23be66d9b64d3966dab91c89d4816d",
+    "public_sha256": "daf02d62a657cef89ae633579576c36aefcfa60a8d35334f8598f4f2267fd5b9",
+    "public_bytes": 44702,
+    "parts": [
+      "01_upstream/colleague_report_v2.md"
+    ]
+  },
+  {
+    "source_id": "01_upstream/baseline_archive_note.md",
+    "kind": "source",
+    "source_bytes": 5926,
+    "source_sha256": "a29d428df8ec14d868bbffa6c668db24c5780fd33deb6c438867d2f824ef4f8d",
+    "public_sha256": "85ba39c3820035023fa8cd137c6f5727b3e8d225dee0d9d990cba7c7bc1db53c",
+    "public_bytes": 5887,
+    "parts": [
+      "01_upstream/baseline_archive_note.md"
+    ]
+  },
+  {
+    "source_id": "01_upstream/baseline_evidence/parity.json",
+    "kind": "source",
+    "source_bytes": 512,
+    "source_sha256": "55c38ebba06a7f36339e34d404b9fcb8caa91c524daab336208125261b24f376",
+    "public_sha256": "55c38ebba06a7f36339e34d404b9fcb8caa91c524daab336208125261b24f376",
+    "public_bytes": 512,
+    "parts": [
+      "01_upstream/baseline_evidence/parity.json"
+    ]
+  },
+  {
+    "source_id": "01_upstream/baseline_evidence/sim2sim.json",
+    "kind": "source",
+    "source_bytes": 3014,
+    "source_sha256": "8dd113403115f03e8ce59303bfc0e706e88b880b9f3ec3da2d0db2827ec2fae1",
+    "public_sha256": "8dd113403115f03e8ce59303bfc0e706e88b880b9f3ec3da2d0db2827ec2fae1",
+    "public_bytes": 3014,
+    "parts": [
+      "01_upstream/baseline_evidence/sim2sim.json"
+    ]
+  },
+  {
+    "source_id": "01_upstream/baseline_evidence/x86_audit.log",
+    "kind": "source",
+    "source_bytes": 28365,
+    "source_sha256": "c3eb68c1761dd2e561421a20e48d9c82aeae91974a7e77db6989f023c49026b8",
+    "public_sha256": "c3eb68c1761dd2e561421a20e48d9c82aeae91974a7e77db6989f023c49026b8",
+    "public_bytes": 28365,
+    "parts": [
+      "01_upstream/baseline_evidence/x86_audit.log"
+    ]
+  },
+  {
+    "source_id": "01_upstream/baseline_evidence/x86_build.log",
+    "kind": "source",
+    "source_bytes": 13527,
+    "source_sha256": "92bbfcca751670dec170003d3104e077bd3d419cd0aa8e8f61b7d877fca74a90",
+    "public_sha256": "92bbfcca751670dec170003d3104e077bd3d419cd0aa8e8f61b7d877fca74a90",
+    "public_bytes": 13527,
+    "parts": [
+      "01_upstream/baseline_evidence/x86_build.log"
+    ]
+  },
+  {
+    "source_id": "01_upstream/baseline_evidence/x86_ctest.log",
+    "kind": "source",
+    "source_bytes": 1815,
+    "source_sha256": "a0499dc704507a13b84f17939b44942e0160c18b577c9af2bc959f0cfb23dff9",
+    "public_sha256": "a0499dc704507a13b84f17939b44942e0160c18b577c9af2bc959f0cfb23dff9",
+    "public_bytes": 1815,
+    "parts": [
+      "01_upstream/baseline_evidence/x86_ctest.log"
+    ]
+  },
+  {
+    "source_id": "01_upstream/deployment_manifest.json",
+    "kind": "source",
+    "source_bytes": 2571,
+    "source_sha256": "bfdec5037123294326f2ca3965f3c88a80cb32590a0eb33218c3dddf51deea13",
+    "public_sha256": "bfdec5037123294326f2ca3965f3c88a80cb32590a0eb33218c3dddf51deea13",
+    "public_bytes": 2571,
+    "parts": [
+      "01_upstream/deployment_manifest.json"
+    ]
+  },
+  {
+    "source_id": "01_upstream/baseline_source/deploy/robots/as2w/common/as2w_publish.cpp",
+    "kind": "source",
+    "source_bytes": 528591,
+    "source_sha256": "6d81bfc128601d404a4eaed95816e78123c4da1fee2d550f82fc0470ba5d75eb",
+    "public_sha256": "6d81bfc128601d404a4eaed95816e78123c4da1fee2d550f82fc0470ba5d75eb",
+    "public_bytes": 528591,
+    "parts": [
+      "01_upstream/baseline_source/deploy/robots/as2w/common/as2w_publish.cpp"
+    ]
+  },
+  {
+    "source_id": "01_upstream/baseline_source/deploy/robots/as2w/lowjit15b/lowjit15b_controller.cpp",
+    "kind": "source",
+    "source_bytes": 10671,
+    "source_sha256": "1d22d2c62cc27c963c77bf71a7008f2b451ad51c24984491ab7258ffa2ea453c",
+    "public_sha256": "1d22d2c62cc27c963c77bf71a7008f2b451ad51c24984491ab7258ffa2ea453c",
+    "public_bytes": 10671,
+    "parts": [
+      "01_upstream/baseline_source/deploy/robots/as2w/lowjit15b/lowjit15b_controller.cpp"
+    ]
+  },
+  {
+    "source_id": "01_upstream/baseline_source/deploy/robots/as2w/lowjit15b/lowjit15b_controller.hpp",
+    "kind": "source",
+    "source_bytes": 9240,
+    "source_sha256": "ab7f7078736876624f489b35f211883f023a65adcf456119979595af38998344",
+    "public_sha256": "ab7f7078736876624f489b35f211883f023a65adcf456119979595af38998344",
+    "public_bytes": 9240,
+    "parts": [
+      "01_upstream/baseline_source/deploy/robots/as2w/lowjit15b/lowjit15b_controller.hpp"
+    ]
+  },
+  {
+    "source_id": "01_upstream/baseline_source/deploy/robots/as2w/lowjit15b/lowjit15b_replay.cpp",
+    "kind": "source",
+    "source_bytes": 7528,
+    "source_sha256": "a2b364865aa91b8ff7f9438f0f71c56959d63f5764d07f175762f1bc220e1f31",
+    "public_sha256": "a2b364865aa91b8ff7f9438f0f71c56959d63f5764d07f175762f1bc220e1f31",
+    "public_bytes": 7528,
+    "parts": [
+      "01_upstream/baseline_source/deploy/robots/as2w/lowjit15b/lowjit15b_replay.cpp"
+    ]
+  },
+  {
+    "source_id": "01_upstream/baseline_source/deploy/robots/as2w/lowjit15b/CMakeLists.txt",
+    "kind": "source",
+    "source_bytes": 3729,
+    "source_sha256": "f5a09583b69ca982e7e60d0985a1d43d52b993b72fa16edd5cd7d7f4a98df218",
+    "public_sha256": "f5a09583b69ca982e7e60d0985a1d43d52b993b72fa16edd5cd7d7f4a98df218",
+    "public_bytes": 3729,
+    "parts": [
+      "01_upstream/baseline_source/deploy/robots/as2w/lowjit15b/CMakeLists.txt"
+    ]
+  },
+  {
+    "source_id": "01_upstream/baseline_source/models/lowjit15b/deploy.yaml",
+    "kind": "source",
+    "source_bytes": 4657,
+    "source_sha256": "7c94a9f0ececa14c8a7488183b0c901cb31bb944e6135a1a6c8a29e683b84190",
+    "public_sha256": "7c94a9f0ececa14c8a7488183b0c901cb31bb944e6135a1a6c8a29e683b84190",
+    "public_bytes": 4657,
+    "parts": [
+      "01_upstream/baseline_source/models/lowjit15b/deploy.yaml"
+    ]
+  },
+  {
+    "source_id": "01_upstream/baseline_source/config/r152_measured.map",
+    "kind": "source",
+    "source_bytes": 230,
+    "source_sha256": "80a4865923bf23c5ae5e9e1587ffe00e7227caf7920efcf55d292df9c8143f78",
+    "public_sha256": "80a4865923bf23c5ae5e9e1587ffe00e7227caf7920efcf55d292df9c8143f78",
+    "public_bytes": 230,
+    "parts": [
+      "01_upstream/baseline_source/config/r152_measured.map"
+    ]
+  },
+  {
+    "source_id": "03_field_logs/historical_cldog_v9/events.log",
+    "kind": "historical_different_policy_robot",
+    "source_bytes": 19327,
+    "source_sha256": "fdfa3fb09b9c12954d206b80995da73fb83c02d776641d30909f48e4ad5b15d7",
+    "public_sha256": "fdfa3fb09b9c12954d206b80995da73fb83c02d776641d30909f48e4ad5b15d7",
+    "public_bytes": 19327,
+    "parts": [
+      "03_field_logs/historical_cldog_v9/events.log"
+    ]
+  },
+  {
+    "source_id": "03_field_logs/historical_cldog_v9/lowcmd.csv",
+    "kind": "historical_different_policy_robot",
+    "source_bytes": 37539601,
+    "source_sha256": "df2d2341358920154b40cd7937f8decdfa1c06ac8a8e69cfcc79257fe4d0968b",
+    "public_sha256": "df2d2341358920154b40cd7937f8decdfa1c06ac8a8e69cfcc79257fe4d0968b",
+    "public_bytes": 37539601,
+    "parts": [
+      "03_field_logs/historical_cldog_v9/lowcmd.csv.parts/part_001.txt.gz",
+      "03_field_logs/historical_cldog_v9/lowcmd.csv.parts/part_002.txt.gz",
+      "03_field_logs/historical_cldog_v9/lowcmd.csv.parts/part_003.txt.gz",
+      "03_field_logs/historical_cldog_v9/lowcmd.csv.parts/part_004.txt.gz",
+      "03_field_logs/historical_cldog_v9/lowcmd.csv.parts/part_005.txt.gz",
+      "03_field_logs/historical_cldog_v9/lowcmd.csv.parts/part_006.txt.gz",
+      "03_field_logs/historical_cldog_v9/lowcmd.csv.parts/part_007.txt.gz",
+      "03_field_logs/historical_cldog_v9/lowcmd.csv.parts/part_008.txt.gz",
+      "03_field_logs/historical_cldog_v9/lowcmd.csv.parts/part_009.txt.gz",
+      "03_field_logs/historical_cldog_v9/lowcmd.csv.parts/part_010.txt.gz"
+    ],
+    "compression": "gzip per part; decompress each then concatenate"
+  },
+  {
+    "source_id": "03_field_logs/historical_cldog_v9/lowstate.csv",
+    "kind": "historical_different_policy_robot",
+    "source_bytes": 74858507,
+    "source_sha256": "e99faad35d69ed2a8f155e0bd69fa9fc8aace2b707cdb06d8254f7f120548a08",
+    "public_sha256": "e99faad35d69ed2a8f155e0bd69fa9fc8aace2b707cdb06d8254f7f120548a08",
+    "public_bytes": 74858507,
+    "parts": [
+      "03_field_logs/historical_cldog_v9/lowstate.csv.parts/part_001.txt.gz",
+      "03_field_logs/historical_cldog_v9/lowstate.csv.parts/part_002.txt.gz",
+      "03_field_logs/historical_cldog_v9/lowstate.csv.parts/part_003.txt.gz",
+      "03_field_logs/historical_cldog_v9/lowstate.csv.parts/part_004.txt.gz",
+      "03_field_logs/historical_cldog_v9/lowstate.csv.parts/part_005.txt.gz",
+      "03_field_logs/historical_cldog_v9/lowstate.csv.parts/part_006.txt.gz",
+      "03_field_logs/historical_cldog_v9/lowstate.csv.parts/part_007.txt.gz",
+      "03_field_logs/historical_cldog_v9/lowstate.csv.parts/part_008.txt.gz",
+      "03_field_logs/historical_cldog_v9/lowstate.csv.parts/part_009.txt.gz",
+      "03_field_logs/historical_cldog_v9/lowstate.csv.parts/part_010.txt.gz",
+      "03_field_logs/historical_cldog_v9/lowstate.csv.parts/part_011.txt.gz",
+      "03_field_logs/historical_cldog_v9/lowstate.csv.parts/part_012.txt.gz",
+      "03_field_logs/historical_cldog_v9/lowstate.csv.parts/part_013.txt.gz",
+      "03_field_logs/historical_cldog_v9/lowstate.csv.parts/part_014.txt.gz",
+      "03_field_logs/historical_cldog_v9/lowstate.csv.parts/part_015.txt.gz",
+      "03_field_logs/historical_cldog_v9/lowstate.csv.parts/part_016.txt.gz",
+      "03_field_logs/historical_cldog_v9/lowstate.csv.parts/part_017.txt.gz",
+      "03_field_logs/historical_cldog_v9/lowstate.csv.parts/part_018.txt.gz",
+      "03_field_logs/historical_cldog_v9/lowstate.csv.parts/part_019.txt.gz"
+    ],
+    "compression": "gzip per part; decompress each then concatenate"
+  },
+  {
+    "source_id": "03_field_logs/historical_cldog_v9/policy.csv",
+    "kind": "historical_different_policy_robot",
+    "source_bytes": 2493008,
+    "source_sha256": "dc8dfde697df9479269adf1336f99311b361b8ba9a08eae867040549bc91eb41",
+    "public_sha256": "dc8dfde697df9479269adf1336f99311b361b8ba9a08eae867040549bc91eb41",
+    "public_bytes": 2493008,
+    "parts": [
+      "03_field_logs/historical_cldog_v9/policy.csv"
+    ]
+  },
+  {
+    "source_id": "02_our_analysis/historical/report.md",
+    "kind": "historical_analysis",
+    "source_bytes": 19536,
+    "source_sha256": "4e588bf286cf49cbfc63a2f5167d5ce5ad94a9212270a3d768798adfd714837e",
+    "public_sha256": "4e588bf286cf49cbfc63a2f5167d5ce5ad94a9212270a3d768798adfd714837e",
+    "public_bytes": 19536,
+    "parts": [
+      "02_our_analysis/historical/report.md"
+    ]
+  },
+  {
+    "source_id": "02_our_analysis/historical/second_review_audit.md",
+    "kind": "historical_analysis",
+    "source_bytes": 8444,
+    "source_sha256": "292ecd49efd3d92c9eb92d8ed1c45d0979595b75d81f2c1b1e9107304362ed58",
+    "public_sha256": "292ecd49efd3d92c9eb92d8ed1c45d0979595b75d81f2c1b1e9107304362ed58",
+    "public_bytes": 8444,
+    "parts": [
+      "02_our_analysis/historical/second_review_audit.md"
+    ]
+  },
+  {
+    "source_id": "02_our_analysis/historical/summary.json",
+    "kind": "historical_analysis",
+    "source_bytes": 17189,
+    "source_sha256": "71e1a98d82ad5c06db97ec567cc24efedd4c12ce93102fe887fcacb36577d32c",
+    "public_sha256": "71e1a98d82ad5c06db97ec567cc24efedd4c12ce93102fe887fcacb36577d32c",
+    "public_bytes": 17189,
+    "parts": [
+      "02_our_analysis/historical/summary.json"
+    ]
+  },
+  {
+    "source_id": "02_our_analysis/historical/other_analysis_audit.json",
+    "kind": "historical_analysis",
+    "source_bytes": 2201,
+    "source_sha256": "a8e72dbf84e0c30db5e25e9fa5e1a1562e597972093964d162843cbf2f1fb5c6",
+    "public_sha256": "a8e72dbf84e0c30db5e25e9fa5e1a1562e597972093964d162843cbf2f1fb5c6",
+    "public_bytes": 2201,
+    "parts": [
+      "02_our_analysis/historical/other_analysis_audit.json"
+    ]
+  },
+  {
+    "source_id": "02_our_analysis/historical/analyze.py",
+    "kind": "historical_analysis",
+    "source_bytes": 13901,
+    "source_sha256": "784be9201ebe9498aa38da47bb87783da0f13ec62ec8e0edbef5d98441e7dc4b",
+    "public_sha256": "784be9201ebe9498aa38da47bb87783da0f13ec62ec8e0edbef5d98441e7dc4b",
+    "public_bytes": 13901,
+    "parts": [
+      "02_our_analysis/historical/analyze.py"
+    ]
+  },
+  {
+    "source_id": "02_our_analysis/historical/audit_other_analysis.py",
+    "kind": "historical_analysis",
+    "source_bytes": 3805,
+    "source_sha256": "5205ab01d758462163d341091d2f2a004ed4dd4bb176e9537e669698c2450feb",
+    "public_sha256": "5205ab01d758462163d341091d2f2a004ed4dd4bb176e9537e669698c2450feb",
+    "public_bytes": 3805,
+    "parts": [
+      "02_our_analysis/historical/audit_other_analysis.py"
+    ]
+  },
+  {
+    "source_id": "01_upstream/historical_cldog_source/src/as2w_interface/src/as2w_robot_interface.cpp",
+    "kind": "historical_source_snapshot",
+    "source_bytes": 11421,
+    "source_sha256": "a795cc772eab61779fdf29e49a2bb27c25af7ef37f6529b180c9e55b65df2bb1",
+    "public_sha256": "a795cc772eab61779fdf29e49a2bb27c25af7ef37f6529b180c9e55b65df2bb1",
+    "public_bytes": 11421,
+    "parts": [
+      "01_upstream/historical_cldog_source/src/as2w_interface/src/as2w_robot_interface.cpp"
+    ]
+  },
+  {
+    "source_id": "01_upstream/historical_cldog_source/src/as2w_interface/src/frame_codec.cpp",
+    "kind": "historical_source_snapshot",
+    "source_bytes": 4041,
+    "source_sha256": "a5edd134c3b9389ef1c635b6ce76c1cda0f185cbbd7e75d23be0dcd783071d6e",
+    "public_sha256": "a5edd134c3b9389ef1c635b6ce76c1cda0f185cbbd7e75d23be0dcd783071d6e",
+    "public_bytes": 4041,
+    "parts": [
+      "01_upstream/historical_cldog_source/src/as2w_interface/src/frame_codec.cpp"
+    ]
+  },
+  {
+    "source_id": "01_upstream/historical_cldog_source/src/as2w_interface/src/mapping.cpp",
+    "kind": "historical_source_snapshot",
+    "source_bytes": 3462,
+    "source_sha256": "8331c72a30993abf4975989b76bcbcd791df5168e3ccb71596ee0a7b7fec3b3a",
+    "public_sha256": "8331c72a30993abf4975989b76bcbcd791df5168e3ccb71596ee0a7b7fec3b3a",
+    "public_bytes": 3462,
+    "parts": [
+      "01_upstream/historical_cldog_source/src/as2w_interface/src/mapping.cpp"
+    ]
+  },
+  {
+    "source_id": "01_upstream/historical_cldog_source/src/inference/src/as2w_run_log.cpp",
+    "kind": "historical_source_snapshot",
+    "source_bytes": 8077,
+    "source_sha256": "9b7a5a5b22303156117cb8d583ac204d17cad88147db96a5ddf858cd23e3df33",
+    "public_sha256": "9b7a5a5b22303156117cb8d583ac204d17cad88147db96a5ddf858cd23e3df33",
+    "public_bytes": 8077,
+    "parts": [
+      "01_upstream/historical_cldog_source/src/inference/src/as2w_run_log.cpp"
+    ]
+  },
+  {
+    "source_id": "01_upstream/historical_cldog_source/src/inference/src/as2w_run_log.hpp",
+    "kind": "historical_source_snapshot",
+    "source_bytes": 4293,
+    "source_sha256": "204958ad0df2a8ef3e021caa5d75d8997914614810b05971e0600b90caa79b81",
+    "public_sha256": "204958ad0df2a8ef3e021caa5d75d8997914614810b05971e0600b90caa79b81",
+    "public_bytes": 4293,
+    "parts": [
+      "01_upstream/historical_cldog_source/src/inference/src/as2w_run_log.hpp"
+    ]
+  },
+  {
+    "source_id": "01_upstream/historical_cldog_source/src/inference/src/core/skill_backend.cpp",
+    "kind": "historical_source_snapshot",
+    "source_bytes": 15294,
+    "source_sha256": "dfd5cb4deca1c5d07f0a8a694e2dadfbdac221b852bc24e49e0ee49c1253f621",
+    "public_sha256": "dfd5cb4deca1c5d07f0a8a694e2dadfbdac221b852bc24e49e0ee49c1253f621",
+    "public_bytes": 15294,
+    "parts": [
+      "01_upstream/historical_cldog_source/src/inference/src/core/skill_backend.cpp"
+    ]
+  },
+  {
+    "source_id": "01_upstream/history_reports/r2000a.md",
+    "kind": "historical_report",
+    "source_bytes": 6100,
+    "source_sha256": "01073f0c00bb500976167e0c03004188f8cd229cfa2a75b0ba0d1b28fc2fe376",
+    "public_sha256": "01073f0c00bb500976167e0c03004188f8cd229cfa2a75b0ba0d1b28fc2fe376",
+    "public_bytes": 6100,
+    "parts": [
+      "01_upstream/history_reports/r2000a.md"
+    ]
+  },
+  {
+    "source_id": "01_upstream/history_reports/r1199.md",
+    "kind": "historical_report",
+    "source_bytes": 21733,
+    "source_sha256": "31bdbbf889b1f9714cfaa9fc78cd7b6586ccc204157d937ee7dac7bbf66d93f3",
+    "public_sha256": "24ccf4dcda6282446c5543956200e182fcccd064947472cf8ac268ef9dedcaed",
+    "public_bytes": 21731,
+    "parts": [
+      "01_upstream/history_reports/r1199.md"
+    ]
+  },
+  {
+    "source_id": "01_upstream/history_reports/mapping.md",
+    "kind": "historical_report",
+    "source_bytes": 9074,
+    "source_sha256": "71d3f9da4b13b05a048ec9b36ca6789d27a1d2cd9fea6f65c8455078c8a5862d",
+    "public_sha256": "71d3f9da4b13b05a048ec9b36ca6789d27a1d2cd9fea6f65c8455078c8a5862d",
+    "public_bytes": 9074,
+    "parts": [
+      "01_upstream/history_reports/mapping.md"
+    ]
+  }
+]

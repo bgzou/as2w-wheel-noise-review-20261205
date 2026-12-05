@@ -1,0 +1,203 @@
+1 AS2W: run log in /data/as2w/logs/20010101-081212
+542 Released feedback stable.
+637 AS2W: 12 skills loaded from /data/as2w/skills
+637 AS2W: preposition on (rate 0.20 rad/s, legs 40/2): hold A to move the legs slowly to the prone pose, release, then press A to stand up
+660 AS2W: model 'glide' loaded (glide/glide_26000.onnx: 50 -> 16, first inference 0.3 ms)
+664 AS2W: model 'land' loaded (land/actor.onnx: 53 -> 16, first inference 0.1 ms)
+668 AS2W: model 'rise' loaded (b14000/policy.onnx: 53 -> 16, first inference 0.1 ms)
+671 AS2W: model 'step' loaded (flatstep/policy.onnx: 57 -> 16, first inference 0.1 ms)
+671 AS2W: input = factory remote + F710 (level 6)
+672 PAD CONNECTED /dev/input/event4 [Logitech Gamepad F710]
+692 AS2W PROTECT PROTECT change motorstate=0x0 warning=0x0 board_state=0x1 battery=48.1V motor=47.8V 1.6A
+692 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x1 battery=48.1V motor=47.8V 1.6A
+732 AS2W PROTECT PROTECT change motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.8V 1.9A
+1692 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.8V 1.8A
+2712 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.1V motor=47.8V 1.8A
+3732 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.8V 1.8A
+4732 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.8V 1.8A
+5752 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.8V 1.8A
+6752 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.8V 1.8A
+7772 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.1V motor=47.8V 1.8A
+8772 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.8V 1.8A
+9792 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.8V 1.8A
+10012 AS2W PROTECT PROTECT change motorstate=0x0 warning=0x0 board_state=0x20 battery=48.0V motor=47.8V 1.9A
+10792 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x20 battery=48.0V motor=47.8V 1.9A
+11792 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x20 battery=48.0V motor=47.8V 1.8A
+11952 AS2W PROTECT PROTECT change motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.8V 1.8A
+12792 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.8V 1.8A
+13812 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.8V 1.8A
+14832 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.8V 1.8A
+15832 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.8V 1.8A
+16832 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.8V 1.8A
+17852 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.8V 1.8A
+18872 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.8V 1.8A
+19872 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.8V 1.8A
+20893 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.8V 1.8A
+21912 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.7V 1.8A
+22912 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.8V 1.8A
+23932 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.8V 1.8A
+24952 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.8V 1.9A
+25952 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.8V 1.8A
+26972 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.8V 1.9A
+27972 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.8V 1.8A
+28972 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.8V 1.8A
+29992 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.8V 1.8A
+30992 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.8V 1.8A
+32012 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.8V 1.8A
+33012 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.8V 1.8A
+34012 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.8V 1.8A
+35032 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.7V 1.8A
+36032 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.8V 1.8A
+37032 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.1V motor=47.7V 1.8A
+38052 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.8V 1.8A
+38293 KEY A (pad) from : preposition start (hold A)
+38672 PREPOSITION: reached the prone pose (measured max deviation 0.053 rad). Release A, then press A to stand up
+39052 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.8V 1.8A
+40052 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.8V 1.9A
+41072 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.8V 1.8A
+41832 [Passive] → stand_up (key)
+41832 KEY A (pad) from stand_up: accepted
+42092 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.7V 1.9A
+43092 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.7V motor=47.4V 5.8A
+44092 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.7V motor=47.4V 5.7A
+44432 [Passive] → stand (finished)
+45092 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.7V 2.1A
+46112 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.7V 2.1A
+47132 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.7V 2.1A
+48132 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.7V 2.1A
+49152 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.7V 2.1A
+50152 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.7V 2.1A
+51052 [stand] → step (key)
+51052 KEY START (pad) from step: accepted
+51152 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.7V 2.2A
+52172 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.1V motor=47.7V 2.0A
+53172 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.6V 3.7A
+54192 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.7V 2.3A
+55192 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.7V 2.2A
+56212 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.7V 2.2A
+57212 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.7V 2.0A
+58212 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.7V 2.0A
+59212 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.7V 1.8A
+60232 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.7V 2.2A
+61252 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.7V 2.2A
+62252 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.7V 2.4A
+63252 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.7V 2.2A
+64272 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.6V 3.3A
+65292 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.7V 1.9A
+66292 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.7V 2.0A
+67292 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.7V 1.9A
+68312 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.7V 2.6A
+69332 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.6V 3.2A
+70332 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.8V motor=47.6V 3.5A
+71352 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.7V 2.2A
+72352 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.6V 2.6A
+73372 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.6V 2.9A
+74372 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.8V motor=47.5V 3.8A
+75372 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.6V 2.5A
+76392 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.7V 1.9A
+77392 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.7V 1.9A
+78392 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.7V 2.0A
+79412 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.7V 1.9A
+80412 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.8V motor=47.5V 4.1A
+81432 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.7V 2.0A
+82432 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.7V 1.9A
+83432 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.7V 2.0A
+84452 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.7V 1.9A
+85452 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.7V 2.0A
+86472 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.7V 2.0A
+87492 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.7V 2.0A
+88512 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.7V 2.0A
+89532 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.7V 2.0A
+90532 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.8V motor=47.5V 4.2A
+91532 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.7V 2.0A
+92532 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.7V 2.0A
+93532 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.8V motor=47.6V 3.4A
+94552 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.7V 1.9A
+95552 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.7V 1.9A
+96552 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.7V motor=47.4V 5.0A
+97552 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.7V 1.9A
+98552 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.7V 1.9A
+99552 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.7V 1.9A
+100572 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.7V 2.0A
+101572 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.8V motor=47.6V 3.2A
+102592 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.6V 3.2A
+103612 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.6V 2.7A
+104612 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.8V motor=47.5V 4.3A
+105632 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.7V 2.0A
+106652 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.6V 2.4A
+107672 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.7V 1.9A
+108692 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.6V 2.3A
+109692 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.7V 2.1A
+110712 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.7V 2.0A
+111732 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.7V 2.0A
+112732 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.7V 2.0A
+113752 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.7V 2.0A
+114752 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.6V 2.9A
+115772 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=48.0V motor=47.7V 1.9A
+116792 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.7V 2.0A
+117812 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.7V 2.1A
+118812 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.6V 2.6A
+119832 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.6V 2.8A
+120832 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.6V 2.0A
+121832 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.6V 2.2A
+122852 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.6V 2.8A
+123852 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.6V 2.5A
+124872 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.6V 2.3A
+125892 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.7V motor=47.4V 4.7A
+126892 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.6V 2.2A
+127912 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.6V 2.0A
+128932 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.6V 2.0A
+129932 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.8V motor=47.5V 3.5A
+130932 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.6V 2.0A
+131952 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.7V 2.0A
+132952 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.6V 2.2A
+133952 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.7V 2.0A
+134952 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.7V 1.8A
+135952 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.7V 2.0A
+136972 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.8V motor=47.6V 2.9A
+137992 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.6V 2.2A
+139012 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.7V 1.9A
+140032 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.6V 2.2A
+141032 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.6V 2.4A
+142052 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.8V motor=47.5V 3.2A
+143072 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.6V motor=47.3V 5.5A
+144072 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.6V 2.4A
+145092 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.6V 2.4A
+146112 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.6V 1.9A
+147112 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.6V motor=47.4V 4.8A
+148112 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.8V motor=47.6V 2.8A
+149112 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.7V 1.9A
+150112 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.7V 1.9A
+151132 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.7V 1.9A
+152152 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.7V 1.9A
+153172 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.7V 1.9A
+154172 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.7V 1.9A
+155172 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.6V 1.9A
+156172 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.7V 1.9A
+157172 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.7V 1.9A
+158192 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.7V 1.9A
+158852 [step] → return_stand (key)
+158852 KEY START (pad) from return_stand: accepted
+159212 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.7V 1.9A
+160232 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.7V 1.9A
+161252 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.7V 1.8A
+161392 [Passive] → stand (cap)
+162252 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.7V 1.9A
+162372 [stand] → squat (key)
+162372 KEY Y (pad) from squat: accepted
+163272 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.7V 1.8A
+164272 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.7V 1.6A
+165272 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.6V 2.2A
+166292 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.7V 1.8A
+167292 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.7V 1.8A
+168312 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.7V 1.8A
+169312 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.7V 1.8A
+169372 [squat] → Passive (finished)
+170332 AS2W PROTECT PROTECT motorstate=0x0 warning=0x0 board_state=0x0 battery=47.9V motor=47.7V 1.8A
+170392 MOTION SESSION: prone hold complete, stop
+170452 AS2W SAFETY: soft damp (kd=3.0) reason=LowState 断流/过期
+170452 AS2W SAFETY: soft damp (kd=3.0) reason=LowState 断流/过期
+170472 AS2W SAFETY: soft damp (kd=3.0) reason=LowState 断流/过期
+170472 AS2W SAFETY: soft damp (kd=3.0) reason=LowState 断流/过期
+170492 AS2W SAFETY: soft damp (kd=3.0) reason=LowState 断流/过期
+170492 AS2W SAFETY: soft damp (kd=3.0) reason=LowState 断流/过期

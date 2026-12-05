@@ -1,0 +1,96 @@
+{
+  "schema": "as2w-deploy-package/1",
+  "created_at": "2026-12-03T15:42:04",
+  "created_by": "root",
+  "policy_id": "lowjit15b",
+  "display_name": "lowjit15b",
+  "deploy_name": "lowjit15b",
+  "package_status": "READY",
+  "base_tree": {
+    "name": "cpp_deploy-as2w",
+    "sha256_manifest": "4a2ed7b456b20eacd15f37a25b2b907f9b956a224e0cfa4288b6fafd188a493a"
+  },
+  "model": {
+    "onnx": "tree/models/lowjit15b/policy.onnx",
+    "sha256": "7686c4121c058ceb2ed8299917d360c65322d70c960a73f5bb513f6da4a4c6c1",
+    "bytes": 785078,
+    "deploy_yaml": "tree/models/lowjit15b/deploy.yaml",
+    "model_version": "as2w-f35s44-lowjit-scurve-20261203"
+  },
+  "build": {
+    "status": "passed",
+    "cmake_option": "AS2W_LOWJIT15B=ON",
+    "build_dir_name": "build-lowjit15b",
+    "binary_rel": "deploy/robots/as2w/lowjit15b/as2w_lowjit15b_publish",
+    "binary_sha256": "99270c990f97e3191f5f252a524d2604044a1d73e411df5e22ba0cfd00e5b2fb",
+    "binary_bytes": 3003152,
+    "ctest_filter": "lowjit15b",
+    "ctest": "1/1",
+    "audit": "passed",
+    "audit_args": [
+      "--stand",
+      "t2",
+      "--zero-b-trial",
+      "--stand-trajectory",
+      "models/factorystand/stand_trajectory_official.csv",
+      "--stand-gain-transition-seconds",
+      "0",
+      "--stand-gain-transition-delay",
+      "0"
+    ],
+    "policy_audit": "present",
+    "model_yaml_rel": "models/lowjit15b/deploy.yaml",
+    "map_rel": "config/r152_measured.map",
+    "logs": [
+      "evidence/x86_build.log",
+      "evidence/x86_ctest.log",
+      "evidence/x86_audit.log"
+    ]
+  },
+  "parity": {
+    "status": "passed",
+    "file": "evidence/parity.json"
+  },
+  "sim2sim": {
+    "status": "passed",
+    "file": "evidence/sim2sim.json",
+    "scenarios": [
+      "N",
+      "P",
+      "W"
+    ],
+    "coverage": {
+      "N": [
+        "zero command"
+      ],
+      "P": [
+        "vx +1.5 (S-curve)",
+        "vx -1.4 reverse (S-curve)",
+        "wz +1.8",
+        "wz -1.8",
+        "lateral turn-drive-turn"
+      ],
+      "W": [
+        "vx 1.6 (above the envelope)",
+        "pure vy 0.5 (crab does not hold heading)"
+      ]
+    }
+  },
+  "kit": {
+    "dir": "kit",
+    "deploy_name": "lowjit15b"
+  },
+  "evidence": [
+    "parity.json",
+    "sim2sim.json",
+    "x86_audit.log",
+    "x86_build.log",
+    "x86_ctest.log"
+  ],
+  "motion_gate": "ready",
+  "notes": [
+    "只收源码+模型；不接受预编译 ARM64 二进制。",
+    "部署方必须重跑 收包验收.py + CPRO 构建/CTest/audit + dry-run。",
+    "package_status=READY 才允许申请运动；DRY_RUN_ONLY 只能 dry-run。"
+  ]
+}

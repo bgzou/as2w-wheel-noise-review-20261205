@@ -1,0 +1,30 @@
+
+$ ctest --test-dir /root/as2w_deploy_build/work/1.交付方编译测试_20261203/输出/_work/lowjit15b/build-lowjit15b --output-on-failure -R lowjit15b
+Internal ctest changing into directory: /root/as2w_deploy_build/work/1.交付方编译测试_20261203/输出/_work/lowjit15b/build-lowjit15b
+Test project /root/as2w_deploy_build/work/1.交付方编译测试_20261203/输出/_work/lowjit15b/build-lowjit15b
+    Start 8: lowjit15b-factory-startup-audit
+1/1 Test #8: lowjit15b-factory-startup-audit ...   Passed    0.06 sec
+
+100% tests passed, 0 tests failed out of 1
+
+Total Test time (real) =   0.06 sec
+
+$ ctest --test-dir /root/as2w_deploy_build/work/1.交付方编译测试_20261203/输出/_work/lowjit15b/build-lowjit15b --output-on-failure -R lowjit15b
+Internal ctest changing into directory: /root/as2w_deploy_build/work/1.交付方编译测试_20261203/输出/_work/lowjit15b/build-lowjit15b
+Test project /root/as2w_deploy_build/work/1.交付方编译测试_20261203/输出/_work/lowjit15b/build-lowjit15b
+    Start 8: lowjit15b-factory-startup-audit
+1/1 Test #8: lowjit15b-factory-startup-audit ...   Passed    0.06 sec
+
+100% tests passed, 0 tests failed out of 1
+
+Total Test time (real) =   0.07 sec
+
+$ ctest --test-dir /root/as2w_deploy_build/work/1.交付方编译测试_20261203/输出/_work/lowjit15b/build-lowjit15b --output-on-failure -R lowjit15b
+Internal ctest changing into directory: /root/as2w_deploy_build/work/1.交付方编译测试_20261203/输出/_work/lowjit15b/build-lowjit15b
+Test project /root/as2w_deploy_build/work/1.交付方编译测试_20261203/输出/_work/lowjit15b/build-lowjit15b
+    Start 8: lowjit15b-factory-startup-audit
+1/1 Test #8: lowjit15b-factory-startup-audit ...   Passed    0.06 sec
+
+100% tests passed, 0 tests failed out of 1
+
+Total Test time (real) =   0.06 sec
