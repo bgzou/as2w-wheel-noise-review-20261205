@@ -1,0 +1,48 @@
+{
+  "logged_canonical_source_sha256": "5623ce1701db66baa706facad58f7642ee063d7b519fabf1895bda60e5c67fa0",
+  "canonical_source_has_LOWJIT15B": false,
+  "canonical_root": "/root/as2w_deploy",
+  "build_root": "/root/as2w_deploy_vendor/lowjit15b",
+  "upload_records": [
+    {
+      "source": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足平地行走lowjit15b\\验收\\_复核\\CPRO_kd05_upload.log",
+      "source_sha256": "dff3f9fb74eef132dee27010bc4e0ea65948642024878aad20513629afd7baad",
+      "decoded_text_file": "CPRO_kd05_upload.log.decoded.txt",
+      "sha256_values_in_text": [
+        "beb23064ce2764ee573cd406e2abe0f1b16dc7f649e65220d97975ba8c897e22",
+        "beb23064ce2764ee573cd406e2abe0f1b16dc7f649e65220d97975ba8c897e22",
+        "8562e36dc9480014e5c1cadce1a3cb105c9cc235b4346f570d5942beec472472",
+        "8562e36dc9480014e5c1cadce1a3cb105c9cc235b4346f570d5942beec472472",
+        "f4e6cf498858a0bd386eb90470a0e1e75862ec53180c67b2d4c6832b4987d5c9",
+        "f4e6cf498858a0bd386eb90470a0e1e75862ec53180c67b2d4c6832b4987d5c9",
+        "af101e6b72cda57242fa2f9afbd0354a04a7eb08e7110f931e8cb2f7600c6b46",
+        "af101e6b72cda57242fa2f9afbd0354a04a7eb08e7110f931e8cb2f7600c6b46"
+      ]
+    },
+    {
+      "source": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足平地行走lowjit15b\\验收\\_复核\\CPRO_kd10_upload.log",
+      "source_sha256": "26064ca1068c8577aed79d566013fd01839d2f82be08afbd951a16f9a0509a28",
+      "decoded_text_file": "CPRO_kd10_upload.log.decoded.txt",
+      "sha256_values_in_text": [
+        "01ba430c85919dfec64728e45ce0faad13686c5548ac1605d5857d731da39e71",
+        "01ba430c85919dfec64728e45ce0faad13686c5548ac1605d5857d731da39e71",
+        "6da1b5196f8bf4629fe29e6c3d3c1d3b4f975e3db6fee6f7f5cd919ee833b9ba",
+        "6da1b5196f8bf4629fe29e6c3d3c1d3b4f975e3db6fee6f7f5cd919ee833b9ba",
+        "cbd6d539287f898d877d44c7062ebe47abd1fa07c1d05899c9e113df475806de",
+        "cbd6d539287f898d877d44c7062ebe47abd1fa07c1d05899c9e113df475806de"
+      ]
+    },
+    {
+      "source": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足平地行走lowjit15b\\验收\\_复核\\CPRO_vxonly_upload.log",
+      "source_sha256": "79f5b82b165e12c1df1720ced3b1aecc4cb7dabd3b9b2385f10dd7972d2e80b9",
+      "decoded_text_file": "CPRO_vxonly_upload.log.decoded.txt",
+      "sha256_values_in_text": [
+        "2603841fb133674efb28466f399d7282de233055650361d7633e70fe1ed8d3bc",
+        "2603841fb133674efb28466f399d7282de233055650361d7633e70fe1ed8d3bc"
+      ]
+    }
+  ],
+  "kd1_vendor_inputs_match_recovered_work_tree": true,
+  "kd1_installed_binary_and_session_sha256": "df9b9184fc32446b46d402b259070b82f457008b7c9df868e7da0ace44abdff3",
+  "reproducible_build_run_this_round": false
+}

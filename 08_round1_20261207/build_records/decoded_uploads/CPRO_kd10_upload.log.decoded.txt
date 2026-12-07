@@ -1,0 +1,27 @@
+--- <FIELD_PROJECT>\交付包\1203_四足平地行走lowjit15b\_work\patch\deploy\robots\as2w\common\as2w_publish.cpp
+[upload] 本地：<FIELD_PROJECT>\交付包\1203_四足平地行走lowjit15b\_work\patch\deploy\robots\as2w\common\as2w_publish.cpp（534954 字节）
+[upload] 目标：<DEVICE_SERIAL>
+[upload] 远端：/data/ubuntu_in_hm/ubuntu_rootfs/root/as2w_deploy_vendor/lowjit15b/deploy_lowjit15b_20261203_READY/tree/deploy/robots/as2w/common/as2w_publish.cpp
+[upload] SHA256：01ba430c85919dfec64728e45ce0faad13686c5548ac1605d5857d731da39e71
+[upload] 第 1/3 次发送 ...
+  FileTransfer finish, Size:534954, File count = 1, time:56ms rate:9552.75kB/s
+  
+[upload] 上传成功：0.1 s，远端 SHA 一致（01ba430c85919dfec64728e45ce0faad13686c5548ac1605d5857d731da39e71）
+--- <FIELD_PROJECT>\交付包\1203_四足平地行走lowjit15b\_work\patch\deploy\robots\as2w\lowjit15b\lowjit15b_controller.hpp
+[upload] 本地：<FIELD_PROJECT>\交付包\1203_四足平地行走lowjit15b\_work\patch\deploy\robots\as2w\lowjit15b\lowjit15b_controller.hpp（9368 字节）
+[upload] 目标：<DEVICE_SERIAL>
+[upload] 远端：/data/ubuntu_in_hm/ubuntu_rootfs/root/as2w_deploy_vendor/lowjit15b/deploy_lowjit15b_20261203_READY/tree/deploy/robots/as2w/lowjit15b/lowjit15b_controller.hpp
+[upload] SHA256：6da1b5196f8bf4629fe29e6c3d3c1d3b4f975e3db6fee6f7f5cd919ee833b9ba
+[upload] 第 1/3 次发送 ...
+  FileTransfer finish, Size:9368, File count = 1, time:18ms rate:520.44kB/s
+  
+[upload] 上传成功：0.1 s，远端 SHA 一致（6da1b5196f8bf4629fe29e6c3d3c1d3b4f975e3db6fee6f7f5cd919ee833b9ba）
+--- <FIELD_PROJECT>\交付包\1203_四足平地行走lowjit15b\_work\patch\models\lowjit15b\deploy.yaml
+[upload] 本地：<FIELD_PROJECT>\交付包\1203_四足平地行走lowjit15b\_work\patch\models\lowjit15b\deploy.yaml（4826 字节）
+[upload] 目标：<DEVICE_SERIAL>
+[upload] 远端：/data/ubuntu_in_hm/ubuntu_rootfs/root/as2w_deploy_vendor/lowjit15b/deploy_lowjit15b_20261203_READY/tree/models/lowjit15b/deploy.yaml
+[upload] SHA256：cbd6d539287f898d877d44c7062ebe47abd1fa07c1d05899c9e113df475806de
+[upload] 第 1/3 次发送 ...
+  FileTransfer finish, Size:4826, File count = 1, time:16ms rate:301.62kB/s
+  
+[upload] 上传成功：0.1 s，远端 SHA 一致（cbd6d539287f898d877d44c7062ebe47abd1fa07c1d05899c9e113df475806de）

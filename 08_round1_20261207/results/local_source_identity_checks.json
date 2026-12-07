@@ -1,0 +1,127 @@
+[
+  {
+    "path": "问题定位\\轮端异响\\20261207_GPT复核与补证\\public_supplement\\08_round1_20261207\\source_candidates\\work_tree\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+    "sha256": "01ba430c85919dfec64728e45ce0faad13686c5548ac1605d5857d731da39e71",
+    "match": false
+  },
+  {
+    "path": "问题定位\\轮端异响\\20261207_GPT复核与补证\\public_supplement\\08_round1_20261207\\source_candidates\\original_package\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+    "sha256": "6d81bfc128601d404a4eaed95816e78123c4da1fee2d550f82fc0470ba5d75eb",
+    "match": false
+  },
+  {
+    "path": "部署测试\\02_现场操作\\1127_踏步行走_起身行走_落地_四合一状态控制_归档\\01_源码\\关键文件\\as2w_publish.cpp",
+    "sha256": "e377f4e2c8d0ad08120a7da2f792695066750d58487f856ffc345339c6514489",
+    "match": false
+  },
+  {
+    "path": "部署测试\\08_策略归档\\1128_踏步行走_起身行走_落地19a.7_四合一状态控制_归档\\01_源码\\关键文件\\as2w_publish.cpp",
+    "sha256": "e377f4e2c8d0ad08120a7da2f792695066750d58487f856ffc345339c6514489",
+    "match": false
+  },
+  {
+    "path": "部署测试\\08_策略归档\\1127_踏步行走_起身行走_落地_四合一状态控制_归档\\01_源码\\关键文件\\as2w_publish.cpp",
+    "sha256": "e377f4e2c8d0ad08120a7da2f792695066750d58487f856ffc345339c6514489",
+    "match": false
+  },
+  {
+    "path": ".dsh_tmp\\f49s43\\work\\cpp_deploy-as2w\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+    "sha256": "19b2f1aed2a56cb869fc5182b21b5e3ed542824919a255cc40c972860ac28c90",
+    "match": false
+  },
+  {
+    "path": ".dsh_tmp\\f49s43\\work\\pkg_x3\\deploy_f49s43_20261202_READY\\tree\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+    "sha256": "19b2f1aed2a56cb869fc5182b21b5e3ed542824919a255cc40c972860ac28c90",
+    "match": false
+  },
+  {
+    "path": "部署参考\\cpp_deploy-as2w\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+    "sha256": "5623ce1701db66baa706facad58f7642ee063d7b519fabf1895bda60e5c67fa0",
+    "match": true
+  },
+  {
+    "path": ".dsh_tmp\\f49s43\\work\\pkg_x\\deploy_f49s43_20261202_READY\\tree\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+    "sha256": "17d777da597143c47d75b1df970be4cce8a6721e293d01c08dd6fc21212e691b",
+    "match": false
+  },
+  {
+    "path": ".dsh_tmp\\f49s43\\work\\pkg_x2\\deploy_f49s43_20261202_READY\\tree\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+    "sha256": "17d777da597143c47d75b1df970be4cce8a6721e293d01c08dd6fc21212e691b",
+    "match": false
+  },
+  {
+    "path": "部署测试\\05_OpenCode交接\\F35S44_HANDOFF_20261202\\SOURCE\\cpp_deploy-as2w\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+    "sha256": "83a9cfcc89ccbfa482377f3a7c57cce9aa303a73cdad8f1a2af45e53c4cea426",
+    "match": false
+  },
+  {
+    "path": "部署参考\\1203_lowjit15b\\_extract\\deploy_lowjit15b_20261203_READY\\tree\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+    "sha256": "6d81bfc128601d404a4eaed95816e78123c4da1fee2d550f82fc0470ba5d75eb",
+    "match": false
+  },
+  {
+    "path": "部署参考\\AS2W_A400_DEPLOY_20261123\\deployment\\source\\as2w_publish.cpp",
+    "sha256": "8ee989c0a7b506b0880093c555fdfc4e4b4040f14a6e29f6c8089d7f4eef83de",
+    "match": false
+  },
+  {
+    "path": "部署测试\\04_调试记录\\logs\\20261124_two_tree_sync\\replaced_old_tree\\部署参考__cpp_deploy-as2w__deploy__robots__as2w__common__as2w_publish.cpp",
+    "sha256": "68de1a0dfa1c9f4553c781a6bc7db4150e2c44bc1cc71a36608b75195be70dfa",
+    "match": false
+  },
+  {
+    "path": "部署参考\\1.交付方编译测试_20261202\\cpp_deploy-as2w\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+    "sha256": "35796b73f6280074b1a1443a0db867a49556c9d744fc918e9a832bbcc5f0750f",
+    "match": false
+  },
+  {
+    "path": "部署测试\\04_调试记录\\logs\\20261130_merge_field_tree\\replaced_local_20261130\\部署参考\\cpp_deploy-as2w\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+    "sha256": "6ec38053d7843ab423002b0391a6e0417c5c1d1c6a8eb9a9d68ddcb470449c78",
+    "match": false
+  },
+  {
+    "path": "部署测试\\04_调试记录\\logs\\20261120_merge_localpc_fieldpc\\premerge_A_versions\\部署参考\\cpp_deploy-as2w\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+    "sha256": "eaf034040324f9def501164dbf5059a42918ab79a0db29c76eeff7ebef33573b",
+    "match": false
+  },
+  {
+    "path": "部署测试\\04_调试记录\\logs\\20261120_e_to_d_merge\\backup_d_overwritten\\部署参考\\cpp_deploy-as2w\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+    "sha256": "74b9f1f4676f760c6faba8e355909c57dac6180847331ccaeb5b191a00d1eeac",
+    "match": false
+  },
+  {
+    "path": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\source_candidates\\work_tree\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+    "sha256": "01ba430c85919dfec64728e45ce0faad13686c5548ac1605d5857d731da39e71",
+    "match": false
+  },
+  {
+    "path": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\source_candidates\\patch\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+    "sha256": "01ba430c85919dfec64728e45ce0faad13686c5548ac1605d5857d731da39e71",
+    "match": false
+  },
+  {
+    "path": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\source_candidates\\original_package\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+    "sha256": "6d81bfc128601d404a4eaed95816e78123c4da1fee2d550f82fc0470ba5d75eb",
+    "match": false
+  },
+  {
+    "path": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\source_candidates\\delivery_role_tree\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+    "sha256": "0614ee336be21a4e144fc49393e3b131c32cd6d4254ecfddd80fcb5e72e94b63",
+    "match": false
+  },
+  {
+    "path": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\source_candidates\\current_tree\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+    "sha256": "0444d023293b9b1c556778e96572188ad7be66236c953d2e5fb08f90bece4dff",
+    "match": false
+  },
+  {
+    "path": "部署参考\\as2w-unitreestyle\\docs\\session-20261121\\artifacts\\AS2W-himloco-calibration\\candidate\\common\\as2w_publish.cpp",
+    "sha256": "ba8632e43ee425dd3ab5349a16c5d852e2341030e0ea2a62ffcf0c8990e75b41",
+    "match": false
+  },
+  {
+    "path": "部署参考\\AS2W_C1_s42_200_DEPLOY_20261123\\deployment\\source\\as2w_publish.cpp",
+    "sha256": "8ee989c0a7b506b0880093c555fdfc4e4b4040f14a6e29f6c8089d7f4eef83de",
+    "match": false
+  }
+]

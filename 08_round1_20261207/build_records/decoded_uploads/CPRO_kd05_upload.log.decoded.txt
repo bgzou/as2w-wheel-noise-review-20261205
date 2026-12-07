@@ -1,0 +1,36 @@
+--- <FIELD_PROJECT>\交付包\1203_四足平地行走lowjit15b\_work\patch\deploy\robots\as2w\common\as2w_publish.cpp
+[upload] 本地：<FIELD_PROJECT>\交付包\1203_四足平地行走lowjit15b\_work\patch\deploy\robots\as2w\common\as2w_publish.cpp（534672 字节）
+[upload] 目标：<DEVICE_SERIAL>
+[upload] 远端：/data/ubuntu_in_hm/ubuntu_rootfs/root/as2w_deploy_vendor/lowjit15b/deploy_lowjit15b_20261203_READY/tree/deploy/robots/as2w/common/as2w_publish.cpp
+[upload] SHA256：beb23064ce2764ee573cd406e2abe0f1b16dc7f649e65220d97975ba8c897e22
+[upload] 第 1/3 次发送 ...
+  FileTransfer finish, Size:534672, File count = 1, time:47ms rate:11376.00kB/s
+  
+[upload] 上传成功：0.1 s，远端 SHA 一致（beb23064ce2764ee573cd406e2abe0f1b16dc7f649e65220d97975ba8c897e22）
+--- <FIELD_PROJECT>\交付包\1203_四足平地行走lowjit15b\_work\patch\deploy\robots\as2w\lowjit15b\lowjit15b_controller.hpp
+[upload] 本地：<FIELD_PROJECT>\交付包\1203_四足平地行走lowjit15b\_work\patch\deploy\robots\as2w\lowjit15b\lowjit15b_controller.hpp（9368 字节）
+[upload] 目标：<DEVICE_SERIAL>
+[upload] 远端：/data/ubuntu_in_hm/ubuntu_rootfs/root/as2w_deploy_vendor/lowjit15b/deploy_lowjit15b_20261203_READY/tree/deploy/robots/as2w/lowjit15b/lowjit15b_controller.hpp
+[upload] SHA256：8562e36dc9480014e5c1cadce1a3cb105c9cc235b4346f570d5942beec472472
+[upload] 第 1/3 次发送 ...
+  FileTransfer finish, Size:9368, File count = 1, time:17ms rate:551.06kB/s
+  
+[upload] 上传成功：0.1 s，远端 SHA 一致（8562e36dc9480014e5c1cadce1a3cb105c9cc235b4346f570d5942beec472472）
+--- <FIELD_PROJECT>\交付包\1203_四足平地行走lowjit15b\_work\patch\models\lowjit15b\deploy.yaml
+[upload] 本地：<FIELD_PROJECT>\交付包\1203_四足平地行走lowjit15b\_work\patch\models\lowjit15b\deploy.yaml（4821 字节）
+[upload] 目标：<DEVICE_SERIAL>
+[upload] 远端：/data/ubuntu_in_hm/ubuntu_rootfs/root/as2w_deploy_vendor/lowjit15b/deploy_lowjit15b_20261203_READY/tree/models/lowjit15b/deploy.yaml
+[upload] SHA256：f4e6cf498858a0bd386eb90470a0e1e75862ec53180c67b2d4c6832b4987d5c9
+[upload] 第 1/3 次发送 ...
+  FileTransfer finish, Size:4821, File count = 1, time:17ms rate:283.59kB/s
+  
+[upload] 上传成功：0.1 s，远端 SHA 一致（f4e6cf498858a0bd386eb90470a0e1e75862ec53180c67b2d4c6832b4987d5c9）
+--- <FIELD_PROJECT>\交付包\1203_四足平地行走lowjit15b\_work\patch\models\lowjit15b\README_部署状态.md
+[upload] 本地：<FIELD_PROJECT>\交付包\1203_四足平地行走lowjit15b\_work\patch\models\lowjit15b\README_部署状态.md（3296 字节）
+[upload] 目标：<DEVICE_SERIAL>
+[upload] 远端：/data/ubuntu_in_hm/ubuntu_rootfs/root/as2w_deploy_vendor/lowjit15b/deploy_lowjit15b_20261203_READY/tree/models/lowjit15b/README_部署状态.md
+[upload] SHA256：af101e6b72cda57242fa2f9afbd0354a04a7eb08e7110f931e8cb2f7600c6b46
+[upload] 第 1/3 次发送 ...
+  FileTransfer finish, Size:3296, File count = 1, time:16ms rate:206.00kB/s
+  
+[upload] 上传成功：0.1 s，远端 SHA 一致（af101e6b72cda57242fa2f9afbd0354a04a7eb08e7110f931e8cb2f7600c6b46）
