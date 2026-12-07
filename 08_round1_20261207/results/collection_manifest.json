@@ -1,0 +1,602 @@
+[
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\analysis_1203_wheel_noise\\1203_lowjit15b_行走异响_kd根因分析.md",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\colleague_analysis\\1203_lowjit15b_行走异响_kd根因分析.md",
+    "bytes": 44853,
+    "sha256": "3f59dd593b420da9f68d3207f42a53521e23be66d9b64d3966dab91c89d4816d"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\analysis_1203_wheel_noise\\a10_fingerprint.py",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\colleague_analysis\\a10_fingerprint.py",
+    "bytes": 1913,
+    "sha256": "b44b3bbeb72831c38a04b3a0df8e63f3ee4704523757ed08102e62c166ee40c9"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\analysis_1203_wheel_noise\\a11_excitation.py",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\colleague_analysis\\a11_excitation.py",
+    "bytes": 3216,
+    "sha256": "625b2f3a5340e71fc4e690cb490c76471ec5889237a2dbfa5988f11dcbc446fa"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\analysis_1203_wheel_noise\\a11_excitation2.py",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\colleague_analysis\\a11_excitation2.py",
+    "bytes": 3572,
+    "sha256": "dc323741b5d5f01b5e38fc6599fd5b9a1afb68e37ce5713f5c8c08b3ed612dea"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\analysis_1203_wheel_noise\\a12_timing.py",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\colleague_analysis\\a12_timing.py",
+    "bytes": 1819,
+    "sha256": "99fde78f00d40fb7037b30a3234e3660a410e82e09889019282c9b5627cf1983"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\analysis_1203_wheel_noise\\a13b_figs.py",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\colleague_analysis\\a13b_figs.py",
+    "bytes": 7035,
+    "sha256": "37fc463e7c644e112fff66dac9b181fcfaa29864bfa79bb8988903c84add4213"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\analysis_1203_wheel_noise\\a13_figs.py",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\colleague_analysis\\a13_figs.py",
+    "bytes": 7066,
+    "sha256": "d79c9d02a4a5b0fbcd0d27867bcf27122a38281edf32216b7992d1c599b67f4c"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\analysis_1203_wheel_noise\\a14_check.py",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\colleague_analysis\\a14_check.py",
+    "bytes": 1128,
+    "sha256": "c8ee0ba73c3f36b235ff7c9accff8ac4986faed4d9bd9c9a0ac9a798d71982dd"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\analysis_1203_wheel_noise\\a15_load.py",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\colleague_analysis\\a15_load.py",
+    "bytes": 1488,
+    "sha256": "b8a2f92af754280330be67642df1f0b2ed90bd6fcf85e702784e28da8261d1e9"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\analysis_1203_wheel_noise\\a16_legload.py",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\colleague_analysis\\a16_legload.py",
+    "bytes": 1371,
+    "sha256": "192d0f32add73bbece4ccc7dc6fcd02ee17cc73709f4558fc85dc0f0f0c66c15"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\analysis_1203_wheel_noise\\a17_legs_vs_wheels.py",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\colleague_analysis\\a17_legs_vs_wheels.py",
+    "bytes": 1474,
+    "sha256": "441dc23c543f567f11a680ad401c668b9aa9fe42855a8c1beee50dc89b6d3550"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\analysis_1203_wheel_noise\\a18_error_test.py",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\colleague_analysis\\a18_error_test.py",
+    "bytes": 2690,
+    "sha256": "7d279fe1e4b2fcb5e7896293e8d84f8bdb258f123ab914dece8a35f24ed81706"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\analysis_1203_wheel_noise\\a19_flat_target.py",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\colleague_analysis\\a19_flat_target.py",
+    "bytes": 2854,
+    "sha256": "eab1e8e16c60b696be4e88a9695beba26868ab959ae4f6b4b3fb043a21084d1e"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\analysis_1203_wheel_noise\\a1_load_overview.py",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\colleague_analysis\\a1_load_overview.py",
+    "bytes": 4852,
+    "sha256": "f4710ede62a84b08238164cea5897e8ab57f7c78b4b6152ae72cd7fef2b20dd6"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\analysis_1203_wheel_noise\\a20_source.py",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\colleague_analysis\\a20_source.py",
+    "bytes": 2855,
+    "sha256": "98e4c4d7fdb7517744bc6387ae1490d651b023e83343f5b36c19dbb35707faca"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\analysis_1203_wheel_noise\\a21b_dq_consistency.py",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\colleague_analysis\\a21b_dq_consistency.py",
+    "bytes": 1948,
+    "sha256": "c9afdcf0bacfea2bd411c946b4e5049ab6b9df4b3baa78e9af2b0166053c6492"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\analysis_1203_wheel_noise\\a21c_dq_consistency.py",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\colleague_analysis\\a21c_dq_consistency.py",
+    "bytes": 2128,
+    "sha256": "2236b6a95252beaa143726fbb4e087eb5f91ba03b33e0db5cd1058a1cbf61cc5"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\analysis_1203_wheel_noise\\a21_dq_consistency.py",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\colleague_analysis\\a21_dq_consistency.py",
+    "bytes": 1900,
+    "sha256": "146199f69dac6d641f34b5a0caa20002e4ba0b1099a556870c262e828e2bbb65"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\analysis_1203_wheel_noise\\a22_tonality.py",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\colleague_analysis\\a22_tonality.py",
+    "bytes": 2544,
+    "sha256": "eb34313c64ab087b0f22edc41d60337819d8534bd6d09da1d3b00a4d0f147d1b"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\analysis_1203_wheel_noise\\a23_sync_avg.py",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\colleague_analysis\\a23_sync_avg.py",
+    "bytes": 2973,
+    "sha256": "dbaa787886ed568eaa2b08e477b91c600d98a0e2617dda72b88c39c8d565cc2f"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\analysis_1203_wheel_noise\\a24_step_measured.py",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\colleague_analysis\\a24_step_measured.py",
+    "bytes": 2976,
+    "sha256": "503235510c62cd82913285a379b9201df2338b9849d2957408d56d4a5c351ce8"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\analysis_1203_wheel_noise\\a25_figs_v2.py",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\colleague_analysis\\a25_figs_v2.py",
+    "bytes": 7202,
+    "sha256": "9131679fc0c26ea7b5bd8d29ce21bffee5aebbac2acbe6fc77672863559934a0"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\analysis_1203_wheel_noise\\a26_fig4.py",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\colleague_analysis\\a26_fig4.py",
+    "bytes": 5127,
+    "sha256": "67862ed9a4de81ac092fd69af38521d1660ab32746f1c2373335aa887757eac6"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\analysis_1203_wheel_noise\\a2_segments.py",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\colleague_analysis\\a2_segments.py",
+    "bytes": 2412,
+    "sha256": "428be2c6c4e7f414fd9a50166c314b4ccff53eea53f3e73d14d84fea5985c8de"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\analysis_1203_wheel_noise\\a3_timeline.py",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\colleague_analysis\\a3_timeline.py",
+    "bytes": 1572,
+    "sha256": "b8b9bab329962acc6adb5b313c558e5c10229a69aab8008b665b10a75fceffb1"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\analysis_1203_wheel_noise\\a4_spectra.py",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\colleague_analysis\\a4_spectra.py",
+    "bytes": 6296,
+    "sha256": "1102ebc0d077595605b9d24fe5a11d5a09de264d62d33fa0846553c188ab202c"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\analysis_1203_wheel_noise\\a5_physics.py",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\colleague_analysis\\a5_physics.py",
+    "bytes": 5441,
+    "sha256": "30b9e6b92294ef8b2bfeafc27b83ee529fede4681d2b059f4163bd2f4340af0c"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\analysis_1203_wheel_noise\\a6_step.py",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\colleague_analysis\\a6_step.py",
+    "bytes": 3422,
+    "sha256": "8e1709aec42ec818f9a97bb0be5ab4d57b6dd44e452333b71c05d6aa4770a7a5"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\analysis_1203_wheel_noise\\a7_dbg_cmd.py",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\colleague_analysis\\a7_dbg_cmd.py",
+    "bytes": 1758,
+    "sha256": "2d86325d9b84cb0b4a2f52920270f2d394e863cee2fd2ace12d7fdc4d16fcce5"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\analysis_1203_wheel_noise\\a8_tf.py",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\colleague_analysis\\a8_tf.py",
+    "bytes": 4636,
+    "sha256": "816a526f8c0ad77de16365600235fbe68a1bac3438af2312d01a204ed8b90aa1"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\analysis_1203_wheel_noise\\a9c_inertia.py",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\colleague_analysis\\a9c_inertia.py",
+    "bytes": 1484,
+    "sha256": "e444fb2b4761e17077f97d1e5307f4ef83ea28f5205c7b1cbcb4833c9fff288d"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\analysis_1203_wheel_noise\\a9_inertia.py",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\colleague_analysis\\a9_inertia.py",
+    "bytes": 1647,
+    "sha256": "e67c53ae78da13d81369d1e9c07ce4f1007212e5af7f3ee017625f792780f069"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\analysis_1203_wheel_noise\\align_kd0.5.npz",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\colleague_analysis\\align_kd0.5.npz",
+    "bytes": 2232184,
+    "sha256": "fb63d6b6c2ddd481b6488e5eaa2bb57845d07e18d2ab755147b8f0e7673f7860"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\analysis_1203_wheel_noise\\align_kd1.0.npz",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\colleague_analysis\\align_kd1.0.npz",
+    "bytes": 2267562,
+    "sha256": "a4f362122fb3a9475e342032abd37dda00fc41c84190c33a53cc6c77d040227b"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\analysis_1203_wheel_noise\\align_kd2.0.npz",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\colleague_analysis\\align_kd2.0.npz",
+    "bytes": 2414136,
+    "sha256": "3a7dec34100f360ba03a4e01008159d6a29fa3060b992680c02132f0f2659978"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\analysis_1203_wheel_noise\\append_index_note.py",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\colleague_analysis\\append_index_note.py",
+    "bytes": 2021,
+    "sha256": "23c36b5fbc68df6f2e7f495e973b900a45e2f04a29bf0fda047d4d0161f7b900"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\analysis_1203_wheel_noise\\append_index_note2.py",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\colleague_analysis\\append_index_note2.py",
+    "bytes": 1317,
+    "sha256": "799a4c565fc49e3a457bd75b04dff405b485e7895946d701ba753709166dac70"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\analysis_1203_wheel_noise\\cache_kd0.5.npz",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\colleague_analysis\\cache_kd0.5.npz",
+    "bytes": 7292887,
+    "sha256": "5d2a25a50c69f4c0a929eb729f7ce2eac7a4ca8e79f93c79fc9c137a04558d0e"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\analysis_1203_wheel_noise\\cache_kd1.0.npz",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\colleague_analysis\\cache_kd1.0.npz",
+    "bytes": 7325115,
+    "sha256": "c24ee650dde54157ae5203ae967f9cc2ff92fc5f557be05ae6c3ef41fc44ef7b"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\analysis_1203_wheel_noise\\cache_kd2.0.npz",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\colleague_analysis\\cache_kd2.0.npz",
+    "bytes": 7148464,
+    "sha256": "9699dd0a34702cd9a2b7a3e94e07181fae558374128986015355f2c76c0b11c8"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\analysis_1203_wheel_noise\\fig1_torque_psd.png",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\colleague_analysis\\fig1_torque_psd.png",
+    "bytes": 44286,
+    "sha256": "f6e7e52c3b8ed1f7e24d458090ac1a6004d06ff178e29b2410a49ecfe02812eb"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\analysis_1203_wheel_noise\\fig2_hf_vs_step.png",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\colleague_analysis\\fig2_hf_vs_step.png",
+    "bytes": 47024,
+    "sha256": "6339880dfc1106e2fe0bcbb846c5956600fc145ea4612b666826ac356bafee2a"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\analysis_1203_wheel_noise\\fig3_time_domain.png",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\colleague_analysis\\fig3_time_domain.png",
+    "bytes": 31367,
+    "sha256": "c68f8b5c65f79063bac50e529ae7d0ac039de10b3ecd6353b9474826b5a0c460"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\analysis_1203_wheel_noise\\fig4_staircase_vs_ramp.png",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\colleague_analysis\\fig4_staircase_vs_ramp.png",
+    "bytes": 118333,
+    "sha256": "d78d5eae3b77b58fb70e11122f68320b68a537537e98188585d82cdaa7f91378"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\analysis_1203_wheel_noise\\fix_index.py",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\colleague_analysis\\fix_index.py",
+    "bytes": 3950,
+    "sha256": "32c4e99748cf13e1f44a2ccd7be13e525b41fc3c659c440ac42c0779cb31dbf6"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\analysis_1203_wheel_noise\\validate.py",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\colleague_analysis\\validate.py",
+    "bytes": 1667,
+    "sha256": "981df58a61aac047b106dd1ef493cf70c069ebb651b404dc98fa830b7483636c"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足平地行走lowjit15b\\_work\\update_00_kd05.py",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\change_scripts\\update_00_kd05.py",
+    "bytes": 1625,
+    "sha256": "eef8f9aec4ed393818d6beca80460964cb9b02824281666c9e500e6da8b37a26"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足平地行走lowjit15b\\_work\\update_00_kd10.py",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\change_scripts\\update_00_kd10.py",
+    "bytes": 1734,
+    "sha256": "52b7612b8d2e2187e95956fb15d32576252a5bb972bc0e44ace4d6bf44d53fcd"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足平地行走lowjit15b\\_work\\update_01_kd10.py",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\change_scripts\\update_01_kd10.py",
+    "bytes": 3108,
+    "sha256": "172bb8e2a4f2253c8d0777383ab1c3058b10e0ff3b45a3ba37f5cd4138257519"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足平地行走lowjit15b\\_work\\update_02_kd05.py",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\change_scripts\\update_02_kd05.py",
+    "bytes": 1352,
+    "sha256": "a0760f1dbbaa63f296228e3896262bf805d06ae44c42645403ddd00a4bb7ebb6"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足平地行走lowjit15b\\_work\\update_02_kd10.py",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\change_scripts\\update_02_kd10.py",
+    "bytes": 1397,
+    "sha256": "8a929e6ae8a090e7d0f546a27308b89d3776c1eba28481ed184294e3936ab35c"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足平地行走lowjit15b\\_work\\update_index_kd05.py",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\change_scripts\\update_index_kd05.py",
+    "bytes": 2003,
+    "sha256": "ddc3826ead44fa24a4d6fb7eb66bca02bfc810c1ea83b247b13a895c7cc9f782"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足平地行走lowjit15b\\_work\\update_index_kd05_motion.py",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\change_scripts\\update_index_kd05_motion.py",
+    "bytes": 946,
+    "sha256": "766cbfc2fe8ad6d2d95073e599fdcf4331a6f28e658ffc4e73e91c3aa5192a64"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足平地行走lowjit15b\\_work\\update_index_kd10.py",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\change_scripts\\update_index_kd10.py",
+    "bytes": 2092,
+    "sha256": "9ff4b9c20f16850ac0938f2717e71e45b54df1e4ccbe88a4c49c7892641809c7"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足平地行走lowjit15b\\_work\\update_manifest.py",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\change_scripts\\update_manifest.py",
+    "bytes": 3119,
+    "sha256": "da126f9546b0780ead18f7c11b8ed0eac43c0017874b782bfb154696acd51a94"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足平地行走lowjit15b\\_work\\update_manifest_kd05.py",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\change_scripts\\update_manifest_kd05.py",
+    "bytes": 1221,
+    "sha256": "0aaf6bb59614f58c0f0a2fcf5d981c94de86c9b9a2f951cbcb7fca363e6f95a1"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足平地行走lowjit15b\\_work\\update_manifest_kd10.py",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\change_scripts\\update_manifest_kd10.py",
+    "bytes": 2303,
+    "sha256": "4d453f4751ae4807dbd3dc5809765c6b848655c6c36e1fdac44b07a8daa0d892"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足平地行走lowjit15b\\_work\\update_readme_kd05.py",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\change_scripts\\update_readme_kd05.py",
+    "bytes": 3133,
+    "sha256": "839d446379c9cd248b4c6c28df38f90757730fb0f09338b14675a955ac70ba0d"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足平地行走lowjit15b\\_work\\update_readme_kd10.py",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\change_scripts\\update_readme_kd10.py",
+    "bytes": 1636,
+    "sha256": "9d3ca8fc9d209c5502df2542b38581a9f8ab1df29a1b722c83165573ba7e3143"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足平地行走lowjit15b\\_work\\update_status_kd05.py",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\change_scripts\\update_status_kd05.py",
+    "bytes": 2127,
+    "sha256": "244b27f17b129de6a923d70649f42b599c30388ac196520dad8c088673ea36df"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足平地行走lowjit15b\\_work\\update_tools_kd10.py",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\change_scripts\\update_tools_kd10.py",
+    "bytes": 692,
+    "sha256": "365596423fe7502e37dbb0d2b6f7ca783fafbdbfb2988a70fd23aff2094a1c16"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足平地行走lowjit15b\\_work\\补丁清单.json",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\change_scripts\\补丁清单.json",
+    "bytes": 3983,
+    "sha256": "35e580b9f9213bb95d781e2f72197236e822b5aff57db0c5748e583c5fb74e5a"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足平地行走lowjit15b\\_work\\tree\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\source_candidates\\work_tree\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+    "bytes": 534954,
+    "sha256": "01ba430c85919dfec64728e45ce0faad13686c5548ac1605d5857d731da39e71"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足平地行走lowjit15b\\_work\\tree\\deploy\\robots\\as2w\\lowjit15b\\lowjit15b_controller.cpp",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\source_candidates\\work_tree\\deploy\\robots\\as2w\\lowjit15b\\lowjit15b_controller.cpp",
+    "bytes": 10671,
+    "sha256": "1d22d2c62cc27c963c77bf71a7008f2b451ad51c24984491ab7258ffa2ea453c"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足平地行走lowjit15b\\_work\\tree\\deploy\\robots\\as2w\\lowjit15b\\lowjit15b_controller.hpp",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\source_candidates\\work_tree\\deploy\\robots\\as2w\\lowjit15b\\lowjit15b_controller.hpp",
+    "bytes": 9368,
+    "sha256": "6da1b5196f8bf4629fe29e6c3d3c1d3b4f975e3db6fee6f7f5cd919ee833b9ba"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足平地行走lowjit15b\\_work\\tree\\models\\lowjit15b\\deploy.yaml",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\source_candidates\\work_tree\\models\\lowjit15b\\deploy.yaml",
+    "bytes": 4826,
+    "sha256": "cbd6d539287f898d877d44c7062ebe47abd1fa07c1d05899c9e113df475806de"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足平地行走lowjit15b\\_work\\tree\\config\\r152_measured.map",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\source_candidates\\work_tree\\config\\r152_measured.map",
+    "bytes": 230,
+    "sha256": "80a4865923bf23c5ae5e9e1587ffe00e7227caf7920efcf55d292df9c8143f78"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足平地行走lowjit15b\\_work\\tree\\tools\\run_lowjit15b_trial.sh",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\source_candidates\\work_tree\\tools\\run_lowjit15b_trial.sh",
+    "bytes": 2944,
+    "sha256": "8d10ab4259aec21bce57b8988fd2f5c9fb189a0452b9d5242fe6a49a33a83895"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足平地行走lowjit15b\\_work\\tree\\tools\\run_lowjit15b_field_session.sh",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\source_candidates\\work_tree\\tools\\run_lowjit15b_field_session.sh",
+    "bytes": 13165,
+    "sha256": "f7d431e1ae921c23ef8b83bd2e5c6e37500e05f364f51c36dec6db20dba4cfdd"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足平地行走lowjit15b\\_work\\patch\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\source_candidates\\patch\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+    "bytes": 534954,
+    "sha256": "01ba430c85919dfec64728e45ce0faad13686c5548ac1605d5857d731da39e71"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足平地行走lowjit15b\\_work\\patch\\deploy\\robots\\as2w\\lowjit15b\\lowjit15b_controller.hpp",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\source_candidates\\patch\\deploy\\robots\\as2w\\lowjit15b\\lowjit15b_controller.hpp",
+    "bytes": 9368,
+    "sha256": "6da1b5196f8bf4629fe29e6c3d3c1d3b4f975e3db6fee6f7f5cd919ee833b9ba"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足平地行走lowjit15b\\_work\\patch\\models\\lowjit15b\\deploy.yaml",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\source_candidates\\patch\\models\\lowjit15b\\deploy.yaml",
+    "bytes": 4826,
+    "sha256": "cbd6d539287f898d877d44c7062ebe47abd1fa07c1d05899c9e113df475806de"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足平地行走lowjit15b\\_work\\patch\\tools\\run_lowjit15b_trial.sh",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\source_candidates\\patch\\tools\\run_lowjit15b_trial.sh",
+    "bytes": 2944,
+    "sha256": "8d10ab4259aec21bce57b8988fd2f5c9fb189a0452b9d5242fe6a49a33a83895"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足平地行走lowjit15b\\_work\\patch\\tools\\run_lowjit15b_field_session.sh",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\source_candidates\\patch\\tools\\run_lowjit15b_field_session.sh",
+    "bytes": 13165,
+    "sha256": "f7d431e1ae921c23ef8b83bd2e5c6e37500e05f364f51c36dec6db20dba4cfdd"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足平地行走lowjit15b\\_pkg\\deploy_lowjit15b_20261203_READY\\tree\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\source_candidates\\original_package\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+    "bytes": 528591,
+    "sha256": "6d81bfc128601d404a4eaed95816e78123c4da1fee2d550f82fc0470ba5d75eb"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足平地行走lowjit15b\\_pkg\\deploy_lowjit15b_20261203_READY\\tree\\deploy\\robots\\as2w\\lowjit15b\\lowjit15b_controller.cpp",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\source_candidates\\original_package\\deploy\\robots\\as2w\\lowjit15b\\lowjit15b_controller.cpp",
+    "bytes": 10671,
+    "sha256": "1d22d2c62cc27c963c77bf71a7008f2b451ad51c24984491ab7258ffa2ea453c"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足平地行走lowjit15b\\_pkg\\deploy_lowjit15b_20261203_READY\\tree\\deploy\\robots\\as2w\\lowjit15b\\lowjit15b_controller.hpp",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\source_candidates\\original_package\\deploy\\robots\\as2w\\lowjit15b\\lowjit15b_controller.hpp",
+    "bytes": 9240,
+    "sha256": "ab7f7078736876624f489b35f211883f023a65adcf456119979595af38998344"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足平地行走lowjit15b\\_pkg\\deploy_lowjit15b_20261203_READY\\tree\\models\\lowjit15b\\deploy.yaml",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\source_candidates\\original_package\\models\\lowjit15b\\deploy.yaml",
+    "bytes": 4657,
+    "sha256": "7c94a9f0ececa14c8a7488183b0c901cb31bb944e6135a1a6c8a29e683b84190"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足平地行走lowjit15b\\_pkg\\deploy_lowjit15b_20261203_READY\\tree\\config\\r152_measured.map",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\source_candidates\\original_package\\config\\r152_measured.map",
+    "bytes": 230,
+    "sha256": "80a4865923bf23c5ae5e9e1587ffe00e7227caf7920efcf55d292df9c8143f78"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署参考\\cpp_deploy-as2w\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\source_candidates\\current_tree\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+    "bytes": 538000,
+    "sha256": "0444d023293b9b1c556778e96572188ad7be66236c953d2e5fb08f90bece4dff"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署参考\\cpp_deploy-as2w\\config\\r152_measured.map",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\source_candidates\\current_tree\\config\\r152_measured.map",
+    "bytes": 230,
+    "sha256": "80a4865923bf23c5ae5e9e1587ffe00e7227caf7920efcf55d292df9c8143f78"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\1.交付方编译测试_20261203\\cpp_deploy-as2w\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\source_candidates\\delivery_role_tree\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+    "bytes": 521688,
+    "sha256": "0614ee336be21a4e144fc49393e3b131c32cd6d4254ecfddd80fcb5e72e94b63"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\1.交付方编译测试_20261203\\cpp_deploy-as2w\\config\\r152_measured.map",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\source_candidates\\delivery_role_tree\\config\\r152_measured.map",
+    "bytes": 230,
+    "sha256": "80a4865923bf23c5ae5e9e1587ffe00e7227caf7920efcf55d292df9c8143f78"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\logs\\1203_lowjit15b_dryrun_20261203-164627\\20261203-164627_laptop_console.log",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\build_records\\1203_lowjit15b_dryrun_20261203-164627\\20261203-164627_laptop_console.log",
+    "bytes": 5036,
+    "sha256": "dd04c40faaa37868f852eadab1ab3ed02f9214bd3b19c2e9b93c9b5017565e7a"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\logs\\1203_lowjit15b_dryrun_20261203-164627\\CPRO_install_canon.log",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\build_records\\1203_lowjit15b_dryrun_20261203-164627\\CPRO_install_canon.log",
+    "bytes": 19970,
+    "sha256": "6f058301c648c32b61c0b3dd2031584df88bb7003013a6fe67d96e1d33a059dc"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\logs\\1203_lowjit15b_dryrun_20261203-164627\\CPRO_patch_build.log",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\build_records\\1203_lowjit15b_dryrun_20261203-164627\\CPRO_patch_build.log",
+    "bytes": 22266,
+    "sha256": "d88f4e2324c08e62251b2e297aeebfd4ba7d9a200bb06b551ede6076ad09ed8a"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\logs\\1203_lowjit15b_dryrun_20261203-164627\\CPRO_replay.log",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\build_records\\1203_lowjit15b_dryrun_20261203-164627\\CPRO_replay.log",
+    "bytes": 756,
+    "sha256": "b000ea741e46b4fdf82a2fe4bdc69a0488319c104a3591e2014c0cf4f7454da7"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\logs\\1203_lowjit15b_dryrun_20261203-164627\\dryrun_console.log",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\build_records\\1203_lowjit15b_dryrun_20261203-164627\\dryrun_console.log",
+    "bytes": 8960,
+    "sha256": "67aad60e289f9623346e9ce5ac9a95749cff61b6a9856767c3649a23495ff802"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\logs\\1203_lowjit15b_kd05_dryrun_20261203-180231\\20261203-180231_laptop_console.log",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\build_records\\1203_lowjit15b_kd05_dryrun_20261203-180231\\20261203-180231_laptop_console.log",
+    "bytes": 5218,
+    "sha256": "7e45d8ef6b439a0e2e4b194a7b69b9dfcf1c14c029939846f145d5e1b81f407c"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\logs\\1203_lowjit15b_kd05_dryrun_20261203-180231\\CPRO_kd05_build.log",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\build_records\\1203_lowjit15b_kd05_dryrun_20261203-180231\\CPRO_kd05_build.log",
+    "bytes": 22784,
+    "sha256": "ea1d34eebfe2f1677324fb14b59809853453e55b376d1e60e48b102e9a72c370"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\logs\\1203_lowjit15b_kd05_dryrun_20261203-180231\\CPRO_kd05_install.log",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\build_records\\1203_lowjit15b_kd05_dryrun_20261203-180231\\CPRO_kd05_install.log",
+    "bytes": 19464,
+    "sha256": "517850bcebc6c58590c3e3e3d23e1120e4e0c0eb940bebbafc2b0ef5629eaf9b"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\logs\\1203_lowjit15b_kd05_dryrun_20261203-180231\\dryrun_kd05_console.log",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\build_records\\1203_lowjit15b_kd05_dryrun_20261203-180231\\dryrun_kd05_console.log",
+    "bytes": 9142,
+    "sha256": "bb0efe70b4cb88b52af04bd0d121711565ea51238bd1762c05d1c94236c608d8"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\logs\\1203_lowjit15b_kd10_dryrun_20261203-182449\\20261203-182449_laptop_console.log",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\build_records\\1203_lowjit15b_kd10_dryrun_20261203-182449\\20261203-182449_laptop_console.log",
+    "bytes": 5932,
+    "sha256": "e08cc7e9623b5c6e55e89782880568d9e163ba7879397c5cd8a1114684706e20"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\logs\\1203_lowjit15b_kd10_dryrun_20261203-182449\\CPRO_kd10_build.log",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\build_records\\1203_lowjit15b_kd10_dryrun_20261203-182449\\CPRO_kd10_build.log",
+    "bytes": 22822,
+    "sha256": "ba58e0b14800ac43f2de2f9d43faab0ae1edc2798c1f732a832ec542eaa5dfac"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\logs\\1203_lowjit15b_kd10_dryrun_20261203-182449\\CPRO_kd10_install.log",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\build_records\\1203_lowjit15b_kd10_dryrun_20261203-182449\\CPRO_kd10_install.log",
+    "bytes": 19502,
+    "sha256": "50aa1e25343dc0caaffb54dd712b9a8b90afaa1532306c299c47a94f6e41c325"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\logs\\1203_lowjit15b_kd10_dryrun_20261203-182449\\dryrun_kd10_console2.log",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\build_records\\1203_lowjit15b_kd10_dryrun_20261203-182449\\dryrun_kd10_console2.log",
+    "bytes": 9856,
+    "sha256": "a868cee9e87968d4dcb51b86314af1030c248978b46a4aa9553427ded98ed111"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\logs\\1203_lowjit15b_vxonly_dryrun_20261203-165622\\20261203-165622_laptop_console.log",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\build_records\\1203_lowjit15b_vxonly_dryrun_20261203-165622\\20261203-165622_laptop_console.log",
+    "bytes": 5874,
+    "sha256": "b33820dd93f8a1c4799c4490f16b9e487502bec599cc495ac459681a5a9c6c69"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\logs\\1203_lowjit15b_vxonly_dryrun_20261203-165622\\CPRO_vxonly_build.log",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\build_records\\1203_lowjit15b_vxonly_dryrun_20261203-165622\\CPRO_vxonly_build.log",
+    "bytes": 21522,
+    "sha256": "28a65330ae506261c73e1d385e7449e1adfe4ec74395efe767116654b5c6b34b"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\logs\\1203_lowjit15b_vxonly_dryrun_20261203-165622\\CPRO_vxonly_install.log",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\build_records\\1203_lowjit15b_vxonly_dryrun_20261203-165622\\CPRO_vxonly_install.log",
+    "bytes": 19414,
+    "sha256": "4f96187ad8cb74d5738ea164ba597f10f0f41281cbb7c7f498d7225cb05a4344"
+  },
+  {
+    "remote": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\04_调试记录\\logs\\1203_lowjit15b_vxonly_dryrun_20261203-165622\\dryrun_vxonly_console.log",
+    "local": "部署测试\\04_调试记录\\logs\\20261207_lowjit15b_supplement\\build_records\\1203_lowjit15b_vxonly_dryrun_20261203-165622\\dryrun_vxonly_console.log",
+    "bytes": 9798,
+    "sha256": "8138589408f08eba21c34a560e68873c6494b8bf3ac5e3c566a86cf7074beb87"
+  }
+]

@@ -1,0 +1,6 @@
+LOWJIT15B_TAPE_PARITY frames=60 skipped=0
+  (tape raw_action16 vs ONNX(clean) = 0.000e+00 -- the tape action was produced from the NOISY obs; informational)
+  obs    max|d| = 1.118e-07  (threshold 1e-5)  worst frame 1
+  action max|d| = 4.172e-07  (threshold 1e-5)  worst frame 19
+  target max|d| = 1.013e-06  (threshold 1e-5, float32 rounding)
+LOWJIT15B_TAPE_PARITY PASS

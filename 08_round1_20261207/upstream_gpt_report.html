@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AS2-W lowjit15b 行走异响：物理根因分析</title>
+<style>
+:root{--ink:#182230;--muted:#667085;--line:#e4e7ec;--bg:#f3f5f8;--blue:#245b9e;--bluebg:#eef5ff;--orange:#a85d08;--orangebg:#fff5e8;--red:#b42318;--redbg:#fff0ee;--green:#087443;--greenbg:#eaf8f0}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.75 "Microsoft YaHei","Noto Sans CJK SC","PingFang SC",Arial,sans-serif}
+.wrap{max-width:1160px;margin:auto;padding:26px 20px 55px}.hero{padding:36px 40px;border-radius:18px;color:#fff;background:linear-gradient(125deg,#10233f,#245b8b);box-shadow:0 8px 26px #172b441c}
+.kicker{font-size:12px;letter-spacing:.13em;color:#b9d6f4;font-weight:700}h1{font-size:31px;line-height:1.3;margin:10px 0 12px}.hero p{color:#e1edf9;margin:0;max-width:900px}.pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}.pill{font-size:12px;border:1px solid #ffffff45;border-radius:99px;padding:4px 10px;color:#eaf4ff}
+.layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:20px;margin-top:22px}nav{position:sticky;top:15px;background:white;border:1px solid var(--line);border-radius:12px;padding:14px;height:max-content}nav b{display:block;margin:0 0 8px}nav a{display:block;padding:5px 7px;border-radius:6px;font-size:13px;color:#475467;text-decoration:none}nav a:hover{background:#eef5ff;color:var(--blue)}main{min-width:0}section{background:white;border:1px solid var(--line);border-radius:14px;padding:25px 28px;margin-bottom:16px;box-shadow:0 3px 12px #10182808}
+h2{font-size:21px;margin:0 0 16px;padding-bottom:10px;border-bottom:1px solid var(--line)}h3{font-size:17px;margin:22px 0 8px}p{margin:8px 0}ul,ol{padding-left:23px}.lead{font-size:17px;font-weight:700}.call{padding:15px 17px;background:var(--orangebg);border-left:4px solid #d28a28;border-radius:8px;margin:14px 0}.call strong{display:block}.note{font-size:12px;color:var(--muted)}.tag{font-size:11px;font-weight:700;border-radius:99px;padding:3px 8px;display:inline-block}.green{color:var(--green);background:var(--greenbg)}.orange{color:var(--orange);background:var(--orangebg)}.blue{color:var(--blue);background:var(--bluebg)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.metric{border:1px solid var(--line);border-radius:10px;padding:13px}.metric strong{display:block}.metric .big{font-size:23px;color:var(--blue);font-weight:750}
+table{border-collapse:collapse;width:100%;font-size:13px;margin:10px 0}th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}th{background:#f8fafc;color:#344054}.table{overflow:auto;border:1px solid var(--line);border-radius:9px;margin:12px 0}.table table{margin:0;min-width:590px}
+.diagram{background:#fafcff;border:1px solid var(--line);border-radius:11px;padding:16px;margin:12px 0}.flow{display:flex;flex-direction:column;align-items:center;gap:6px}.node{width:min(100%,640px);padding:12px 15px;text-align:center;border:1px solid #cbd5e1;border-radius:9px;background:white}.node.b{background:var(--bluebg);border-color:#b8d1f1}.node.o{background:var(--orangebg);border-color:#f0c98e}.node.r{background:var(--redbg);border-color:#f2b6af}.node strong{display:block}.node small{color:var(--muted)}.arrow{color:#7d8998;font-size:19px;line-height:1}
+.eq{background:#f8fafc;border:1px solid var(--line);border-radius:8px;text-align:center;padding:12px;margin:11px 0;font:19px Georgia,serif}
+svg{max-width:100%;height:auto}.chart{border:1px solid var(--line);border-radius:10px;padding:12px;margin:12px 0}.steps{counter-reset:s;list-style:none;padding:0}.steps li{counter-increment:s;position:relative;padding:0 0 16px 42px}.steps li:before{content:counter(s);position:absolute;left:0;top:1px;width:27px;height:27px;display:grid;place-items:center;border-radius:50%;background:#eaf2ff;color:#175cd3;font-weight:700}.steps li:after{content:"";position:absolute;left:13px;top:30px;bottom:0;border-left:1px solid #d0d5dd}.steps li:last-child:after{display:none}
+.footer{text-align:center;color:var(--muted);font-size:12px;padding:15px}a{color:var(--blue)}@media(max-width:850px){.layout{grid-template-columns:1fr}nav{position:static;display:grid;grid-template-columns:1fr 1fr}nav b{grid-column:1/-1}.grid{grid-template-columns:1fr 1fr}}@media(max-width:560px){.wrap{padding:10px}.hero{padding:24px 19px}h1{font-size:24px}section{padding:19px 15px}.grid{grid-template-columns:1fr}}@media print{body{background:#fff}.wrap{max-width:none;padding:0}.hero{border-radius:0;print-color-adjust:exact}.layout{display:block}nav{display:none}section{box-shadow:none;break-inside:avoid}}
+</style>
+</head>
+<body><div class="wrap">
+<header class="hero">
+<div class="kicker">AS2-W · CONTROL SYSTEM REVIEW</div>
+<h1>lowjit15b 行走异响：基于现有日志的物理根因分析</h1>
+<p>从控制环拓扑、kd 对比、RL 目标变化、时间延迟和轮系动力学出发，建立一个最能解释当前现场现象的工作模型，并给出能区分不同根因的最小验证实验。</p>
+<div class="pills"><span class="pill">评审对象：AS2-W lowjit15b</span><span class="pill">日志日期：2026-12-03</span><span class="pill">重点：kd / 轮速伺服 / 高频异响</span><span class="pill">单文件离线 HTML</span></div>
+</header>
+<div class="layout">
+<nav><b>报告目录</b>
+<a href="#c">1. 当前最可能的解释</a><a href="#top">2. 控制链路</a><a href="#kd">3. kd 与力矩证据</a><a href="#rl">4. RL 目标变化</a><a href="#delay">5. 延迟的作用</a><a href="#mech">6. 高频振动来源</a><a href="#runs">7. 两次 kd2 差异</a><a href="#tests">8. 三个最小实验</a><a href="#data">9. 采集数据</a><a href="#end">10. 结论与执行顺序</a>
+</nav>
+<main>
+
+<section id="c">
+<h2>1. 当前最可能的解释</h2>
+<p class="lead">我目前最倾向于：kd=2 时，轮子速度伺服对 RL 输出的轮速目标变化和实际速度误差响应过强；策略目标变化、外环延迟与电机速度伺服共同作用，产生较大的交变力矩，激励电机—减速器—轮胎及安装结构的振动模态，最终表现为啸叫。</p>
+<div class="call"><strong>工作根因模型</strong>策略目标不平滑 → 速度伺服追踪 → 较高速度误差增益产生交变力矩 → 轮系/结构模态被激励 → 高频振动与声音。<p class="note">这不是说“kd 放大机械抖动”已经被证明，而是目前最能同时解释 kd 对比、力矩日志、策略特征和现场现象的工作假设。</p></div>
+<div class="grid">
+<div class="metric"><span class="tag green">较高</span><strong>kd 对力矩响应幅度的影响</strong><div class="big">较强证据</div></div>
+<div class="metric"><span class="tag green">较高</span><strong>策略目标变化是激励源</strong><div class="big">机制支持</div></div>
+<div class="metric"><span class="tag orange">中等</span><strong>具体机械共振模态</strong><div class="big">待测确认</div></div>
+</div>
+<table><thead><tr><th>层次</th><th>当前判断</th><th>把握</th></tr></thead><tbody>
+<tr><td>直接控制原因</td><td>kd=2 时，速度误差对应的交变力矩较大</td><td>较高</td></tr>
+<tr><td>重要激励来源</td><td>RL 轮速目标持续变化、没有轮子输出低通；外环链路有明显延迟</td><td>较高</td></tr>
+<tr><td>最终物理表现</td><td>电机—减速器—轮胎/支架的某个振动模态被激励</td><td>中等</td></tr>
+</tbody></table>
+</section>
+
+<section id="top">
+<h2>2. 控制链路：问题可能发生在外环与电机速度伺服的耦合处</h2>
+<p>lowjit15b 的轮子不是由 RL 直接输出力矩，而是由策略输出轮速目标，再交给电机速度伺服执行。</p>
+<div class="diagram"><div class="flow">
+<div class="node b"><strong>RL Policy · 50 Hz</strong><small>根据本体状态生成 4 个轮子的动作</small></div><div class="arrow">↓</div>
+<div class="node b"><strong>动作解码</strong><small>轮速目标 dq_ref = action × 5 rad/s；当前归档实现没有轮子目标低通</small></div><div class="arrow">↓</div>
+<div class="node b"><strong>LowCmd Publisher · 500 Hz</strong><small>两次策略更新之间重复发送当前目标；不是每 2 ms 重算策略</small></div><div class="arrow">↓</div>
+<div class="node o"><strong>电机本地速度伺服</strong><small>依据目标轮速与实际轮速误差产生控制力矩；内部固件细节待确认</small></div><div class="arrow">↓</div>
+<div class="node r"><strong>电机、减速器、轮毂、轮胎和安装结构</strong><small>惯量、柔性、摩擦、间隙、轮地接触刚度及结构模态</small></div>
+</div></div>
+<div class="grid">
+<div class="metric"><strong>RL 外环</strong><div class="big">50 Hz</div><p class="note">每 20 ms 更新一次策略动作。输入本体状态，输出轮速目标。</p></div>
+<div class="metric"><strong>电机速度伺服</strong><div class="big">UNKNOWN</div><p class="note">驱动器根据目标速度和本地速度反馈控制电机。内部频率、滤波、限幅和实际控制公式仍需驱动器资料确认。</p></div>
+</div>
+<div class="eq">τ ≈ k<sub>d</sub> (dq<sub>ref</sub> − dq)</div>
+<p>这是依据接口字段与常见速度伺服形式建立的简化工作模型，不应当作已读取到电机固件内部的精确公式。实际驱动器还可能包含速度滤波、限幅、积分项、电流环及其他处理。</p>
+<p><strong>重要区别：</strong>50 Hz 策略的采样保持时间属于外环，不能直接作为电机本地速度环反馈延迟。若外环状态—动作链路约有 10 ms 延迟，它会让策略修正滞后，但不代表电机本地速度反馈也延迟 10 ms。</p>
+</section>
+
+<section id="kd">
+<h2>3. 第一个关键证据：kd2 的轮子力矩响应更大</h2>
+<p>将三次有代表性的现场告警放在一起，能看到轮速峰值与力矩峰值并不简单同步。</p>
+<div class="table"><table><thead><tr><th>指标</th><th>kd=2.0 · 16:59</th><th>kd=0.5 · 18:06</th><th>kd=1.0 · 18:30</th></tr></thead><tbody>
+<tr><td>wheel dq</td><td>4.676</td><td>10.836</td><td>4.626</td></tr><tr><td>wheel tau</td><td><strong>13.653</strong></td><td>2.359</td><td>2.922</td></tr><tr><td>wheel pd</td><td><strong>14.017</strong></td><td>2.299</td><td>2.902</td></tr><tr><td>wheel step</td><td>0.946</td><td>1.256</td><td>3.091</td></tr>
+</tbody></table></div>
+<p class="note">来源：16:59、18:06、18:30 三次 publisher.log 中的 FIELD_SAFETY_WARN。以上是各次告警时记录的最大值，不是同一时刻的逐点同步样本；wheel dq 的单位按日志字段解释，具体轴向定义仍应与日志 schema 对齐。</p>
+<p>kd2 与 kd1 的轮速最大值接近，但 wheel tau 相差约 4.7 倍。kd0.5 的 wheel dq 最大值反而更高，wheel tau 却明显更低。这组数据更像是控制力矩响应随 kd 改变，而不是简单的“转速越高越响”。</p>
+<div class="chart">
+<svg viewBox="0 0 720 275" role="img" aria-label="三种kd的wheel tau告警最大值对比">
+<text x="15" y="20" font-size="14" fill="#344054" font-weight="700">FIELD_SAFETY_WARN 中 wheel_tau 最大值（Nm）</text>
+<line x1="70" y1="225" x2="680" y2="225" stroke="#98a2b3"/>
+<g fill="#667085" font-size="11"><text x="30" y="229">0</text><text x="24" y="180">4</text><text x="24" y="130">8</text><text x="17" y="80">12</text><text x="17" y="31">16</text></g>
+<g stroke="#e4e7ec"><line x1="70" y1="175" x2="680" y2="175"/><line x1="70" y1="125" x2="680" y2="125"/><line x1="70" y1="75" x2="680" y2="75"/><line x1="70" y1="25" x2="680" y2="25"/></g>
+<rect x="150" y="54.3" width="100" height="170.7" rx="6" fill="#d97706"/><rect x="340" y="195.5" width="100" height="29.5" rx="6" fill="#3b82f6"/><rect x="530" y="188.5" width="100" height="36.5" rx="6" fill="#16a36a"/>
+<g fill="#344054" font-size="13" text-anchor="middle"><text x="200" y="45" font-weight="700">13.653</text><text x="390" y="187" font-weight="700">2.359</text><text x="580" y="180" font-weight="700">2.922</text><text x="200" y="250">kd=2.0</text><text x="390" y="250">kd=0.5</text><text x="580" y="250">kd=1.0</text></g></svg></div>
+<h3>简化的物理解释</h3>
+<p>假设某一时刻轮速误差为 3 rad/s：</p><div class="eq">kd=0.5：τ≈1.5 Nm　｜　kd=1：τ≈3 Nm　｜　kd=2：τ≈6 Nm</div>
+<p>相同误差下，kd=2 产生的比例力矩是 kd=0.5 的 4 倍。如果速度误差还在正负之间反复变化，输出力矩也会随之反向变化。较大的交变力矩可能激励轮系中的柔性模态。</p>
+<p class="note">这是简化模型示例，不是现场力矩复算。实际电机内部是否严格采用该比例关系，需要驱动器实现或同步电流数据确认。</p>
+</section>
+
+<section id="rl">
+<h2>4. 第二个关键证据：RL 策略不是平滑的轮速目标发生器</h2>
+<p>当前 lowjit15b 的策略与动作解码有几个值得重视的特点：</p>
+<ul><li>策略更新频率约 50 Hz；</li><li>轮子动作直接乘以 5 转换为目标轮速；</li><li>当前归档实现没有轮子目标低通、动作裁剪或 tanh；</li><li><code>last_raw_action</code> 会进入下一拍观测；</li><li>零速度指令下，策略动作仍可能持续修正，并非目标轮速恒为零。</li></ul>
+<p>仓库头文件记录了零命令下约 22–33 次/s 的动作反向变化。这个频率不是 80–200 Hz 机械振动的直接频率，但可以作为较低频的激励来源；目标变化的阶跃边沿也可能激励更高频的机械响应。</p>
+<div class="chart"><svg viewBox="0 0 720 260" role="img" aria-label="RL轮速目标阶梯变化示意">
+<text x="15" y="20" font-size="14" fill="#344054" font-weight="700">示意：50 Hz 策略更新导致的轮速目标阶梯变化（非现场实测）</text>
+<line x1="55" y1="215" x2="690" y2="215" stroke="#98a2b3"/><line x1="55" y1="40" x2="55" y2="215" stroke="#98a2b3"/>
+<g stroke="#eaecf0"><line x1="55" y1="85" x2="690" y2="85"/><line x1="55" y1="130" x2="690" y2="130"/><line x1="55" y1="175" x2="690" y2="175"/></g>
+<path d="M55 112 H120 V88 H185 V122 H250 V157 H315 V181 H380 V150 H445 V111 H510 V91 H575 V128 H640 V165 H690" fill="none" stroke="#2563eb" stroke-width="3" stroke-linejoin="round"/>
+<g fill="#667085" font-size="11"><text x="8" y="90">+</text><text x="8" y="134">0</text><text x="8" y="180">−</text><text x="55" y="238">0</text><text x="245" y="238">60 ms</text><text x="435" y="238">120 ms</text><text x="625" y="238">180 ms</text></g></svg>
+<p class="note">图为解释阶梯目标和反向修正的示意波形，不是现场测得的策略输出。</p></div>
+<p>当目标发生变化时，电机速度伺服会追踪新的目标。如果目标又在下一拍反向，而电机还未完成上一次追踪，速度误差和控制力矩可能反复改变方向。这是 servo hunting（伺服往复追踪）的一个可能形成路径。</p>
+<div class="call"><strong>关键区分：低频激励与高频响应不是同一个频率</strong>22–33 次/s 的动作反向不等于 80–200 Hz 的机械振动。前者可能提供激励，后者可能是电机/结构动态响应。需要用同步的目标、dq、tau、电流、加速度和声音数据建立对应关系。</div>
+</section>
+
+<section id="delay">
+<h2>5. 第三个关键因素：约 10 ms 的外环链路延迟</h2>
+<p>如果策略指令到 LowCmd 实际下发的延迟接近 10 ms，而策略周期为 20 ms，那么延迟约占半个策略周期：</p><div class="eq">10 ms / 20 ms = 50%</div>
+<p>这可能让 RL 外环的修正动作相对当前机器人状态滞后。例如，策略针对之前的倾斜状态输出修正；修正到达时机器人已经继续运动，下一拍策略又根据新状态输出反向修正。这样会增加外环动作往复变化的机会。</p>
+<div class="diagram"><div class="flow">
+<div class="node b"><strong>机身姿态 / 轮速变化</strong></div><div class="arrow">↓</div><div class="node b"><strong>50 Hz RL 观测与推理</strong></div><div class="arrow">↓</div><div class="node o"><strong>状态—动作链路延迟（现场曾观察到接近 10 ms）</strong></div><div class="arrow">↓</div><div class="node o"><strong>电机速度伺服执行新目标</strong></div><div class="arrow">↓</div><div class="node b"><strong>机器人继续运动，下一拍可能出现反向修正</strong></div><div class="arrow">↺</div>
+</div></div>
+<p>若把 10 ms 作为一个纯延迟近似，它在不同频率处引入的相位滞后为：</p>
+<table><thead><tr><th>频率</th><th>10 ms 对应相位滞后</th><th>含义</th></tr></thead><tbody><tr><td>10 Hz</td><td>36°</td><td>已经会影响外环修正相位</td></tr><tr><td>15 Hz</td><td>54°</td><td>可能明显降低相位裕度</td></tr><tr><td>20 Hz</td><td>72°</td><td>对快速闭环修正较不利</td></tr></tbody></table>
+<p><strong>判断：</strong>这 10 ms 更可能加重 RL 外环的滞后和目标往复，而不是直接解释 80–200 Hz 的电机振动。不能把它直接加到电机本地速度环的反馈延迟中。</p>
+</section>
+
+<section id="mech">
+<h2>6. 高频振动可能来自哪里？</h2>
+<p>电机、减速器、轮毂、轮胎和安装结构并非理想刚体。它们具有转子惯量、传动柔性、轮胎弹性、轴承和支架刚度、摩擦与间隙。一个简化的扭转模态可以写成：</p>
+<div class="eq">J θ̈ + c θ̇ + k θ = τ(t)</div>
+<p>其中 J 是等效转动惯量，c 是等效阻尼，k 是等效扭转刚度，τ(t) 是交变力矩。该简化模态的固有频率为：</p><div class="eq">f<sub>n</sub> = (1 / 2π) √(k / J)</div>
+<div class="grid">
+<div class="metric"><strong>扭转振动</strong><p class="note">电机转子、减速器输出端、轮毂与轮胎之间的相对扭转运动。</p></div>
+<div class="metric"><strong>结构振动</strong><p class="note">电机壳体、安装支架、轮叉或底盘局部结构的振动。</p></div>
+<div class="metric"><strong>齿面接触变化</strong><p class="note">若存在传动间隙，反复正反向力矩可能引起齿面接触切换和敲击。</p></div>
+</div>
+<p>目前更倾向于电机—减速器—轮胎/支架的扭转或结构振动，而不是直接认定齿轮间隙碰撞。齿隙可以是放大或产生敲击的机制，但需要加速度、声音和机械检查支持。</p>
+<p class="note">80–200 Hz 是当前 tau_est 的分析频带，不是已测得的啸叫声主频。声音频谱必须用同步麦克风数据确认。</p>
+</section>
+
+<section id="runs">
+<h2>7. 为什么第二次 kd2 比第一次 kd2 更严重？</h2>
+<p>这组差异不一定推翻 kd 假设，反而提示激励大小也很重要。</p>
+<table><thead><tr><th>参数</th><th>16:49 kd2</th><th>16:59 kd2</th></tr></thead><tbody>
+<tr><td>vx 最大值</td><td>1.608</td><td>1.608</td></tr><tr><td>vy 最大值</td><td>0.164</td><td>0.500</td></tr><tr><td>wz 最大值</td><td>0.169</td><td>1.800</td></tr><tr><td>四轮 80–200 Hz RMS 中位数的中位值</td><td>0.0865</td><td>0.136</td></tr><tr><td>轮子相关安全告警</td><td>0</td><td>1</td></tr>
+</tbody></table>
+<p>第二次运行的侧向和转向命令更大，特别是 wz 达到 1.8 rad/s。更大的转向指令会造成轮间速度差和载荷转移；同时，现场部署记录显示 vx 有 S 曲线整形，而 vy、wz 直接输入，轮子策略输出低通关闭。</p>
+<p>因此，第二次运行可能具有更强、更复杂的轮速目标变化与动态载荷。它可以解释为什么同样 kd=2，第二次高频 tau_est RMS 更大，并出现 wheel_tau 约 13.65 的告警。</p>
+<div class="call"><strong>工程判断</strong>kd 决定系统对速度误差的响应强度；运动指令和策略输出决定激励有多大。两者共同决定最终的高频响应。不能把 kd 当成唯一变量，也不能忽略第二次 kd2 的侧向和转向负载差异。</div>
+</section>
+
+<section id="tests">
+<h2>8. 只做三个最小实验</h2>
+<p class="lead">不先改 RL 网络，也不先做大范围参数扫描。先用三个实验把策略激励与电机/机械自身振荡分开。</p>
+<h3>实验一：固定轮速目标，比较 kd</h3><span class="tag green">优先级最高</span>
+<p>绕开 RL 策略，使用测试架上的固定轮速目标，逐步比较 kd=0.5、1.0、2.0。可选取低、中、高几个安全转速点，例如 2、4、6 rad/s；实际速度范围由测试架和电机安全限制决定。</p>
+<table><thead><tr><th>结果</th><th>解释</th></tr></thead><tbody>
+<tr><td>固定目标下 kd2 仍啸叫</td><td>强烈支持电机速度伺服与机械系统自身存在高增益振荡或速度相关共振。</td></tr>
+<tr><td>固定目标下三种 kd 都安静</td><td>RL 目标变化是重要激励源，或振荡需要动态负载/接触条件才能出现。</td></tr>
+<tr><td>只有特定转速下 kd2 啸叫</td><td>提示存在速度相关的机械或电机共振区。</td></tr>
+<tr><td>空载安静、加载后啸叫</td><td>优先检查负载下机械柔性、轮地接触和载荷耦合。</td></tr>
+</tbody></table>
+<p class="note">测试需在可靠固定的测试架上进行，逐步增加速度并设置限流、限速、急停和人员隔离条件。不要在机器人被不可靠支撑或可能失控的情况下直接做空转实验。</p>
+
+<h3>实验二：固定同一段策略输出，比较 kd</h3>
+<p>从 kd2 运行中保存四轮 dq_target 时间序列，回放同一条目标序列，分别比较 kd=0.5、1.0、2.0。尽可能固定机器人、负载、轮胎状态、地面和温度。</p>
+<div class="diagram"><div class="flow">
+<div class="node b"><strong>保存同一组四轮 dq_target 时间序列</strong></div><div class="arrow">↓</div><div class="node b"><strong>固定负载、速度轨迹和环境</strong></div><div class="arrow">↓</div><div class="node"><strong>分别使用 kd=0.5 / 1.0 / 2.0</strong><small>输入完全相同的目标序列</small></div><div class="arrow">↓</div><div class="node o"><strong>对比 dq / tau_est / 电流 / 加速度 / 声音</strong></div>
+</div></div>
+<p>如果相同目标下 kd2 仍然比 kd0.5 产生明显更大的高频力矩和机械振动，就能更有把握地确认 kd 是直接放大因素。若差异很小，而原始 RL 运行差异很大，则目标变化或外环时序更值得优先处理。</p>
+<p class="note">若在真机执行目标回放，必须先经过独立安全审查。优先使用有保护的测试架或仿真/硬件在环环境，不要直接把完整行走轨迹无条件回放到自由行走机器人。</p>
+
+<h3>实验三：kd2 不变，只增加轮速目标低通</h3>
+<p>只有前两个实验支持控制增益与目标激励模型后，再对轮速目标增加低通：</p>
+<table><thead><tr><th>条件</th><th>kd</th><th>轮速目标低通</th></tr></thead><tbody><tr><td>A</td><td>2.0</td><td>OFF</td></tr><tr><td>B</td><td>2.0</td><td>5 ms（候选）</td></tr><tr><td>C</td><td>2.0</td><td>10 ms（候选）</td></tr></tbody></table>
+<p>5 ms 和 10 ms 只是初始对照值，不是推荐最终参数。要一起评估截止频率、相位延迟、轮速跟踪误差、加减速响应和停车表现。</p>
+<table><thead><tr><th>结果</th><th>解释</th></tr></thead><tbody>
+<tr><td>低通后高频 tau、加速度和声音都下降</td><td>支持目标变化是重要激励源。</td></tr>
+<tr><td>低通改善很小，固定目标也能复现</td><td>优先转向驱动器速度环和机械系统。</td></tr>
+<tr><td>低通后声音下降但跟踪/制动变差</td><td>说明滤波改变了控制性能，不能只按声音选择参数。</td></tr>
+</tbody></table>
+</section>
+
+<section id="data">
+<h2>9. 下一轮必须采集的数据与四张核心图</h2>
+<p>下一轮不要只交一个 RMS 数值。应把策略目标、实际速度、力矩、电流、加速度和声音放在同一时间轴上。</p>
+<div class="grid">
+<div class="metric"><strong>图一：目标速度与实际速度</strong><p class="note">看目标变化是否先于实际速度变化，以及是否出现持续追踪振荡。</p></div>
+<div class="metric"><strong>图二：速度误差与估计力矩</strong><p class="note">看力矩是否随速度误差反向变化，以及 kd 是否改变响应幅度。</p></div>
+<div class="metric"><strong>图三：力矩、加速度和声音频谱</strong><p class="note">确认 tau_est 高频变化是否对应真实机械振动和声音。</p></div>
+</div>
+<div class="metric"><strong>图四：不同 kd 的频率响应</strong><p class="note">看 kd 增大是否提高带宽，同时在某一频率附近出现增益峰值或相位裕度下降。</p></div>
+<div class="table"><table><thead><tr><th>数据</th><th>建议采集内容</th><th>用途</th></tr></thead><tbody>
+<tr><td>策略输出</td><td>raw action、dq_target、推理开始/结束时间、obs 时间戳</td><td>识别策略目标变化及其时序</td></tr>
+<tr><td>LowCmd</td><td>每个轮子的 q/dq/kp/kd/tau、发送时间戳</td><td>确认实际下发目标与增益</td></tr>
+<tr><td>LowState</td><td>每个轮子的 q/dq/tau_est、设备 tick、主机接收时间</td><td>分析跟踪误差与状态延迟</td></tr>
+<tr><td>驱动器</td><td>相电流/母线电压/温度/故障状态</td><td>确认实际驱动力矩与供电状态</td></tr>
+<tr><td>机械</td><td>电机壳体、减速器附近和支架的加速度</td><td>定位振动部位与模态</td></tr>
+<tr><td>声音</td><td>靠近轮子布置的同步麦克风音频</td><td>确认实际啸叫频率和声压变化</td></tr>
+<tr><td>环境</td><td>负载、轮胎状态、地面、速度指令、温度</td><td>保证不同 kd 对比条件一致</td></tr>
+</tbody></table></div>
+<p>机械振动和声音采样建议至少 2 kHz，并根据预期最高频率留出足够余量；最好采用更高采样率。所有设备应统一时间基准或记录可对齐的硬件触发信号。仅把 500 Hz 的 LOW_SAMPLE 插值到 1 kHz，不能恢复原本没有采集到的高频信息。</p>
+</section>
+
+<section id="end">
+<h2>10. 最终判断与执行顺序</h2>
+<div class="call"><strong>当前最合理的工作结论</strong>lowjit15b 的轮子速度伺服增益 kd=2 与策略输出动态特性可能不匹配。RL 策略持续做轮速修正，外环链路存在时间滞后；较高 kd 使速度误差产生较大的交变力矩，进而激励轮系的高频振动。kd 降到 0.5 或 1.0 后，交变力矩响应减小，因此异响减轻。</div>
+<p>这条解释能够同时对上：</p>
+<ul><li>kd2 运行中 wheel_tau 和 wheel_pd 告警值明显较高；</li><li>kd0.5 即使轮速峰值更高，力矩估计仍较低；</li><li>策略每 20 ms 更新一次，轮子动作直接解码，当前没有轮速目标低通；</li><li>零速度指令下策略仍会产生动作修正；</li><li>接近 10 ms 的外环延迟可能让修正动作滞后；</li><li>第二次 kd2 的 vy/wz 命令更大，高频 RMS 也更高。</li></ul>
+<p>但最终的机械声音来源仍需通过同步加速度和声音测量定位。现在更适合把它称为“高增益速度伺服与策略目标动态耦合引起的轮系振动”这一工作假设，而不是已经证实的齿轮间隙碰撞。</p>
+<h3>建议执行顺序</h3>
+<ol class="steps"><li><strong>先做固定轮速目标实验。</strong>判断 kd2 是否在脱离 RL 策略后仍能引起振荡。</li><li><strong>再做相同目标回放。</strong>确认 kd 是否直接改变高频力矩和机械振动幅度。</li><li><strong>最后做目标低通对照。</strong>确认策略目标快速变化是否为重要激励源。</li></ol>
+<p><strong>参数决策原则：</strong>暂时不要仅凭“kd0.5 不响”就把它定为正式参数。应同时验证速度跟踪、制动距离、抗扰能力、负载变化、温升和电流。若降低 kd 后异响下降但运动性能不满足要求，应从策略目标整形、驱动器反馈滤波、控制增益和机械模态几个方向联合处理。</p>
+</section>
+
+<section>
+<h2>附：证据边界</h2>
+<ul>
+<li>四次现场运行的增益和安全告警来自仓库中的 session.log / publisher.log。</li>
+<li>80–200 Hz RMS 数字沿用仓库提供的 session_metrics.json；本报告没有把它描述为本次重新解压原始压缩日志后的新计算。</li>
+<li>当前归档 baseline 与现场 publisher 源码哈希不一致，因此控制链路拓扑可作为理解依据，但现场运行的精确实现仍应由本地代理补齐。</li>
+<li>“10 ms 延迟”按此前现场观察作为外环链路线索使用，不将其等同于电机本地速度环反馈延迟。</li>
+<li>电机内部速度伺服公式、采样频率、滤波、限幅及 tau_est 定义，需要驱动器资料或同步电流测量确认。</li>
+</ul>
+<p class="note">报告用途：形成可验证的根因假设和最小实验计划。任何真机实验均需先完成独立安全评估，设置限速、限流、急停、机械固定和人员隔离条件。</p>
+</section>
+<div class="footer">AS2-W lowjit15b 行走异响 · 技术分析报告 · 单文件 HTML，可离线打开与打印</div>
+</main></div></div></body></html>

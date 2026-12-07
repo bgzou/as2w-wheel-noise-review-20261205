@@ -1,0 +1,212 @@
+[
+  {
+    "session": "20261203-164627_lowjit15b-dry-run",
+    "file": "session.log",
+    "source_sha256": "6628851729e5d1f4dd783f45d724288e7c1e1471c28cba8cc59ba12dd86387d2",
+    "local_exists": true,
+    "same": true
+  },
+  {
+    "session": "20261203-164935_lowjit15b-dry-run",
+    "file": "session.log",
+    "source_sha256": "42561558c89a3eb06baa0caf16803cda1680c4d06d34ae1506569417854db381",
+    "local_exists": true,
+    "same": true
+  },
+  {
+    "session": "20261203-164952_lowjit15b",
+    "file": "debug_lowcmd.csv",
+    "source_sha256": "a52d3cfb3e365bee50cd0b97eb08ab62a2ef8a334ce0f2c5a756d1662fb9cdbc",
+    "local_exists": true,
+    "same": true
+  },
+  {
+    "session": "20261203-164952_lowjit15b",
+    "file": "debug_policy.csv",
+    "source_sha256": "67523caab4f75130585008a1a36462be61d0d8ff8021fe25e8307b2df6cb050c",
+    "local_exists": true,
+    "same": true
+  },
+  {
+    "session": "20261203-164952_lowjit15b",
+    "file": "low_capture_fast.log",
+    "source_sha256": "7c74790d0270aba2cd4afc0fb5d5f29b03a4b1d3b94e90df7d44f2c22bde9951",
+    "local_exists": true,
+    "same": true
+  },
+  {
+    "session": "20261203-164952_lowjit15b",
+    "file": "low_protection.log",
+    "source_sha256": "83d99759932469e3a7db744a4123bd59e38e7197a7bcdf1442327f2091d2ad6a",
+    "local_exists": true,
+    "same": true
+  },
+  {
+    "session": "20261203-164952_lowjit15b",
+    "file": "publisher.log",
+    "source_sha256": "4fbb37bf253fb51445aa264adfa3f99a0b800bcfbaeb7a83ed1145738b9824e8",
+    "local_exists": true,
+    "same": true
+  },
+  {
+    "session": "20261203-164952_lowjit15b",
+    "file": "session.log",
+    "source_sha256": "de9be6781cc8b82ed67ce78b32c6f8720d223be587e1f97b34c78c86c177f91c",
+    "local_exists": true,
+    "same": true
+  },
+  {
+    "session": "20261203-165622_lowjit15b-dry-run",
+    "file": "session.log",
+    "source_sha256": "3ea0e10235b4b1bae9d4947535578eb6cf1e0946fff89c263c60e4e63369a376",
+    "local_exists": true,
+    "same": true
+  },
+  {
+    "session": "20261203-165949_lowjit15b",
+    "file": "debug_lowcmd.csv",
+    "source_sha256": "7664eee6268146aeb74c339bcdc7d9905fd3694a84197daea0832fe3932d921a",
+    "local_exists": true,
+    "same": true
+  },
+  {
+    "session": "20261203-165949_lowjit15b",
+    "file": "debug_policy.csv",
+    "source_sha256": "3a7cdfdcd73cf6819c9a10c6876078b3ce6401281eeb2e5dbc2407e1ac17714c",
+    "local_exists": true,
+    "same": true
+  },
+  {
+    "session": "20261203-165949_lowjit15b",
+    "file": "low_capture_fast.log",
+    "source_sha256": "d4b6f47fcca230e9d96b2c4c5cf7daab4d0c65705d08eab93d53ada3d2d9ff25",
+    "local_exists": true,
+    "same": true
+  },
+  {
+    "session": "20261203-165949_lowjit15b",
+    "file": "low_protection.log",
+    "source_sha256": "d806e88d638f744df4666adf5197e63a350b19727fed73d76661b172688af2ff",
+    "local_exists": true,
+    "same": true
+  },
+  {
+    "session": "20261203-165949_lowjit15b",
+    "file": "publisher.log",
+    "source_sha256": "91d7dfd77e2c35a54b2322126a76b78d274b9d72e1ad825a04cb4f54196918b2",
+    "local_exists": true,
+    "same": true
+  },
+  {
+    "session": "20261203-165949_lowjit15b",
+    "file": "session.log",
+    "source_sha256": "a79087a924d0a411f3aff6e71c0f3cf88eda0af3e874a76ef3ab49e677dda60c",
+    "local_exists": true,
+    "same": true
+  },
+  {
+    "session": "20261203-180231_lowjit15b-dry-run",
+    "file": "session.log",
+    "source_sha256": "43563a5c264ffa11fc6167f9d24f3dec263bfb0cd5605a08aff8c5e6a05deafc",
+    "local_exists": true,
+    "same": true
+  },
+  {
+    "session": "20261203-180622_lowjit15b",
+    "file": "debug_lowcmd.csv",
+    "source_sha256": "35be59fcbf9d3cefac8e741e00f2d627ce0818b0d5aaf7f6b752dfce5e843ed7",
+    "local_exists": true,
+    "same": true
+  },
+  {
+    "session": "20261203-180622_lowjit15b",
+    "file": "debug_policy.csv",
+    "source_sha256": "f354d199f84a5aec1a01f78e36e9cdf2b44b2f6c066e0436311b3ec08af563bf",
+    "local_exists": true,
+    "same": true
+  },
+  {
+    "session": "20261203-180622_lowjit15b",
+    "file": "low_capture_fast.log",
+    "source_sha256": "45e3601870f7e3ed2ddcee3c7576679c2fe2e87f49cf6ec8d75b2abc30b84814",
+    "local_exists": true,
+    "same": true
+  },
+  {
+    "session": "20261203-180622_lowjit15b",
+    "file": "low_protection.log",
+    "source_sha256": "65172471aa1abe77d22d4f9fefede06e72e448c715acae9095173d6dd3ad7684",
+    "local_exists": true,
+    "same": true
+  },
+  {
+    "session": "20261203-180622_lowjit15b",
+    "file": "publisher.log",
+    "source_sha256": "25aa82953d370cad23ad9bdac9ea2d260061ce7157a2ea75a5b4f2422faee20a",
+    "local_exists": true,
+    "same": true
+  },
+  {
+    "session": "20261203-180622_lowjit15b",
+    "file": "session.log",
+    "source_sha256": "b43ce0186462e468b548fdbd47599d3c51f42d3ffcd16db19fcb2a98f3c07110",
+    "local_exists": true,
+    "same": true
+  },
+  {
+    "session": "20261203-182421_lowjit15b-dry-run",
+    "file": "session.log",
+    "source_sha256": "e6723bf92e189b71763bf65a0daec2e74a869a7dde42305f68c6e5cfe6955045",
+    "local_exists": true,
+    "same": true
+  },
+  {
+    "session": "20261203-182449_lowjit15b-dry-run",
+    "file": "session.log",
+    "source_sha256": "1447ae4531a933668dc10feaa2b86753848002b0ce967e288ea376c282104a16",
+    "local_exists": true,
+    "same": true
+  },
+  {
+    "session": "20261203-183041_lowjit15b",
+    "file": "debug_lowcmd.csv",
+    "source_sha256": "c575453fd05dd6a9a3d96802af611d755fb4c76dbb1cdc450afd263b92f59014",
+    "local_exists": true,
+    "same": true
+  },
+  {
+    "session": "20261203-183041_lowjit15b",
+    "file": "debug_policy.csv",
+    "source_sha256": "1a97b260d2126ae9ed6b25f2ada7327cf58fdb25142ebf3ee238eacf37b1ed59",
+    "local_exists": true,
+    "same": true
+  },
+  {
+    "session": "20261203-183041_lowjit15b",
+    "file": "low_capture_fast.log",
+    "source_sha256": "a37675a8dc225a37ceeb5dca5d12d6e38f0ab2371d831682a7b33920010a250a",
+    "local_exists": true,
+    "same": true
+  },
+  {
+    "session": "20261203-183041_lowjit15b",
+    "file": "low_protection.log",
+    "source_sha256": "7ce3db7c176636d6fec3cbc9b564fec333cac31d74bac5fc5045c6a3064c277f",
+    "local_exists": true,
+    "same": true
+  },
+  {
+    "session": "20261203-183041_lowjit15b",
+    "file": "publisher.log",
+    "source_sha256": "233b9aeb7f60e73af8ec197bd8e6cd793b91d68b831368b1168b45eb211f6f6c",
+    "local_exists": true,
+    "same": true
+  },
+  {
+    "session": "20261203-183041_lowjit15b",
+    "file": "session.log",
+    "source_sha256": "286c1ff95ee29a9aca42f6e5bd97400de9865b1593b644c1f04abd800dea6ae4",
+    "local_exists": true,
+    "same": true
+  }
+]

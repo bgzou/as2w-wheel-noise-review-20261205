@@ -1,0 +1,18 @@
+[field-session] mode=lowjit15b monitor=20s dry_run=1 dir=/root/field_sessions/20261203-164627_lowjit15b-dry-run limits=<yaml>
+[field-session] step1 binary: build-lowjit15b/deploy/robots/as2w/lowjit15b/as2w_lowjit15b_publish
+5623ce1701db66baa706facad58f7642ee063d7b519fabf1895bda60e5c67fa0  deploy/robots/as2w/common/as2w_publish.cpp
+bf29c6fb0ae796bad720bb7ba7cf0c3ba07f8ae9630bfc1cd1015d966564f6b4  tools/run_lowjit15b_trial.sh
+a0003749f286753a57e9050b60045819123cc9dca25ae933c3d6c73e3ae73d72  tools/run_lowjit15b_field_session.sh
+80a4865923bf23c5ae5e9e1587ffe00e7227caf7920efcf55d292df9c8143f78  config/r152_measured.map
+c1977317b9d1f92abcd49e0137af1d51d88abeb7b422ad1faf8751518bb20bbe  models/factorystand/stand_trajectory_official.csv
+7c94a9f0ececa14c8a7488183b0c901cb31bb944e6135a1a6c8a29e683b84190  models/lowjit15b/deploy.yaml
+7686c4121c058ceb2ed8299917d360c65322d70c960a73f5bb513f6da4a4c6c1  models/lowjit15b/policy.onnx
+615f83b9527601e403a588c91167f715ce52995142355679c945d601692d6f4a  build-lowjit15b/deploy/robots/as2w/lowjit15b/as2w_lowjit15b_publish
+[field-session] step1 audit: AUDIT PASS: synthetic HG frames and wake timing; command slew and field safety guards; offline fault injection (warn/hard/motorstate/remote-timeout/slew); firmware acceptance unknown
+HIP FRAME: map hip sign=1 stored_pose_constants=negated
+FACTORY-STAND AUDIT PASS: rise 200/4, factory pose, wheel kd=.5, end kp/kd 200/4 (held, no 55/2 blend; B direct takeover), DDS target frame-invariant
+AS2W_LOWJIT15B AUDIT PASS: obs 57 | act 16 | legs 55/2 at 0.125/0.25 + wheels 0/2 at 5.0 | envelope 1.5/0.5/1.8 | jerk-limited shaper A=1.2 J=3.0 decel 1.81 | model_version as2w-f35s44-lowjit-scurve-20261203
+[field-session] step2 probe: low packets=1035 tick=950607 mode_pr=0 mode_machine=2 imu_wxyz=0.991496,-0.00405309,0.000210029,0.13007, gyro=0.00532632,0.00213053,0.00213053, m0=-0.574925,0.00920388 m1=1.04509,-0.00306796 m2=-2.75783,0.00409062 m3=0.579252,-0.0122718 m4=1.04727,0.00306796 m5=-2.75423,0 m6=-0.572325,0.0184078 m7=1.04773,0.00920388 m8=-2.7573,0 m9=0.584716,0 m10=1.03512,0 m11=-2.75755,0.00204531 m12=539.256,0.0122718 m13=472.994,0 m14=485.067,0 m15=509.986,0 m16=0,0 m17=0,0 m18=0,0 m19=0,0 m20=0,0 m21=0,0 m22=0,0 m23=0,0 m24=0,0 m25=0,0 m26=0,0 m27=0,0 m28=0,0 m29=0,0 m30=0,0 m31=0,0 m32=0,0 m33=0,0 m34=0,0
+[field-session] step3 motion-mode: MotionSwitcher CheckMode rc=0 form=1 name=ai
+[field-session] dry-run: factory mode (ai); would stand-down-if-standing + ReleaseMode here
+FIELD_RC=0

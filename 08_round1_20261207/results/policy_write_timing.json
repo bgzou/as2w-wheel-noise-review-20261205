@@ -1,0 +1,61 @@
+{
+  "method": "DEBUG_POLICY最后64字段applied(q,dq,kp,kd)x16，取q/dq，与同序LowCmd全部16轴q/dq匹配，绝对容差1e-6；搜policy记录前5ms至后20ms。",
+  "limitations": [
+    "记录时间位置须以实际运行版本源码确认；不是传感器采样至电机执行的总时延。",
+    "允许负差以揭示线程日志时间先后，不将负差解释成物理负延迟。",
+    "已排除连续重复目标，但非唯一轨迹标识；不得拿互相关/响应峰时差充当纯传输时延。"
+  ],
+  "sessions": [
+    {
+      "session": "20261203-164952_lowjit15b",
+      "walk_policy_records": 3000,
+      "unchanged_targets_skipped": 0,
+      "matched_new_targets": 3000,
+      "first_matching_lowcmd_record_minus_policy_record_ms": {
+        "min": 0.209531,
+        "p50": 1.308828,
+        "p95": 2.284804199999999,
+        "p99": 3.248147699999996,
+        "max": 5.317813
+      },
+      "logged_sensor_age_ms": {
+        "p50": 0.640781509,
+        "p95": 1.3597113994999999
+      }
+    },
+    {
+      "session": "20261203-180622_lowjit15b",
+      "walk_policy_records": 3000,
+      "unchanged_targets_skipped": 0,
+      "matched_new_targets": 3000,
+      "first_matching_lowcmd_record_minus_policy_record_ms": {
+        "min": 0.298594,
+        "p50": 1.6338279999999998,
+        "p95": 2.3800549499999986,
+        "p99": 2.758879689999997,
+        "max": 4.939531
+      },
+      "logged_sensor_age_ms": {
+        "p50": 0.49000000549999995,
+        "p95": 0.9963593156999992
+      }
+    },
+    {
+      "session": "20261203-183041_lowjit15b",
+      "walk_policy_records": 3000,
+      "unchanged_targets_skipped": 0,
+      "matched_new_targets": 3000,
+      "first_matching_lowcmd_record_minus_policy_record_ms": {
+        "min": 0.349219,
+        "p50": 1.457031,
+        "p95": 2.3122270499999997,
+        "p99": 2.478795319999999,
+        "max": 5.14
+      },
+      "logged_sensor_age_ms": {
+        "p50": 0.528906501,
+        "p95": 1.0177653414999994
+      }
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+[
+  {
+    "path": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\1.交付方编译测试_20261203\\cpp_deploy-as2w\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+    "sha256": "0614ee336be21a4e144fc49393e3b131c32cd6d4254ecfddd80fcb5e72e94b63"
+  },
+  {
+    "path": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署参考\\cpp_deploy-as2w\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+    "sha256": "0444d023293b9b1c556778e96572188ad7be66236c953d2e5fb08f90bece4dff"
+  },
+  {
+    "path": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1205_起身双足行走合一_补偿_v2\\源码工程\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+    "sha256": "8e2c019d145a0b03be9bc501f7a9f95463a7b0182dd4fe5cd73c57aca14ff815"
+  },
+  {
+    "path": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足平地行走lowjit15b\\_pkg\\deploy_lowjit15b_20261203_READY\\tree\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+    "sha256": "6d81bfc128601d404a4eaed95816e78123c4da1fee2d550f82fc0470ba5d75eb"
+  },
+  {
+    "path": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足上楼梯\\_work\\candidate_d1\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+    "sha256": "b8460a7ea53b617fb6bc2c44276d1ee798dc66c64ab23275a5c6a2c2a99fdccb"
+  },
+  {
+    "path": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足平地行走lowjit15b\\_work\\tree\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+    "sha256": "01ba430c85919dfec64728e45ce0faad13686c5548ac1605d5857d731da39e71"
+  },
+  {
+    "path": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足平地行走lowjit15b\\_work\\patch\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+    "sha256": "01ba430c85919dfec64728e45ce0faad13686c5548ac1605d5857d731da39e71"
+  },
+  {
+    "path": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1205_起身双足行走合一\\_work\\base1203\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+    "sha256": "675ec0a4946b92d239b5694442d959ee242a4474595bf9bc75d7c0d9a1c1f4c4"
+  },
+  {
+    "path": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1205_起身双足行走合一\\_inspect\\pkg\\deploy_risev914000_20261205_DRY_RUN_ONLY\\tree\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+    "sha256": "c062f214c12e3c92b0e7f9b90a012da83724a780548bf1bc18b0680d0c75f57e"
+  },
+  {
+    "path": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1205_起身双足行走合一_补偿\\源码工程\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+    "sha256": "22a75d854bd87ddaef297a5e083465fc386f579e5d053bed77e1fc6105059247"
+  },
+  {
+    "path": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1205_起身双足行走合一\\源码工程\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+    "sha256": "139fc1ccdccd95ab3812657983c94094e6ec5c9cf923e93732821e23c552c243"
+  },
+  {
+    "path": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1205_起身双足行走合一_补偿_v2\\_pkg\\deploy_risev9017000directleg_20261205_DRY_RUN_ONLY\\tree\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+    "sha256": "323a6f710215267247a73b60ed30c90461ca7d9f87ed57ddd81d6ccbd903d47b"
+  },
+  {
+    "path": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足上楼梯\\_pkg\\deploy_unified15_20261203_DRY_RUN_ONLY\\tree\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+    "sha256": "c8ec2bc5f85067fbc7c4b70f282fc6ad3d8dc206d11849a43fa2d4a4727b70d8"
+  },
+  {
+    "path": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足踏步稳定行走\\_work\\tree\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+    "sha256": "d554a4eee7f2f26687e4c4319fa632cf5c2c640c521da1a53b74ffd70733f785"
+  },
+  {
+    "path": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1205_起身双足行走合一_补偿\\_pkg\\AS2W-V9-14000-glide-closed-loop-20261205\\tree\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+    "sha256": "547c07148d20f538ca764f77276e5136c37fed484ddb7b15bbdb3147824ca129"
+  },
+  {
+    "path": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足踏步稳定行走\\_work\\patch\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+    "sha256": "efff81a52b13479d26c2e8ac424f6d2c61f286e9e6d3e462239a114d599baab8"
+  },
+  {
+    "path": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足踏步稳定行走\\_pkg\\deploy_lowjit15_20261203_READY\\tree\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+    "sha256": "458517319fade837137734a4b336c7257dea5d51c8554742e177617f8a6938e1"
+  },
+  {
+    "path": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足平地行走lowjit15b\\deploy_lowjit15b_20261203_READY.tar.gz!deploy_lowjit15b_20261203_READY/tree/deploy/robots/as2w/common/as2w_publish.cpp",
+    "sha256": "6d81bfc128601d404a4eaed95816e78123c4da1fee2d550f82fc0470ba5d75eb"
+  },
+  {
+    "path": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署测试\\01_现场部署包\\cpp_deploy-as2w.tar.gz!deploy/robots/as2w/common/as2w_publish.cpp",
+    "sha256": "35796b73f6280074b1a1443a0db867a49556c9d744fc918e9a832bbcc5f0750f"
+  }
+]

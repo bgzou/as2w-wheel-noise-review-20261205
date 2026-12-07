@@ -1,0 +1,371 @@
+{
+  "sources": [
+    {
+      "path": "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署测试\\08_策略归档\\1127_踏步行走_起身行走_落地_四合一状态控制_归档\\01_源码\\关键文件\\as2w_publish.cpp",
+      "sha256": "e377f4e2c8d0ad08120a7da2f792695066750d58487f856ffc345339c6514489",
+      "match": false
+    },
+    {
+      "path": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1205_起身双足行走合一_补偿_v2\\源码工程\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+      "sha256": "8e2c019d145a0b03be9bc501f7a9f95463a7b0182dd4fe5cd73c57aca14ff815",
+      "match": false
+    },
+    {
+      "path": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\1.交付方编译测试_20261203\\cpp_deploy-as2w\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+      "sha256": "0614ee336be21a4e144fc49393e3b131c32cd6d4254ecfddd80fcb5e72e94b63",
+      "match": false
+    },
+    {
+      "path": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1205_起身双足行走合一_补偿\\源码工程\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+      "sha256": "22a75d854bd87ddaef297a5e083465fc386f579e5d053bed77e1fc6105059247",
+      "match": false
+    },
+    {
+      "path": "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署测试\\08_策略归档\\1128_踏步行走_起身行走_落地19a.7_四合一状态控制_归档\\01_源码\\关键文件\\as2w_publish.cpp",
+      "sha256": "e377f4e2c8d0ad08120a7da2f792695066750d58487f856ffc345339c6514489",
+      "match": false
+    },
+    {
+      "path": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1205_起身双足行走合一_补偿_v2\\_pkg\\deploy_risev9017000directleg_20261205_DRY_RUN_ONLY\\tree\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+      "sha256": "323a6f710215267247a73b60ed30c90461ca7d9f87ed57ddd81d6ccbd903d47b",
+      "match": false
+    },
+    {
+      "path": "<SHARE_ROOT>\\AS2-W_CPRO\\部署测试\\04_调试记录\\logs\\20261120_e_to_d_merge\\backup_d_overwritten\\部署参考\\cpp_deploy-as2w\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+      "sha256": "74b9f1f4676f760c6faba8e355909c57dac6180847331ccaeb5b191a00d1eeac",
+      "match": false
+    },
+    {
+      "path": "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\AS2W_A400_DEPLOY_20261123\\deployment\\source\\as2w_publish.cpp",
+      "sha256": "8ee989c0a7b506b0880093c555fdfc4e4b4040f14a6e29f6c8089d7f4eef83de",
+      "match": false
+    },
+    {
+      "path": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足平地行走lowjit15b\\_work\\tree\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+      "sha256": "01ba430c85919dfec64728e45ce0faad13686c5548ac1605d5857d731da39e71",
+      "match": false
+    },
+    {
+      "path": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足平地行走lowjit15b\\_work\\patch\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+      "sha256": "01ba430c85919dfec64728e45ce0faad13686c5548ac1605d5857d731da39e71",
+      "match": false
+    },
+    {
+      "path": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1205_起身双足行走合一_补偿\\_pkg\\AS2W-V9-14000-glide-closed-loop-20261205\\tree\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+      "sha256": "547c07148d20f538ca764f77276e5136c37fed484ddb7b15bbdb3147824ca129",
+      "match": false
+    },
+    {
+      "path": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足上楼梯\\_work\\candidate_d1\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+      "sha256": "b8460a7ea53b617fb6bc2c44276d1ee798dc66c64ab23275a5c6a2c2a99fdccb",
+      "match": false
+    },
+    {
+      "path": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足平地行走lowjit15b\\_pkg\\deploy_lowjit15b_20261203_READY\\tree\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+      "sha256": "6d81bfc128601d404a4eaed95816e78123c4da1fee2d550f82fc0470ba5d75eb",
+      "match": false
+    },
+    {
+      "path": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1205_起身双足行走合一\\源码工程\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+      "sha256": "139fc1ccdccd95ab3812657983c94094e6ec5c9cf923e93732821e23c552c243",
+      "match": false
+    },
+    {
+      "path": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足上楼梯\\_pkg\\deploy_unified15_20261203_DRY_RUN_ONLY\\tree\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+      "sha256": "c8ec2bc5f85067fbc7c4b70f282fc6ad3d8dc206d11849a43fa2d4a4727b70d8",
+      "match": false
+    },
+    {
+      "path": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署参考\\cpp_deploy-as2w\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+      "sha256": "0444d023293b9b1c556778e96572188ad7be66236c953d2e5fb08f90bece4dff",
+      "match": false
+    },
+    {
+      "path": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1205_起身双足行走合一\\_work\\base1203\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+      "sha256": "675ec0a4946b92d239b5694442d959ee242a4474595bf9bc75d7c0d9a1c1f4c4",
+      "match": false
+    },
+    {
+      "path": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1205_起身双足行走合一\\_inspect\\pkg\\deploy_risev914000_20261205_DRY_RUN_ONLY\\tree\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+      "sha256": "c062f214c12e3c92b0e7f9b90a012da83724a780548bf1bc18b0680d0c75f57e",
+      "match": false
+    },
+    {
+      "path": "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署测试\\04_调试记录\\logs\\20261120_e_to_d_merge\\backup_d_overwritten\\部署参考\\cpp_deploy-as2w\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+      "sha256": "74b9f1f4676f760c6faba8e355909c57dac6180847331ccaeb5b191a00d1eeac",
+      "match": false
+    },
+    {
+      "path": "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署测试\\04_调试记录\\logs\\20261201_stairs52\\sync_stage4\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+      "sha256": "754b61baa65e36a858941f6fdb710cba610b6048c82c8f570ae65416fb32ee53",
+      "match": false
+    },
+    {
+      "path": "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署测试\\04_调试记录\\logs\\20261201_stairs52\\sync_stage3\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+      "sha256": "a107c5d3a5488cc84f76dcaf9e31cab85a823e18007b7a28997435eda3941940",
+      "match": false
+    },
+    {
+      "path": "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署测试\\04_调试记录\\logs\\20261201_stairs52\\sync_stage2\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+      "sha256": "d48d7def5cb2ffda8af468f4a827c2f30bc0d56ea0e0e93e5cfd8b9f12054b7d",
+      "match": false
+    },
+    {
+      "path": "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署测试\\04_调试记录\\logs\\20261201_stairs52\\sync_stage\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+      "sha256": "2ac2274d305fc922b60f37325d3ba0fc1566f9d3e791f20533cc7b9a03954fa4",
+      "match": false
+    },
+    {
+      "path": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足踏步稳定行走\\_work\\tree\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+      "sha256": "d554a4eee7f2f26687e4c4319fa632cf5c2c640c521da1a53b74ffd70733f785",
+      "match": false
+    },
+    {
+      "path": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足踏步稳定行走\\_work\\patch\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+      "sha256": "efff81a52b13479d26c2e8ac424f6d2c61f286e9e6d3e462239a114d599baab8",
+      "match": false
+    },
+    {
+      "path": "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\1204_落地19a10_直切FixedStand_拉长起身后站立时长\\源码\\关键文件\\as2w_publish.cpp",
+      "sha256": "f7e159f3dbe22de4637158316aeef02ae2309e166db097f82de6b7728dcf93eb",
+      "match": false
+    },
+    {
+      "path": "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\cpp_deploy-as2w\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+      "sha256": "ec32b9c0a8252262a5bb0ea91a0e1880cbb66626b26f165f669040cb2dc92ab8",
+      "match": false
+    },
+    {
+      "path": "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\1203_落地19a10_直切FixedStand\\源码\\关键文件\\as2w_publish.cpp",
+      "sha256": "675ec0a4946b92d239b5694442d959ee242a4474595bf9bc75d7c0d9a1c1f4c4",
+      "match": false
+    },
+    {
+      "path": "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足踏步稳定行走\\_pkg\\deploy_lowjit15_20261203_READY\\tree\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+      "sha256": "458517319fade837137734a4b336c7257dea5d51c8554742e177617f8a6938e1",
+      "match": false
+    },
+    {
+      "path": "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\AS2W_C1_s42_200_DEPLOY_20261123\\deployment\\source\\as2w_publish.cpp",
+      "sha256": "8ee989c0a7b506b0880093c555fdfc4e4b4040f14a6e29f6c8089d7f4eef83de",
+      "match": false
+    },
+    {
+      "path": "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\AS2W_A400_DEPLOY_20261123\\deployment\\source\\as2w_publish.cpp",
+      "sha256": "8ee989c0a7b506b0880093c555fdfc4e4b4040f14a6e29f6c8089d7f4eef83de",
+      "match": false
+    },
+    {
+      "path": "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\cpp_deploy-as2w\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+      "sha256": "427471760435a25e835b56f1720ede1926dd3214e7d7ac6cdbfa640daf6a11f0",
+      "match": false
+    },
+    {
+      "path": "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\_work\\1204_autoglide5\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+      "sha256": "f7e159f3dbe22de4637158316aeef02ae2309e166db097f82de6b7728dcf93eb",
+      "match": false
+    },
+    {
+      "path": "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\_work\\1203_land_fixstand\\src1128\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+      "sha256": "3129d39a1fe4829599f1ea38be39862009beffb5b2083faee004d8ca50a60402",
+      "match": false
+    },
+    {
+      "path": "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\_work\\1203_land_fixstand\\src1127\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+      "sha256": "e377f4e2c8d0ad08120a7da2f792695066750d58487f856ffc345339c6514489",
+      "match": false
+    },
+    {
+      "path": "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\_work\\1203_land_fixstand\\src\\deploy\\robots\\as2w\\common\\as2w_publish.cpp",
+      "sha256": "675ec0a4946b92d239b5694442d959ee242a4474595bf9bc75d7c0d9a1c1f4c4",
+      "match": false
+    },
+    {
+      "path": "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\AS2W_C1_s42_200_DEPLOY_20261123\\deployment\\source\\as2w_publish.cpp",
+      "sha256": "8ee989c0a7b506b0880093c555fdfc4e4b4040f14a6e29f6c8089d7f4eef83de",
+      "match": false
+    }
+  ],
+  "media_paths": [
+    "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足起身\\AS2W_GETUP_HYBRID_v1.5_DEPLOY_20261203\\simulation\\videos\\v14\\getup_v14_upside_down.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足起身\\AS2W_GETUP_HYBRID_v1.5_DEPLOY_20261203\\simulation\\videos\\v14\\getup_v14_arbitrary.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\交付包\\1203_四足起身\\AS2W_GETUP_HYBRID_v1.5_DEPLOY_20261203\\simulation\\videos\\getup_officialpd3.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署测试\\04_调试记录\\videos\\r1199_forward202_push_first_touch.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署测试\\04_调试记录\\videos\\r1199_forward202_no_push_first_touch.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\Rob2Nav-r214-source\\deliveries\\as2w-deploy\\omni-blind-stairs-r214\\videos\\simulation-onnx.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\Rob2Nav-r152-source\\deliveries\\as2w-deploy\\omni-blind-stairs-r152\\videos\\flat-commands.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\Rob2Nav-deploy-as2w\\evidence\\videos\\armD1k_demo.mp4\\clip05.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\Rob2Nav-deploy-as2w\\evidence\\videos\\armD1k_demo.mp4\\clip04.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\Rob2Nav-deploy-as2w\\evidence\\videos\\armD1k_demo.mp4\\clip03.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\Rob2Nav-deploy-as2w\\evidence\\videos\\armD1k_demo.mp4\\clip02.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\Rob2Nav-deploy-as2w\\evidence\\videos\\armD1k_demo.mp4\\clip01.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\Rob2Nav-deploy-as2w\\evidence\\videos\\armD1k_demo.mp4\\clip00.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\Rob2Nav-deploy-as2w\\evidence\\videos\\armD1k_demo.mp4\\as2w_rolling_best_demo.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\Rob2Nav-as2w-backup\\training\\as2w-backup\\as2w-r284-release\\deliveries\\as2w-deploy\\omni-blind-stairs-r270-preview\\videos\\r270-122880-stairs.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\Rob2Nav-as2w-backup\\training\\as2w-backup\\as2w-r284-release\\deliveries\\as2w-deploy\\omni-blind-stairs-r270-preview\\videos\\r270-122880-flat.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署参考\\unitree_sdk2\\example\\r1\\audio\\test.wav",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\Rob2Nav-as2w-backup\\training\\as2w-backup\\as2w-r284-release\\deliveries\\as2w-deploy\\omni-blind-stairs-r214\\videos\\simulation-onnx.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\Rob2Nav-as2w-backup\\training\\as2w-backup\\as2w-r284-release\\deliveries\\as2w-deploy\\omni-blind-stairs-r152\\videos\\simulation.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\Rob2Nav-as2w-backup\\training\\as2w-backup\\as2w-r284-release\\deliveries\\as2w-deploy\\omni-blind-stairs-r152\\videos\\simulation-onnx.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署参考\\unitree_sdk2\\example\\g1\\audio\\test.wav",
+    "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署参考\\unitree_sdk2\\example\\as2\\audio\\test.wav",
+    "<SHARE_ROOT>\\AS2-W_CPRO_V3_Simple\\部署参考\\unitree_sdk2\\example\\a2\\audio\\test.wav",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\Rob2Nav-as2w-backup\\training\\as2w-backup\\as2w-r284-release\\deliveries\\as2w-deploy\\omni-blind-stairs\\videos\\stairs-08cm.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\Rob2Nav-as2w-backup\\training\\as2w-backup\\as2w-r284-release\\deliveries\\as2w-deploy\\omni-blind-stairs\\videos\\stairs-06cm.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\Rob2Nav-as2w-backup\\training\\as2w-backup\\as2w-r284-release\\deliveries\\as2w-deploy\\omni-blind-stairs\\videos\\flat-commands.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\Rob2Nav-as2w-backup\\training\\as2w-backup\\as2w-r284-release\\deliveries\\as2w-deploy\\flat-r284-500-preview\\videos\\r284-500-onnx-flat.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\unitree_sdk2\\example\\r1\\audio\\test.wav",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\AS2W-V6.3-from0-model2000-handoff-v3.2-physx-arm64_20261120\\simulation\\evidence\\mujoco\\nominal_comparison_1x.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\unitree_sdk2\\example\\g1\\audio\\test.wav",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\unitree_sdk2\\example\\as2\\audio\\test.wav",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\unitree_sdk2\\example\\a2\\audio\\test.wav",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署测试\\04_调试记录\\videos\\r1199_forward202_push_first_touch.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署测试\\04_调试记录\\videos\\r1199_forward202_no_push_first_touch.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\as2w-rolling-full-bundle-20261120\\training-repo-as2w-unitreestyle\\review\\u3220\\video\\AS2W-1220-3160-3220-physx.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\as2w-rolling-full-bundle-20261120\\training-repo-as2w-unitreestyle\\review\\u3220\\video\\AS2W-1220-3160-3220-mujoco.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video_test\\left.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video_per_cmd\\residual_percmd.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video_per_cmd\\residual_isaac_tradj_replay.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video_per_cmd\\reference_percmd.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video_per_cmd\\reference_isaac_tradj_replay.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video_per_cmd\\baseline_percmd.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video_per_cmd\\baseline_isaac_tradj_replay.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video_full\\residual_full.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video_full\\reference_full.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video_full\\baseline_full.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video\\residual_yaw_right\\yaw_right.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video\\residual_yaw_left\\yaw_left.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video\\residual_stand\\stand.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video\\residual_right\\right.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video\\residual_left\\left.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video\\residual_forward\\forward.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video\\reference_yaw_right\\yaw_right.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video\\reference_yaw_left\\yaw_left.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video\\reference_stand\\stand.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video\\reference_right\\right.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video\\reference_left\\left.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video\\reference_forward\\forward.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video\\baseline_yaw_right\\yaw_right.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video\\baseline_yaw_left\\yaw_left.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video\\baseline_stand\\stand.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video\\baseline_right\\right.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video\\baseline_left\\left.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video\\baseline_forward\\forward.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\as2w-rolling-full-bundle-20261120\\deployment-package\\source\\as2w-unitreestyle\\review\\u3220\\video\\AS2W-1220-3160-3220-physx.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\as2w-rolling-full-bundle-20261120\\deployment-package\\source\\as2w-unitreestyle\\review\\u3220\\video\\AS2W-1220-3160-3220-mujoco.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase1_isaac\\vid_isaac\\residual\\residual_video.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\omni-blind-stairs\\videos\\stairs-08cm.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\omni-blind-stairs\\videos\\stairs-06cm.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\omni-blind-stairs\\videos\\flat-commands.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\omni-blind-stairs\\videos\\stairs-08cm.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\omni-blind-stairs\\videos\\stairs-06cm.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\omni-blind-stairs\\videos\\flat-commands.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\Rob2Nav-r284-source\\deliveries\\as2w-deploy\\flat-r284-500-preview\\videos\\r284-500-onnx-flat.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\Rob2Nav-r270-source\\deliveries\\as2w-deploy\\omni-blind-stairs-r270-preview\\videos\\r270-122880-stairs.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\Rob2Nav-r270-source\\deliveries\\as2w-deploy\\omni-blind-stairs-r270-preview\\videos\\r270-122880-flat.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\Rob2Nav-deploy-as2w\\evidence\\videos\\armD1k_demo.mp4\\clip05.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\Rob2Nav-deploy-as2w\\evidence\\videos\\armD1k_demo.mp4\\clip04.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\Rob2Nav-deploy-as2w\\evidence\\videos\\armD1k_demo.mp4\\clip03.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\Rob2Nav-deploy-as2w\\evidence\\videos\\armD1k_demo.mp4\\clip02.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\Rob2Nav-deploy-as2w\\evidence\\videos\\armD1k_demo.mp4\\clip01.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\Rob2Nav-deploy-as2w\\evidence\\videos\\armD1k_demo.mp4\\clip00.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\Rob2Nav-deploy-as2w\\evidence\\videos\\armD1k_demo.mp4\\as2w_rolling_best_demo.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\unitree_sdk2\\example\\r1\\audio\\test.wav",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\Rob2Nav-as2w-backup\\training\\as2w-backup\\as2w-r284-release\\deliveries\\as2w-deploy\\omni-blind-stairs-r270-preview\\videos\\r270-122880-stairs.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\Rob2Nav-as2w-backup\\training\\as2w-backup\\as2w-r284-release\\deliveries\\as2w-deploy\\omni-blind-stairs-r270-preview\\videos\\r270-122880-flat.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\Rob2Nav-r284-source\\deliveries\\as2w-deploy\\flat-r284-500-preview\\videos\\r284-500-onnx-flat.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\Rob2Nav-as2w-backup\\training\\as2w-backup\\as2w-r284-release\\deliveries\\as2w-deploy\\omni-blind-stairs-r214\\videos\\simulation-onnx.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\unitree_sdk2\\example\\g1\\audio\\test.wav",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\unitree_sdk2\\example\\as2\\audio\\test.wav",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\Rob2Nav-r270-source\\deliveries\\as2w-deploy\\omni-blind-stairs-r270-preview\\videos\\r270-122880-stairs.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\Rob2Nav-r270-source\\deliveries\\as2w-deploy\\omni-blind-stairs-r270-preview\\videos\\r270-122880-flat.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\unitree_sdk2\\example\\a2\\audio\\test.wav",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\Rob2Nav-as2w-backup\\training\\as2w-backup\\as2w-r284-release\\deliveries\\as2w-deploy\\omni-blind-stairs-r152\\videos\\simulation.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\Rob2Nav-as2w-backup\\training\\as2w-backup\\as2w-r284-release\\deliveries\\as2w-deploy\\omni-blind-stairs-r152\\videos\\simulation-onnx.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\as2w_layered_rolling_test\\as2w-layered-mujoco-validation-20261117\\reports\\videos\\sequence_120s.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\as2w_layered_rolling_test\\as2w-layered-mujoco-validation-20261117\\reports\\videos\\pass_cases_demo.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\as2w_layered_rolling_test\\as2w-layered-mujoco-validation-20261117\\reports\\videos\\diagnostic_all_cases.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\Rob2Nav-as2w-backup\\training\\as2w-backup\\as2w-r284-release\\deliveries\\as2w-deploy\\flat-r284-500-preview\\videos\\r284-500-onnx-flat.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\Rob2Nav-as2w-backup\\training\\as2w-backup\\as2w-r284-release\\deliveries\\as2w-deploy\\omni-blind-stairs\\videos\\stairs-08cm.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\Rob2Nav-as2w-backup\\training\\as2w-backup\\as2w-r284-release\\deliveries\\as2w-deploy\\omni-blind-stairs\\videos\\stairs-06cm.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\Rob2Nav-as2w-backup\\training\\as2w-backup\\as2w-r284-release\\deliveries\\as2w-deploy\\omni-blind-stairs\\videos\\flat-commands.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\1130_踏步楼梯_单独测\\AS2W_STAIR_20CM_H20LF_DEPLOY_20261130\\evidence\\video\\AS2W_20cm_stairs_60s_hipcurves_4panel.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\Rob2Nav-r214-source\\deliveries\\as2w-deploy\\omni-blind-stairs-r214\\videos\\simulation-onnx.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\Rob2Nav-r152-source\\deliveries\\as2w-deploy\\omni-blind-stairs-r152\\videos\\flat-commands.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\1201_起身_落地\\AS2W-rise-V7.9-33000-deployment-prep-v3.2_20261201\\validation\\prior_field\\nominal_three_models.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\1127_himloco_平地_问题关节序\\AS2W_HIMSTRICT_15600_DEPLOY_20261127\\AS2W_HIMSTRICT_15600_DEPLOY_20261127\\evidence\\rescue_15600_strict_servo.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\1126_踏步\\_extract\\AS2W_FLATSTEP_v9_DEPLOY_20261126\\03_验收证据\\video_60s\\AS2W_flatstep_v9_60s_hipcurves_4panel.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\1201_起身_落地\\AS2W-rise-V7.9-33000-deployment-prep-v3.2_20261201\\simulation\\evidence\\original\\replay\\vx-.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\1201_起身_落地\\AS2W-rise-V7.9-33000-deployment-prep-v3.2_20261201\\simulation\\evidence\\original\\replay\\vx+.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\1201_起身_落地\\AS2W-rise-V7.9-33000-deployment-prep-v3.2_20261201\\simulation\\evidence\\original\\replay\\nominal.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\1130_起身慢速_落地慢速v2\\AS2W-V7.5-24000-deployment-prep-v3.2_20261130\\simulation\\evidence\\original\\replay\\nominal.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\1201_起身_落地\\AS2W-landing-19a.11-35000_20261201\\simulation\\handoff\\handoff-front-top-33200-33500-35000.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\1201_起身_落地\\AS2W-landing-19a.11-35000_20261201\\simulation\\handoff\\handoff-33200-33500-35000.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\1130_起身慢速_落地慢速v2\\AS2W-landing-19a.10-31800_20261130\\simulation\\evidence\\replay\\1117.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\1130_起身慢速_落地慢速v2\\AS2W-landing-19a.10-31800_20261130\\simulation\\evidence\\replay\\1008.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\1201_起身_落地\\AS2W-landing-19a.11-35000_20261201\\simulation\\evidence\\replay\\1117.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\1201_起身_落地\\AS2W-landing-19a.11-35000_20261201\\simulation\\evidence\\replay\\1019.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\1130_起身慢速_落地慢速v2\\AS2W-landing-19a.10-31800_20261130\\simulation\\comparison\\landing-replay.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\AS2W-V6.3-from0-model2000-handoff-v3.2-physx-arm64_20261120\\simulation\\evidence\\mujoco\\nominal_comparison_1x.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\as2w-rolling-full-bundle-20261120\\training-repo-as2w-unitreestyle\\review\\u3220\\video\\AS2W-1220-3160-3220-physx.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\as2w-rolling-full-bundle-20261120\\training-repo-as2w-unitreestyle\\review\\u3220\\video\\AS2W-1220-3160-3220-mujoco.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\1126_起身_滑行\\_extract\\AS2W-V66-C1-9000-deployment-prep-v3.2_20261126\\simulation\\evidence\\original\\replay\\vx-.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\1126_起身_滑行\\_extract\\AS2W-V66-C1-9000-deployment-prep-v3.2_20261126\\simulation\\evidence\\original\\replay\\vx+.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\1126_起身_滑行\\_extract\\AS2W-V66-C1-9000-deployment-prep-v3.2_20261126\\simulation\\evidence\\original\\replay\\nominal.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\1130_落地慢速v2\\AS2W-landing-19a.10-31800_20261130\\simulation\\evidence\\replay\\1117.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\1130_落地慢速v2\\AS2W-landing-19a.10-31800_20261130\\simulation\\evidence\\replay\\1008.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video_test\\left.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video_per_cmd\\residual_percmd.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video_per_cmd\\residual_isaac_tradj_replay.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video_per_cmd\\reference_percmd.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video_per_cmd\\reference_isaac_tradj_replay.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video_per_cmd\\baseline_percmd.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video_per_cmd\\baseline_isaac_tradj_replay.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\1130_落地慢速v2\\AS2W-landing-19a.10-31800_20261130\\simulation\\comparison\\landing-replay.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video_full\\residual_full.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video_full\\reference_full.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video_full\\baseline_full.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video\\residual_yaw_right\\yaw_right.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video\\residual_yaw_left\\yaw_left.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video\\residual_stand\\stand.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video\\residual_right\\right.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video\\residual_left\\left.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video\\residual_forward\\forward.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video\\reference_yaw_right\\yaw_right.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video\\reference_yaw_left\\yaw_left.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video\\reference_stand\\stand.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video\\reference_right\\right.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video\\reference_left\\left.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video\\reference_forward\\forward.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video\\baseline_yaw_right\\yaw_right.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video\\baseline_yaw_left\\yaw_left.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video\\baseline_stand\\stand.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video\\baseline_right\\right.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video\\baseline_left\\left.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase4_mujoco\\video\\baseline_forward\\forward.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\as2w-rolling-full-bundle-20261120\\runs-as2w_policy_validation_20261119\\phase1_isaac\\vid_isaac\\residual\\residual_video.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\as2w_mlp57_flat_model2700_v1_20261112\\simulation\\evidence156\\video\\lateral_and_turning_labeled.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\as2w_mlp57_flat_model2700_v1_20261112\\simulation\\evidence156\\video\\forward_backward_labeled.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\1126_落地\\_ext\\AS2W-18b9-DR-hard-19000_20261126\\simulation\\18b9-18000_vs_hard-19000_case1117.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\as2w-rolling-full-bundle-20261120\\deployment-package\\source\\as2w-unitreestyle\\review\\u3220\\video\\AS2W-1220-3160-3220-physx.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\as2w-rolling-full-bundle-20261120\\deployment-package\\source\\as2w-unitreestyle\\review\\u3220\\video\\AS2W-1220-3160-3220-mujoco.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\1201_2_高起身\\AS2W-Mode2-v5.2-16000-deployment-prep_20261201\\simulation\\evidence\\replay\\vx-.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\1201_2_高起身\\AS2W-Mode2-v5.2-16000-deployment-prep_20261201\\simulation\\evidence\\replay\\vx+.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\1201_2_高起身\\AS2W-Mode2-v5.2-16000-deployment-prep_20261201\\simulation\\evidence\\replay\\nominal.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\1128_2_yutao_平地行走\\sim2sim_视频\\s2s_后空翻_bank-m25_seed3.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\1128_2_yutao_平地行走\\sim2sim_视频\\s2s_后空翻_bank-m25_seed2.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\1128_2_yutao_平地行走\\sim2sim_视频\\s2s_后空翻_bank-m25_seed1.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\1128_2_yutao_平地行走\\sim2sim_视频\\s2s_侧空翻_peaks-m50_seed3.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\1128_2_yutao_平地行走\\sim2sim_视频\\s2s_侧空翻_peaks-m50_seed2.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\1128_2_yutao_平地行走\\sim2sim_视频\\s2s_侧空翻_peaks-m50_seed1.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\1128_2_yutao_平地行走\\sim2sim_视频\\s2s_bank5900_reference.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\1128_2_yutao_平地行走\\sim2sim_视频\\s2s_bank5900_fast_straight.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\1128_2_yutao_平地行走\\sim2sim_视频\\s2s_bank5900_fast_right.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO-起身更新\\部署参考\\1128_2_yutao_平地行走\\sim2sim_视频\\s2s_bank5900_fast_left.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\as2w_mlp57_flat_model2700_v1_20261112\\simulation\\evidence156\\video\\lateral_and_turning_labeled.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\as2w_mlp57_flat_model2700_v1_20261112\\simulation\\evidence156\\video\\forward_backward_labeled.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\as2w_layered_rolling_test\\as2w-layered-mujoco-validation-20261117\\reports\\videos\\sequence_120s.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\as2w_layered_rolling_test\\as2w-layered-mujoco-validation-20261117\\reports\\videos\\pass_cases_demo.mp4",
+    "<SHARE_ROOT>\\AS2-W_CPRO\\部署参考\\as2w_layered_rolling_test\\as2w-layered-mujoco-validation-20261117\\reports\\videos\\diagnostic_all_cases.mp4"
+  ]
+}

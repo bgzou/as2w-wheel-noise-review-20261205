@@ -1,0 +1,87 @@
+# lowjit15 -- A1 speed-priority (vx 1.50 m/s)
+#
+# CONTRACT (identical to the 57-obs / 16-act delivery family; ONE difference: the envelope)
+#   obs 57 = ang_vel_body*0.25 (3) | projected_gravity_body (3) | cmd vx,vy,wz (3)
+#            | q - default (16, wheel slots [12:16] forced to 0)
+#            | dq*0.05 (16) | previous raw action (16)
+#   act 16 = 12 leg position offsets + 4 wheel speed commands
+#            legs:  target = default + a * [0.125 hip, 0.25 thigh, 0.25 calf]
+#            wheels: dq_target = a * 5.0 rad/s
+#   clip +-100 applied to the TARGET (Isaac process_actions), i.e. no action clipping
+#   legs kp 55 / kd 2, wheels kp 0 / kd 2.0, policy 50 Hz, physics 200 Hz
+#
+# model_version below must equal kModelVersion in lowjit15_controller.hpp, else load_config()
+# rejects the file at startup. The ONNX SHA -- not the filename -- is the model identity.
+# A1 and A2 share one weight; only vx differs, which is why they are two policy_ids.
+#
+# MEASURED ENVELOPE (this weight, steady window, perturbed initial states)
+#   vx 1.5  -- 1.6 was rejected: the left/right fore/aft offset grows past its 3 cm budget
+#               at every launch ramp, so 1.5 (A1) / 1.4 (A2) are the highest defensible values
+#   vy 0.50 -- crab is NOT achievable on this platform (5 training attempts); lateral motion
+#               is done as turn -> drive -> turn back, not with vy. Expect heading drift of
+#               17-49 deg if vy is used directly, so trim with wz.
+#   wz 1.80 -- above ~0.4 rad/s the robot steps; at 1.8 it is on two wheels 57-63 % of the
+#               time with stretches up to 280 ms, i.e. DYNAMIC balance, not static support.
+#               Treat 1.8 as an open-ground limit, not a default.
+model_version: as2w-f35s44-lowjit-scurve-20261203
+policy_file: policy.onnx
+step_dt: 0.02
+observation_size: 57
+action_size: 16
+
+# BY-TYPE joint order (the order the shared publisher and the map use). The controller
+# converts to the policy's by-leg order at the boundary via Pol2Cfg; reading the state
+# directly in by-type order would scramble the observation.
+joint_names: [FL_hip, FR_hip, RL_hip, RR_hip,
+              FL_thigh, FR_thigh, RL_thigh, RR_thigh,
+              FL_calf, FR_calf, RL_calf, RR_calf,
+              FL_foot, FR_foot, RL_foot, RR_foot]
+
+# Official pigeon-toe stand: hips FL/RL -0.15, FR/RR +0.15, thighs +0.60, calves -1.20,
+# wheels 0. This ONE reference is used for the observation subtraction, the action offset
+# and the trained reset state.
+default_joint_pos: [-0.15, 0.15, -0.15, 0.15,
+                    0.60, 0.60, 0.60, 0.60,
+                    -1.20, -1.20, -1.20, -1.20,
+                    0.0, 0.0, 0.0, 0.0]
+
+# Delivered gains. Wheels run kp 0 => pure velocity servo, so the publisher writes them as
+# dq commands.
+stiffness: [55.0, 55.0, 55.0, 55.0, 55.0, 55.0, 55.0, 55.0,
+            55.0, 55.0, 55.0, 55.0, 0.0, 0.0, 0.0, 0.0]
+damping: [2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0,
+          2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0]
+
+# leg_scale carries the maximum (thigh/calf); the controller compiles the full 12-value
+# table and asserts it, so a silent widening is caught at build time.
+leg_scale: 0.25
+wheel_scale: 5.0
+wheel_target_clip: 98.47
+action_clip: 100.0
+
+# Deployment envelope. These equal HardVxCap/HardVyCap/HardWzCap in the controller: the
+# controller rejects a yaml wider than those caps, so a mis-edited file cannot silently
+# open the untested part of the command domain. Out-of-envelope commands are CLAMPED (with
+# a WARN), not disarmed -- a mid-walk disarm would drop the robot.
+vx_limit: 1.5
+vy_limit: 0.50
+wz_limit: 1.8
+
+# Fall detector: the delivered termination is base contact, which hardware cannot measure;
+# the shared family uses projected gravity z instead (-0.52 ~= 59 deg of tilt).
+fall_gravity_z: -0.52
+# 200 ms without a fresh remote frame forces the command to zero (a stale joystick must not
+# keep driving; the training contract has no such timeout).
+remote_timeout_ms: 200
+
+# COMMAND SHAPING (2026-12-03, field feedback: the front axle lifts on a forward start).
+# The publisher ramps the RATE, not just the command, so the acceleration has no step:
+#     a += clamp(target_rate - a, +-jerk*dt) ; v += a*dt
+#   accel 1.2 m/s^2 with jerk 3.0  -> full acceleration in 0.40 s, 1.5 m/s in ~1.4 s
+#   decel 1.81 m/s^2 with jerk 6.0 -> one of the trained BRAKE_DECELS, rear gap 40-80 ms
+# The previous build inherited the template default command_accel 0.20 / decel 0.40, which is
+# 10x slower than the trained START_ACCEL 2.0 (7.1 s to speed, 3.75 s to stop).
+slew_accel_m_s2: 1.2
+slew_decel_m_s2: 1.81
+slew_jerk_accel_m_s3: 3.0
+slew_jerk_decel_m_s3: 6.0

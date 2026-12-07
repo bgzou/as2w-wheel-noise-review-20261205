@@ -1,0 +1,82 @@
+{
+  "synthetic": {
+    "time_rms": 1.0,
+    "old_band_rms": 15.81138830083947,
+    "density_band_rms": 0.9999999999998465,
+    "ratio": 15.811388300841898,
+    "expected_ratio_sqrt_fs_over_2": 15.811388300841896
+  },
+  "cache_checks": [
+    {
+      "session": "20261203-164952_lowjit15b",
+      "raw_rows": 42917,
+      "matched_sample_rows": 21,
+      "tick_step_median_ms": 2.0,
+      "elapsed_step_median_ms": 2.0,
+      "elapsed_step_max_ms": 12.0,
+      "align_grid_key": "grid",
+      "align_grid_step": 1.0
+    },
+    {
+      "session": "20261203-183041_lowjit15b",
+      "raw_rows": 40837,
+      "matched_sample_rows": 21,
+      "tick_step_median_ms": 2.0,
+      "elapsed_step_median_ms": 2.0,
+      "elapsed_step_max_ms": 18.0,
+      "align_grid_key": "grid",
+      "align_grid_step": 1.0
+    },
+    {
+      "session": "20261203-180622_lowjit15b",
+      "raw_rows": 41658,
+      "matched_sample_rows": 21,
+      "tick_step_median_ms": 2.0,
+      "elapsed_step_median_ms": 2.0,
+      "elapsed_step_max_ms": 16.0,
+      "align_grid_key": "grid",
+      "align_grid_step": 1.0
+    }
+  ],
+  "a25_exact_selection": [
+    {
+      "session": "20261203-164952_lowjit15b",
+      "kd": 2.0,
+      "continuous_runs": 5,
+      "axis_run_pairs": 20,
+      "old_mean_band_rms_Nm": 4.267621351562303,
+      "corrected_mean_band_rms_Nm": 0.2699080732420612,
+      "old_model_mean_band_rms_Nm": 0.6161848731226851,
+      "corrected_model_mean_band_rms_Nm": 0.03897095317619109,
+      "squared_ratio_of_means_pct": 2.084732353630649
+    },
+    {
+      "session": "20261203-183041_lowjit15b",
+      "kd": 1.0,
+      "continuous_runs": 4,
+      "axis_run_pairs": 16,
+      "old_mean_band_rms_Nm": 1.173731336969054,
+      "corrected_mean_band_rms_Nm": 0.07423328771873608,
+      "old_model_mean_band_rms_Nm": 0.3506346723153836,
+      "corrected_model_mean_band_rms_Nm": 0.022176083822867954,
+      "squared_ratio_of_means_pct": 8.92426212816974
+    },
+    {
+      "session": "20261203-180622_lowjit15b",
+      "kd": 0.5,
+      "continuous_runs": 6,
+      "axis_run_pairs": 24,
+      "old_mean_band_rms_Nm": 0.48173827595101004,
+      "corrected_mean_band_rms_Nm": 0.030467803761758182,
+      "old_model_mean_band_rms_Nm": 0.17855692294126332,
+      "corrected_model_mean_band_rms_Nm": 0.011292931369711276,
+      "squared_ratio_of_means_pct": 13.738239342449086
+    }
+  ],
+  "limitations": [
+    "按同事连续移动片段与逐轮/片段均值原样复算，非全会话RMS。",
+    "500Hz名义采样，保留原有不均匀采样局限。",
+    "假设J=.010的模型仅复现同事算法；不验证固件、纯时延或剩余能量来源。",
+    "模型/实测共同缩放，比例不因PSD归一化修正而改变；均值平方比不是严格累计能量比。"
+  ]
+}
